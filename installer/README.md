@@ -1,19 +1,19 @@
-# SIPL 公用版 Windows 安装包
+# SIPL Windows 安装包
 
-单个 `SIPL-Setup-Win64.msi` 包含完整版 ZIP 内的应用、运行环境、题库和本地模型。安装向导使用简体中文，面向 Windows 10/11 x64。运行应用需要 .NET Framework 4.8 与 Microsoft Edge WebView2。建议系统盘预留 2 GB。
+单个 `SIPL-Setup-Win64.msi` 包含 ZIP 内的应用、运行环境、题库和本地模型。安装向导使用简体中文，面向 Windows 10/11 x64。运行应用需要 .NET Framework 4.8 与 Microsoft Edge WebView2。建议系统盘预留 2 GB。
 
 ## 安装和卸载
 
 1. 从同一版发行页核对安装包的 SHA-256。此安装包未签名，请保留 Windows 安全防护。
 2. 双击 MSI，按向导安装到当前用户的 `%LOCALAPPDATA%\Programs\SIPL-Public`。安装本身不需要模型密钥或在线下载组件。组织管理的电脑仍可能对 MSI 安装施加限制。
-3. 从桌面或开始菜单打开「SIPL 公用版」。首次运行可先跳过模型设置，使用本地分析和练习。在线讲解需使用自己的模型账号或 API 密钥。
-4. 在 Windows「设置 → 应用」中选择「SIPL 公用版」卸载。学习记录和连接设置保留在 `%LOCALAPPDATA%\SIPL-Public\profile`。如果要移除密钥，请在卸载前先通过应用设置操作。
+3. 从桌面或开始菜单打开「SIPL」。首次运行可先跳过模型设置，使用本地分析和练习。在线讲解需使用自己的模型账号或 API 密钥。
+4. 在 Windows「设置 → 应用」中选择「SIPL」卸载。学习记录和连接设置保留在 `%LOCALAPPDATA%\SIPL-Public\profile`。如果要移除密钥，请在卸载前先通过应用设置操作。
 
 完整学习包限非商业用途。请参阅[来源与使用范围](../SIPL/来源与使用范围.txt)及[隐私说明](../SIPL/隐私说明.txt)。
 
 ## 由完整 ZIP 构建 MSI
 
-需要 Windows x64、Python 3.12 或更新版本、[WiX 3.14.1 的 wix314-binaries.zip](https://github.com/wixtoolset/wix3/releases/download/wix3141rtm/wix314-binaries.zip)，以及由[公用版构建流程](../BUILD.md)生成的 `SIPL-Win64.zip`。使用自己构建或已核对来源和哈希的发行 ZIP。工作目录宜短，预留 3 GB。无须全局安装 WiX。
+需要 Windows x64、Python 3.12 或更新版本、[WiX 3.14.1 的 wix314-binaries.zip](https://github.com/wixtoolset/wix3/releases/download/wix3141rtm/wix314-binaries.zip)，以及由[SIPL 构建流程](../BUILD.md)生成的 `SIPL-Win64.zip`。使用自己构建或已核对来源和哈希的发行 ZIP。工作目录宜短，预留 3 GB。无须全局安装 WiX。
 
 下列命令从仓库根目录执行，假定 WiX 压缩包在当前目录、应用 ZIP 和校验值在 `release` 目录。输出目录必须是新目录。
 

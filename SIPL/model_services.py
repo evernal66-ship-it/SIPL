@@ -1,4 +1,4 @@
-"""SIPL 公用版的固定服务目录和 Chat Completions 适配层。
+"""SIPL 的固定服务目录和 Chat Completions 适配层。
 
 每个服务持有自己的凭据。只按用户选择的通道发送，不接受网页提供的主机。
 """

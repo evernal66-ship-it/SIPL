@@ -506,7 +506,7 @@ function ready(){
     plan?siplAccount.caption(config.model)+' · 使用 ChatGPT 套餐。模型会按问题调用本机测量工具，每次返回测量值后可能继续请求。':
     provider+' · '+config.model+'。工具追问可能产生多次按量计费请求。'+(config.model_checked?'':'密钥与模型权限尚未验证。'):
     desktopBridge?plan?(config.paused?'已暂停在线请求。请在设置中核对权限。':'请在设置中核对 ChatGPT 账号权限。'):'本机模式仅提供内置讲解。配置模型后，可根据本次录音继续追问并调用分析工具。':
-    '浏览器离线模式仅提供本机讲解。需要在线答疑时，请打开 SIPL 公用版。'
+    '浏览器离线模式仅提供本机讲解。需要在线答疑时，请打开 SIPL。'
   lockUI()
 }
 if(desktopBridge){

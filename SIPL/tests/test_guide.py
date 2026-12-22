@@ -1,4 +1,4 @@
-"""公用版讲解页回归。只读随包的 SIPL 示例，没有联网请求和用户文件。"""
+"""SIPL 讲解页回归。只读随包的 SIPL 示例，没有联网请求和用户文件。"""
 from base64 import b64decode, b64encode
 from hashlib import sha256
 import html

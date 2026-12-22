@@ -1,4 +1,4 @@
-"""Public edition regression tests. All HTTP uses in-memory ASGI or MockTransport."""
+"""SIPL regression tests. All HTTP uses in-memory ASGI or MockTransport."""
 import json
 from pathlib import Path
 import os, secrets, sys, unittest

@@ -1,4 +1,4 @@
-"""公用版。Windows 本人目录下的加密连接记录，不读取内测版、其他人的授权或环境变量。"""
+"""SIPL。Windows 本人目录下的加密连接记录，不读取内测版、其他人的授权或环境变量。"""
 from __future__ import annotations
 import os
 from pathlib import Path
@@ -146,5 +146,5 @@ class PublicAccounts(Accounts):
                 return '已记住此模型的推理设置。'
             if action in ('login','logout','select','astra','welcome','effort','offline'):
                 return super().command(action,n,edge,effort,model)
-            raise api.Problem('请使用公用版的模型设置。')
+            raise api.Problem('请在 SIPL 设置中配置模型。')
 

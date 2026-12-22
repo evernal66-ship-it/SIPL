@@ -1,4 +1,4 @@
-"""SIPL 公用版。只允许有会话凭据的本机窗口更改模型。"""
+"""SIPL。只允许有会话凭据的本机窗口更改模型。"""
 from __future__ import annotations
 import asyncio
 import base64
@@ -155,7 +155,7 @@ class Desktop:
 
         @self.app.post('/api/public-privacy')
         def privacy(data: PrivacyAction):
-            if not self.usage:raise HTTPException(404,'请在公用版桌面程序操作。')
+            if not self.usage:raise HTTPException(404,'请在 SIPL 桌面程序中操作。')
             with self.lock:
                 if self.changing or self.starting or self.active:
                     raise HTTPException(409,'请等当前操作完成后调整隐私设置。')

@@ -1,4 +1,4 @@
-"""公用版课程检索。工作台与教学共用本机 BGE 编码器，引用随包讲义和 SIPL 自编实验。"""
+"""SIPL 课程检索。工作台与教学共用本机 BGE 编码器，引用随包讲义和 SIPL 自编实验。"""
 from __future__ import annotations
 from functools import lru_cache
 from hashlib import sha256

@@ -13,7 +13,7 @@ import uuid
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
-NAME = 'SIPL 公用版'
+NAME = 'SIPL'
 MSI = 'SIPL-Setup-Win64.msi'
 APP = 'SIPL-Public'
 UPGRADE = uuid.UUID('6d208cdc-dcd0-49dd-be94-c00bb94a0ac4')
@@ -68,14 +68,14 @@ def inspect_zip(z):
     require(type(hashes) is dict and 'checksums.json' not in hashes and
             {'SIPL.exe','desktop/SignalDesk.ico','desktop_host.py','runtime/python.exe',
              'course/practice.json','00-使用说明.txt','来源与使用范围.txt','隐私说明.txt','LICENSE.txt'}<=hashes.keys(),
-            'Expected a SIPL public distribution')
+            'Expected a SIPL distribution')
     require(all(isinstance(v,str) and re.fullmatch('[a-f0-9]{64}',v) for v in hashes.values()),'Bad SHA-256')
     hashes['checksums.json']=hashlib.sha256(raw).hexdigest()
     require({'SIPL/'+k for k in hashes}==set(z.namelist()),'Extra or missing file in ZIP')
     require(all(not (k.casefold().startswith(('profile/','build/','qa/','owner/','console/','data/'))
         or PurePosixPath(k).name.casefold() in {'console.dat','connection.dat','privacy-v1.json','classroom.sqlite'})
         for k in hashes),'Non-distribution data')
-    version=re.search(r'^SIPL 公用版 (\d+\.\d+\.\d+)\s',z.read('SIPL/00-使用说明.txt').decode('utf-8-sig'))
+    version=re.search(r'^SIPL (\d+\.\d+\.\d+)\s',z.read('SIPL/00-使用说明.txt').decode('utf-8-sig'))
     require(version,'No release version')
     return hashes,version[1]
 
@@ -105,8 +105,8 @@ def unpack_wix(path,out):
 
 def write_terms(target):
     paragraphs=[
-        'SIPL 公用版  |  安装与使用说明',
-        '此程序会安装到当前 Windows 账户的本地应用目录，并在桌面和开始菜单添加“SIPL 公用版”。已保存的学习记录与模型配置由当前 Windows 账户管理。卸载程序会保留这些记录。',
+        'SIPL  |  安装与使用说明',
+        '此程序会安装到当前 Windows 账户的本地应用目录，并在桌面和开始菜单添加“SIPL”。已保存的学习记录与模型配置由当前 Windows 账户管理。卸载程序会保留这些记录。',
         '请使用 64 位 Windows 10 或 11，预留至少 2 GB 空间，需有 .NET Framework 4.8 和 Edge WebView2 运行时。安装包内含 Python、本地模型与课程资料。安装期间不下载组件。',
         '首次打开可先使用本机功能。在线讲解使用自己的账号和额度。改进计划首次预先勾选，确认同意后才发送统计，可取消勾选。可在设置中查看数据范围并更改选择。',
         '本完整学习包仅供非商业学习。原创程序代码采用 MIT 许可。课程、练习、模型及第三方组件按各自条款使用。MIT OpenCourseWare 材料及改编适用 CC BY-NC-SA 4.0，Rice 例题改编适用 CC BY 3.0。请保留署名、来源、许可和改编声明。',
@@ -127,7 +127,11 @@ def write_wxs(path,hashes,version,compression):
                 Manufacturer='SIPL contributors',UpgradeCode=str(UPGRADE).upper())
     add(product,'Package',InstallerVersion='500',Compressed='yes',InstallScope='perUser',
         InstallPrivileges='limited',SummaryCodepage='936',Description=NAME+' '+version)
-    add(product,'MajorUpgrade',Schedule='afterInstallInitialize',DowngradeErrorMessage='已安装更新版本的 SIPL 公用版。')
+    add(product,'MajorUpgrade',Schedule='afterInstallInitialize',DowngradeErrorMessage='已安装更新版本的 SIPL。')
+    # Both installers use the same Windows shortcut name starting with 2.0.1.
+    other=add(product,'Upgrade',Id='BAFD9350-B01A-45A3-8B29-D75F3CE36655')
+    add(other,'UpgradeVersion',Minimum='2.0.1',IncludeMinimum='yes',OnlyDetect='yes',Property='SIPL_OTHER_INSTALL')
+    add(product,'Condition',Message='此账户已安装来自其他渠道的 SIPL。请用原渠道的安装包更新，以免覆盖现有快捷方式。').text='Installed OR NOT SIPL_OTHER_INSTALL'
     add(product,'Media',Id='1',Cabinet='sipl.cab',EmbedCab='yes',CompressionLevel=compression)
     add(product,'Icon',Id='Sipl.ico',SourceFile=r'payload\desktop\SignalDesk.ico')
     add(product,'Property',Id='ARPPRODUCTICON',Value='Sipl.ico')

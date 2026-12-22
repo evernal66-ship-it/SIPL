@@ -2,18 +2,18 @@
 
 **Signal Intelligence & Processing Learning Agent** 是一款中文 Windows 桌面应用。录制或导入一段声音，查看波形、频谱和语谱图，试听处理结果，再带着这些数据问 AI 教师，或打开源码看计算过程。
 
-[下载 Windows x64 安装包](https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Setup-Win64.msi) · [免安装单文件版](https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Win64.exe) · [完整 ZIP](https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Win64.zip) · [查看发布记录和校验值](https://github.com/evernal66-ship-it/SIPL/releases) · [在官网试听示例](https://evernal66-ship-it.github.io/SIPL/)
+[下载 Windows x64 安装包](https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Setup-Win64.msi) · [免安装单文件版](https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Win64.exe) · [下载 ZIP](https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Win64.zip) · [查看发布记录和校验值](https://github.com/evernal66-ship-it/SIPL/releases) · [在官网试听示例](https://evernal66-ship-it.github.io/SIPL/)
 
 ![SIPL 信号处理工作台，合成示例的波形与分析结果](media/workbench.png)
 
 ## 第一次打开
 
 1. 使用 Windows 10 或 11 x64，预留至少 2 GB 空间。电脑需有 [.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48) 和 [Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。无需另装 Python。
-2. 双击 `SIPL-Setup-Win64.msi` 安装，从桌面或开始菜单打开「SIPL 公用版」。免安装版可直接运行 `SIPL-Win64.exe`。如果下载的是 ZIP，请先完整解压到较短的目录，再运行 `SIPL\SIPL.exe`。GitHub 的绿色 Code 按钮只提供源码，不含本机模型和运行环境。
+2. 双击 `SIPL-Setup-Win64.msi` 安装，从桌面或开始菜单打开「SIPL」。免安装版可直接运行 `SIPL-Win64.exe`。如果下载的是 ZIP，请先完整解压到较短的目录，再运行 `SIPL\SIPL.exe`。GitHub 的绿色 Code 按钮只提供源码，不含本机模型和运行环境。
 3. 首次打开选择「先跳过」或「去配置」。跳过后仍可分析和转写音频、检索资料、做题和查看内置题解。**大部分 AI 分步讲解、连续追问和录音智能解读需要配置模型。**
 4. 点「信号处理」，用内置四秒示例认识频谱和语音段。也可以打开「AI 教学 → 练习室」，选择章节并试做一道题。
 
-程序目前未数字签名。下载前核对仓库地址，下载后用 PowerShell 执行 `Get-FileHash .\SIPL-Win64.exe -Algorithm SHA256`，与同一版本的 `SHA256SUMS.txt` 比较。请保留系统安全防护。完整解压版可运行 `Check.cmd` 验算文件和离线功能。
+程序目前未数字签名。下载前核对仓库地址，下载后用 PowerShell 执行 `Get-FileHash .\SIPL-Win64.exe -Algorithm SHA256`，与同一版本的 `SHA256SUMS.txt` 比较。请保留系统安全防护。解压 ZIP 后可运行 `Check.cmd` 验算文件和离线功能。
 
 ## 可以做什么
 

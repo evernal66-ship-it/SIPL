@@ -1,4 +1,4 @@
-"""从不含用户配置的干净源码构建 Windows 公用版。禁止以用户运行目录作为构建输入。"""
+"""从不含用户配置的干净源码构建适用于 Windows 的 SIPL。禁止以用户运行目录作为构建输入。"""
 import hashlib,json,os,re,subprocess,sys,zipfile,shutil,io,collections
 from pathlib import Path
 from xml.etree import ElementTree as et

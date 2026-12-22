@@ -12,11 +12,11 @@ using System.Reflection;
 using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 
-[assembly: AssemblyTitle("SIPL 公用版")]
-[assembly: AssemblyProduct("Signal Intelligence & Processing Learning Agent")]
+[assembly: AssemblyTitle("SIPL")]
+[assembly: AssemblyProduct("SIPL")]
 [assembly: AssemblyDescription("信号处理与 AI 教学 · 信号与系统")]
-[assembly: AssemblyVersion("2.0.0.0")]
-[assembly: AssemblyFileVersion("2.0.0.0")]
+[assembly: AssemblyVersion("2.0.1.0")]
+[assembly: AssemblyFileVersion("2.0.1.0")]
 
 namespace SIPLDesktop {
     internal sealed class App : IDisposable {
@@ -62,7 +62,7 @@ namespace SIPLDesktop {
         internal string Origin { get; private set; }
         internal Task<CoreWebView2Environment> EnvironmentTask { get; private set; }
         internal App() {
-            home = new Form { Text="SIPL 公用版  ·  主页", Icon=Logo, StartPosition=FormStartPosition.Manual,
+            home = new Form { Text="SIPL", Icon=Logo, StartPosition=FormStartPosition.Manual,
                               BackColor=Paper, Font=FontOf(10,false), KeyPreview=true };
             var area=Screen.FromPoint(Cursor.Position).WorkingArea;
             float scale;
@@ -158,9 +158,12 @@ namespace SIPLDesktop {
             DeskPane classroom;
             if (panes.TryGetValue("/classroom",out classroom)) classroom.NotifyRecording();
         }
+        private static string WindowTitle(string caption) {
+            return caption=="主页" ? "SIPL" : "SIPL · "+caption;
+        }
         internal void SetPaneTitle(DeskPane source, string caption) {
             if (source==current && (caption=="主页" || caption=="信号处理" || caption=="AI 教学" || caption=="教材与题库"))
-                home.Text="SIPL 公用版  ·  "+caption;
+                home.Text=WindowTitle(caption);
         }
         internal void Open(string url) {
             if (closing || !Owns(url)) return;
@@ -182,7 +185,7 @@ namespace SIPLDesktop {
                 panel.BringToFront();
             }
             string fragment=new Uri(url).Fragment;
-            home.Text = "SIPL 公用版  ·  "+(path=="/guide" ? "源码讲解" :
+            home.Text = WindowTitle(path=="/guide" ? "源码讲解" :
                         path=="/classroom" ? (fragment.StartsWith("#library") ? "教材与题库" : "AI 教学") :
                         fragment=="#audio" ? "信号处理" : "主页");
             if (first) panel.Display(url);

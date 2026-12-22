@@ -9,10 +9,10 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Text;
 
-[assembly: AssemblyTitle("SIPL 公用版")]
+[assembly: AssemblyTitle("SIPL")]
 [assembly: AssemblyDescription("SIPL 语音分析智能体 · Windows 便携应用")]
-[assembly: AssemblyProduct("Signal Intelligence & Processing Learning Agent")]
-[assembly: AssemblyVersion("2.0.0.0")]
+[assembly: AssemblyProduct("SIPL")]
+[assembly: AssemblyVersion("2.0.1.0")]
 
 namespace SignalDeskPortable {
     internal sealed class FirstOpen : Form {
@@ -53,7 +53,7 @@ namespace SignalDeskPortable {
             using (var p=Process.Start(info)) { if (p==null) throw new IOException(); }
         }
         private static void Problem() {
-            MessageBox.Show("没有完成启动。请在系统盘预留至少 1.5 GB 空间，并检查本机用户目录权限。也可使用 ZIP 完整解压版。","SIPL 公用版",MessageBoxButtons.OK,MessageBoxIcon.Warning);
+            MessageBox.Show("没有完成启动。请在系统盘预留至少 1.5 GB 空间，并检查本机用户目录权限。也可使用 ZIP 完整解压版。","SIPL",MessageBoxButtons.OK,MessageBoxIcon.Warning);
         }
         [STAThread]
         private static void Main() {
@@ -76,7 +76,7 @@ namespace SignalDeskPortable {
             SuspendLayout();
             AutoScaleDimensions=new SizeF(96F,96F);
             AutoScaleMode=AutoScaleMode.Dpi;
-            Text="SIPL  ·  首次启动";
+            Text="SIPL";
             Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             FormBorderStyle=FormBorderStyle.FixedDialog;
             ClientSize=new Size(500,202);
@@ -85,7 +85,7 @@ namespace SignalDeskPortable {
             BackColor=Color.FromArgb(247,249,253);
             ForeColor=Color.FromArgb(22,40,73);
             Font=new Font("Microsoft YaHei UI",10);
-            var heading=new Label { Text="正在准备 SIPL 公用版",Bounds=new Rectangle(26,21,448,42),Font=new Font("Microsoft YaHei UI",16,FontStyle.Bold)};
+            var heading=new Label { Text="正在准备 SIPL",Bounds=new Rectangle(26,21,448,42),Font=new Font("Microsoft YaHei UI",16,FontStyle.Bold)};
             note=new Label { Text="检查应用文件…",Bounds=new Rectangle(28,71,446,35) };
             progress=new ProgressBar { Minimum=0,Maximum=1000,Bounds=new Rectangle(30,108,440,9),Style=ProgressBarStyle.Continuous };
             var where=new Label { Text="只需准备一次。模型设置和学习记录保存在当前 Windows 账户下。",ForeColor=Color.FromArgb(75,93,120),Bounds=new Rectangle(28,137,443,53),Font=new Font("Microsoft YaHei UI",9.5f) };

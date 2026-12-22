@@ -6,7 +6,7 @@ import re
 import threading
 import httpx
 
-# SIPL 公用版接收端。另行发布请改为自己的已验证地址，或置空禁用。用户确认前不发送。
+# SIPL 接收端。另行发布请改为自己的已验证地址，或置空禁用。用户确认前不发送。
 ENDPOINT = 'https://sipl-insights.sipl-learning.workers.dev/v1/counts'
 CHAPTERS = (1, 2, 3, 4, 5, 7, 8)
 COUNTS = ('audio', 'teacher', 'guide', 'library', 'practice', 'helpful', 'unclear') + tuple(

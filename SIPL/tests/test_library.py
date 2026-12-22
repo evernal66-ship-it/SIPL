@@ -1,4 +1,4 @@
-"""随公开版运行的检索验收。只读随包资料，内存中构造了长音频反例。"""
+"""随 SIPL 运行的检索验收。只读随包资料，内存中构造了长音频反例。"""
 import unittest, io, sys, re, json, zipfile
 from pathlib import Path
 from unittest.mock import patch
