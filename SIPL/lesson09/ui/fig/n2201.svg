@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 164" width="660" height="164" role="img" aria-label="矩形输入与分离的两段斜坡输出。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M28 123.0L315 123.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M51.0 130L51.0 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="320" y="113.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="64.0" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">x(t)</text>
+<path d="M51.0 123.0L51.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="42.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M107.0 123.0L107.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="107.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M163.0 123.0L163.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="163.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<path d="M219.0 123.0L219.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="219.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">6</text>
+<path d="M275.0 123.0L275.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="275.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">8</text>
+<path d="M51.0 83.91L47.0 83.91" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="42.0" y="88.91" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M107.0 123.0 L107.0 83.91 L163.0 83.91 L163.0 123.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M51.0 83.91 L107.0 83.91" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M350 123.0L637 123.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M373.0 130L373.0 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="642" y="113.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="386.0" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">y(t)</text>
+<path d="M373.0 123.0L373.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="364.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M429.0 123.0L429.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="429.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M485.0 123.0L485.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="485.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<path d="M541.0 123.0L541.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="541.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">6</text>
+<path d="M597.0 123.0L597.0 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="597.0" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">8</text>
+<path d="M373.0 44.82L369.0 44.82" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="364.0" y="49.82" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M429.0 123.0 L485.0 44.82 L485.0 123.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M541.0 123.0 L541.0 44.82 L597.0 123.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M373.0 44.82 L485.0 44.82 L541.0 44.82" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+</g></svg>

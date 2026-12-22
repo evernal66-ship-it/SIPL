@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 158" width="630" height="158" role="img" aria-label="两侧中间段增益为二，其余段增益为一。在正负π处按周期延拓。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M31 117.0L604 117.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M316.0 124L316.0 18" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="609" y="107.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Ω</text>
+<text x="329.0" y="24" text-anchor="start" font-size="16" font-weight="400" fill="#253751">G(Ω)</text>
+<path d="M316.0 77.95 L254.67 77.95 L254.67 38.9 L132.0 38.9 L132.0 77.95 L70.67 77.95" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M254.67 117.0 L254.67 77.95" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M132.0 117.0 L132.0 77.95" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M70.67 117.0 L70.67 77.95" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M316.0 77.95 L377.33 77.95 L377.33 38.9 L500.0 38.9 L500.0 77.95 L561.33 77.95" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M377.33 117.0 L377.33 77.95" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M500.0 117.0 L500.0 77.95" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M561.33 117.0 L561.33 77.95" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M70.67 117.0L70.67 121.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="70.67" y="138.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π</text>
+<path d="M132.0 117.0L132.0 121.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="132.0" y="138.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3π/4</text>
+<path d="M254.67 117.0L254.67 121.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="254.67" y="138.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π/4</text>
+<path d="M316.0 117.0L316.0 121.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.0" y="138.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M377.33 117.0L377.33 121.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="377.33" y="138.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/4</text>
+<path d="M500.0 117.0L500.0 121.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="500.0" y="138.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3π/4</text>
+<path d="M561.33 117.0L561.33 121.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="561.33" y="138.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π</text>
+<path d="M316.0 38.9L312.0 38.9" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.0" y="43.9" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">2</text>
+<text x="304.0" y="71.95" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+</g></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 156" width="610" height="156" role="img" aria-label="相加后的矩形频谱">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M22 115L584 115" stroke="#253751" fill="none" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M300 127L300 10" stroke="#253751" fill="none" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M76 115V79H188V43H412V79H524V115" stroke="#145aca" fill="#e9f3ff" stroke-width="2.7"/>
+<path d="M300 115L300 43" stroke="#253751" fill="none" stroke-width="1.4"/>
+<text x="319" y="33" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">π/50</text>
+<text x="128" y="68" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">π/100</text>
+<text x="470" y="68" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">π/100</text>
+<text x="586" y="105" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="76" y="137" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">-200</text>
+<text x="188" y="137" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">-100</text>
+<text x="300" y="137" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">0</text>
+<text x="412" y="137" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">100</text>
+<text x="524" y="137" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">200</text>
+</g></svg>

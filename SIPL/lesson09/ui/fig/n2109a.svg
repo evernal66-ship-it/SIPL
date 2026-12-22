@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 425" width="790" height="425" role="img" aria-label="采样脉冲谱按十五重复，序列谱和滤波后频谱按二π重复，最后两翼被截短。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M26 110.0L764 110.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M393.5 117L393.5 21" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="769" y="100.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Ω</text>
+<text x="406.5" y="27" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Xₚ(jΩ)</text>
+<path d="M152.9 110.0L152.9 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="152.9" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−15</text>
+<path d="M634.1 110.0L634.1 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="634.1" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">15</text>
+<path d="M393.5 110.0L393.5 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="384.5" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<text x="351.38" y="131.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">−3</text>
+<text x="307.3" y="131.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">−5</text>
+<text x="435.62" y="131.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">3</text>
+<text x="479.7" y="131.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">5</text>
+<path d="M72.69 110.0 L72.69 95.1 L104.78 95.1 L104.78 45.45 L201.02 45.45 L201.02 95.1 L233.1 95.1 L233.1 110.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M313.3 110.0 L313.3 95.1 L345.38 95.1 L345.38 45.45 L441.62 45.45 L441.62 95.1 L473.7 95.1 L473.7 110.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M553.9 110.0 L553.9 95.1 L585.98 95.1 L585.98 45.45 L682.22 45.45 L682.22 95.1 L714.31 95.1 L714.31 110.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="152.9" y="36.45" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">13/2</text>
+<text x="718.31" y="89.1" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3/2</text>
+<path d="M26 247.0L764 247.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M393.5 254L393.5 158" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="769" y="237.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="406.5" y="164" text-anchor="start" font-size="16" font-weight="400" fill="#253751">X(eʲʷ)</text>
+<path d="M152.9 247.0L152.9 251.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="152.9" y="268.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2π</text>
+<path d="M634.1 247.0L634.1 251.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="634.1" y="268.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2π</text>
+<path d="M393.5 247.0L393.5 251.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="384.5" y="268.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<text x="358.38" y="268.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">−2π/5</text>
+<text x="300.3" y="268.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">−2π/3</text>
+<text x="428.62" y="268.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">2π/5</text>
+<text x="486.7" y="268.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">2π/3</text>
+<path d="M72.69 247.0 L72.69 232.1 L104.78 232.1 L104.78 182.45 L201.02 182.45 L201.02 232.1 L233.1 232.1 L233.1 247.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M313.3 247.0 L313.3 232.1 L345.38 232.1 L345.38 182.45 L441.62 182.45 L441.62 232.1 L473.7 232.1 L473.7 247.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M553.9 247.0 L553.9 232.1 L585.98 232.1 L585.98 182.45 L682.22 182.45 L682.22 232.1 L714.31 232.1 L714.31 247.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="152.9" y="173.45" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">13/2</text>
+<text x="718.31" y="226.1" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3/2</text>
+<path d="M26 384.0L764 384.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M393.5 391L393.5 295" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="769" y="374.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="406.5" y="301" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Y(eʲʷ)</text>
+<path d="M152.9 384.0L152.9 388.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="152.9" y="405.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2π</text>
+<path d="M634.1 384.0L634.1 388.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="634.1" y="405.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2π</text>
+<path d="M393.5 384.0L393.5 388.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="384.5" y="405.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<text x="358.38" y="405.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">−2π/5</text>
+<text x="320.35" y="405.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">−π/2</text>
+<text x="428.62" y="405.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">2π/5</text>
+<text x="466.65" y="405.0" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">π/2</text>
+<path d="M92.74 384.0 L92.74 369.1 L104.78 369.1 L104.78 319.45 L201.02 319.45 L201.02 369.1 L213.05 369.1 L213.05 384.0" stroke="#167764" fill="none" stroke-width="2.6"/>
+<path d="M333.35 384.0 L333.35 369.1 L345.38 369.1 L345.38 319.45 L441.62 319.45 L441.62 369.1 L453.65 369.1 L453.65 384.0" stroke="#167764" fill="none" stroke-width="2.6"/>
+<path d="M573.95 384.0 L573.95 369.1 L585.98 369.1 L585.98 319.45 L682.22 319.45 L682.22 369.1 L694.26 369.1 L694.26 384.0" stroke="#167764" fill="none" stroke-width="2.6"/>
+<text x="152.9" y="310.45" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">13/2</text>
+<text x="698.26" y="363.1" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3/2</text>
+</g></svg>

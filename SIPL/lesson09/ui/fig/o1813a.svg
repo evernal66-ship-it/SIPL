@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 713 366" width="713" height="366" role="img" aria-label="幅度向正负三倍载频搬移，两带内的相位均为负斜率直线。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M32 121.0L663 121.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M346.0 128L346.0 21" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="668" y="111.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω/ωc</text>
+<text x="359.0" y="27" text-anchor="start" font-size="16" font-weight="400" fill="#253751">|Y|</text>
+<path d="M97.02 121.0L97.02 125.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="97.02" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−4</text>
+<path d="M159.27 121.0L159.27 125.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="159.27" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M221.51 121.0L221.51 125.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="221.51" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M346.0 121.0L346.0 125.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="337.0" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M470.49 121.0L470.49 125.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="470.49" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M532.73 121.0L532.73 125.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="532.73" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M594.98 121.0L594.98 125.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="594.98" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<path d="M97.02 121.0 L97.02 101.2 L98.06 101.2 L99.1 101.2 L100.13 101.2 L101.17 101.2 L102.21 101.2 L103.24 101.2 L104.28 101.2 L105.32 101.2 L106.36 101.2 L107.39 101.2 L108.43 101.2 L109.47 101.13 L110.51 100.95 L111.54 100.68 L112.58 100.3 L113.62 99.82 L114.66 99.24 L115.69 98.57 L116.73 97.8 L117.77 96.95 L118.81 96.01 L119.84 94.98 L120.88 93.88 L121.92 92.7 L122.96 91.45 L123.99 90.14 L125.03 88.77 L126.07 87.35 L127.11 85.88 L128.14 84.37 L129.18 82.82 L130.22 81.25 L131.26 79.65 L132.29 78.03 L133.33 76.41 L134.37 74.79 L135.4 73.16 L136.44 71.55 L137.48 69.96 L138.52 68.39 L139.55 66.85 L140.59 65.34 L141.63 63.88 L142.67 62.47 L143.7 61.11 L144.74 59.81 L145.78 58.57 L146.82 57.41 L147.85 56.32 L148.89 55.31 L149.93 54.38 L150.97 53.54 L152.0 52.79 L153.04 52.14 L154.08 51.58 L155.12 51.12 L156.15 50.76 L157.19 50.5 L158.23 50.34 L159.27 50.29 L160.3 50.34 L161.34 50.5 L162.38 50.76 L163.41 51.12 L164.45 51.58 L165.49 52.14 L166.53 52.79 L167.56 53.54 L168.6 54.38 L169.64 55.31 L170.68 56.32 L171.71 57.41 L172.75 58.57 L173.79 59.81 L174.83 61.11 L175.86 62.47 L176.9 63.88 L177.94 65.34 L178.98 66.85 L180.01 68.39 L181.05 69.96 L182.09 71.55 L183.13 73.16 L184.16 74.79 L185.2 76.41 L186.24 78.03 L187.28 79.65 L188.31 81.25 L189.35 82.82 L190.39 84.37 L191.43 85.88 L192.46 87.35 L193.5 88.77 L194.54 90.14 L195.57 91.45 L196.61 92.7 L197.65 93.88 L198.69 94.98 L199.72 96.01 L200.76 96.95 L201.8 97.8 L202.84 98.57 L203.87 99.24 L204.91 99.82 L205.95 100.3 L206.99 100.68 L208.02 100.95 L209.06 101.13 L210.1 101.2 L211.14 101.2 L212.17 101.2 L213.21 101.2 L214.25 101.2 L215.29 101.2 L216.32 101.2 L217.36 101.2 L218.4 101.2 L219.44 101.2 L220.47 101.2 L221.51 101.2 L221.51 121.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="159.27" y="41.29" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/√2</text>
+<path d="M470.49 121.0 L470.49 101.2 L471.53 101.2 L472.56 101.2 L473.6 101.2 L474.64 101.2 L475.68 101.2 L476.71 101.2 L477.75 101.2 L478.79 101.2 L479.83 101.2 L480.86 101.2 L481.9 101.2 L482.94 101.13 L483.98 100.95 L485.01 100.68 L486.05 100.3 L487.09 99.82 L488.13 99.24 L489.16 98.57 L490.2 97.8 L491.24 96.95 L492.28 96.01 L493.31 94.98 L494.35 93.88 L495.39 92.7 L496.43 91.45 L497.46 90.14 L498.5 88.77 L499.54 87.35 L500.57 85.88 L501.61 84.37 L502.65 82.82 L503.69 81.25 L504.72 79.65 L505.76 78.03 L506.8 76.41 L507.84 74.79 L508.87 73.16 L509.91 71.55 L510.95 69.96 L511.99 68.39 L513.02 66.85 L514.06 65.34 L515.1 63.88 L516.14 62.47 L517.17 61.11 L518.21 59.81 L519.25 58.57 L520.29 57.41 L521.32 56.32 L522.36 55.31 L523.4 54.38 L524.44 53.54 L525.47 52.79 L526.51 52.14 L527.55 51.58 L528.59 51.12 L529.62 50.76 L530.66 50.5 L531.7 50.34 L532.73 50.29 L533.77 50.34 L534.81 50.5 L535.85 50.76 L536.88 51.12 L537.92 51.58 L538.96 52.14 L540.0 52.79 L541.03 53.54 L542.07 54.38 L543.11 55.31 L544.15 56.32 L545.18 57.41 L546.22 58.57 L547.26 59.81 L548.3 61.11 L549.33 62.47 L550.37 63.88 L551.41 65.34 L552.45 66.85 L553.48 68.39 L554.52 69.96 L555.56 71.55 L556.6 73.16 L557.63 74.79 L558.67 76.41 L559.71 78.03 L560.74 79.65 L561.78 81.25 L562.82 82.82 L563.86 84.37 L564.89 85.88 L565.93 87.35 L566.97 88.77 L568.01 90.14 L569.04 91.45 L570.08 92.7 L571.12 93.88 L572.16 94.98 L573.19 96.01 L574.23 96.95 L575.27 97.8 L576.31 98.57 L577.34 99.24 L578.38 99.82 L579.42 100.3 L580.46 100.68 L581.49 100.95 L582.53 101.13 L583.57 101.2 L584.61 101.2 L585.64 101.2 L586.68 101.2 L587.72 101.2 L588.76 101.2 L589.79 101.2 L590.83 101.2 L591.87 101.2 L592.9 101.2 L593.94 101.2 L594.98 101.2 L594.98 121.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="532.73" y="41.29" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/√2</text>
+<path d="M32 256.0L663 256.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M346.0 329L346.0 173" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="668" y="246.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω/ωc</text>
+<text x="359.0" y="179" text-anchor="start" font-size="16" font-weight="400" fill="#253751">相位</text>
+<path d="M97.02 256.0L97.02 260.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="97.02" y="343.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−4</text>
+<path d="M159.27 256.0L159.27 260.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="159.27" y="343.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M221.51 256.0L221.51 260.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="221.51" y="343.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M346.0 256.0L346.0 260.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="337.0" y="343.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M470.49 256.0L470.49 260.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="470.49" y="343.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M532.73 256.0L532.73 260.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="532.73" y="343.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M594.98 256.0L594.98 260.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="594.98" y="343.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<path d="M221.51 275.13 L159.27 236.87 L97.02 198.61" stroke="#167764" fill="none" stroke-width="2.6"/>
+<circle cx="221.51" cy="275.13" r="3.2" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="210.51" y="294.13" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π/4</text>
+<circle cx="159.27" cy="236.87" r="3.2" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="170.27" y="227.87" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/4</text>
+<circle cx="97.02" cy="198.61" r="3.2" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="108.02" y="189.61" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3π/4</text>
+<path d="M470.49 236.87 L532.73 275.13 L594.98 313.39" stroke="#167764" fill="none" stroke-width="2.6"/>
+<circle cx="470.49" cy="236.87" r="3.2" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="481.49" y="227.87" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/4</text>
+<circle cx="532.73" cy="275.13" r="3.2" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="521.73" y="294.13" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π/4</text>
+<circle cx="594.98" cy="313.39" r="3.2" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="583.98" y="332.39" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3π/4</text>
+</g></svg>

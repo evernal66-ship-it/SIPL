@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 161" width="570" height="161" role="img" aria-label="同一拍延迟信号反馈至左端加法器并且前送至右端加法器。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><text x="37" y="37" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">x[n]</text>
+<path d="M70 31H113" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="126" cy="31" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="126" y="37" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M139 31H429" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="442" cy="31" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="442" y="37" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M455 31H512" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="539" y="37" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">y[n]</text>
+<path d="M284 31V58" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="256.5" y="58.5" width="55" height="31" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="284" y="79.61" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">z⁻¹</text>
+<path d="M284 90V126" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M284 126H126V44" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M284 126H442V44" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="166.0" y="110.5" width="62" height="31" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="197" y="131.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">−k/2</text>
+<rect x="340.0" y="110.5" width="62" height="31" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="371" y="131.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">−k/4</text>
+<text x="284" y="19" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">v[n]</text>
+<circle cx="284" cy="31" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="284" cy="126" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+</g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 200" width="568" height="200" role="img" aria-label="极点为二和三，零点为十七分之七。收敛域 Re s &gt; 3。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M377.44 177.0 L377.44 32.0 L528.0 32.0 L528.0 177.0 L377.44 177.0" stroke="#dceefa" fill="#dceefa" stroke-width="0.5"/>
+<path d="M377.44 177.0 L377.44 32.0" stroke="#145aca" fill="none" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M21 104.5L540 104.5" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M87.91 184L87.91 15" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="545" y="94.5" text-anchor="end" font-size="16" font-weight="400" fill="#253751">σ</text>
+<text x="100.91" y="21" text-anchor="start" font-size="16" font-weight="400" fill="#253751">jω</text>
+<path d="M275.93 99.5l10 10M285.93 99.5l-10 10" stroke="#167764" fill="none" stroke-width="2.45"/>
+<text x="280.93" y="130.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M372.44 99.5l10 10M382.44 99.5l-10 10" stroke="#167764" fill="none" stroke-width="2.45"/>
+<text x="390.44" y="130.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<circle cx="322.29" cy="104.5" r="6" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<text x="322.29" y="86.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">17/7</text>
+<path d="M87.91 104.5L87.91 108.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="78.91" y="125.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<text x="420" y="20" text-anchor="middle" font-size="15" font-weight="400" fill="#145aca">收敛域   Re s &gt; 3</text>
+</g></svg>

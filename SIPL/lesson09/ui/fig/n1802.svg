@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 157" width="550" height="157" role="img" aria-label="波形从负一到零高为二，随后线性降至二时刻的零。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M25 119.0L513 119.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M218.63 126L218.63 18" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="518" y="109.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="231.63" y="24" text-anchor="start" font-size="16" font-weight="400" fill="#253751">f(t)</text>
+<path d="M110.02 119.0L110.02 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="110.02" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<path d="M218.63 119.0L218.63 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="209.63" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M327.23 119.0L327.23 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="327.23" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M435.84 119.0L435.84 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="435.84" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<text x="207.63" y="37.64" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M110.02 119.0 L110.02 42.64 L218.63 42.64 L435.84 119.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+</g></svg>

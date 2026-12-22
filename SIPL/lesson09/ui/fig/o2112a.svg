@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 515" width="720" height="515" role="img" aria-label="两次相乘两次滤波，三角形先去掉外半坡，最后只留下中心两段。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M32 101.0L662 101.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M345.5 108L345.5 18" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="667" y="91.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω/w</text>
+<text x="358.5" y="24" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Xₚ</text>
+<path d="M115.07 101.0L115.07 105.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="115.07" y="122.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−7</text>
+<path d="M180.91 101.0L180.91 105.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="180.91" y="122.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−5</text>
+<path d="M246.74 101.0L246.74 105.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="246.74" y="122.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M345.5 101.0L345.5 105.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="336.5" y="122.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M444.26 101.0L444.26 105.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="444.26" y="122.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M510.09 101.0L510.09 105.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="510.09" y="122.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5</text>
+<path d="M575.93 101.0L575.93 105.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="575.93" y="122.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">7</text>
+<path d="M246.74 101.0 L180.91 44.1 L115.07 101.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="180.91" y="38.1" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/2</text>
+<path d="M444.26 101.0 L510.09 44.1 L575.93 101.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="510.09" y="38.1" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/2</text>
+<path d="M32 228.0L662 228.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M345.5 235L345.5 145" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="667" y="218.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω/w</text>
+<text x="358.5" y="151" text-anchor="start" font-size="16" font-weight="400" fill="#253751">G</text>
+<path d="M115.07 228.0L115.07 232.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="115.07" y="249.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−7</text>
+<path d="M180.91 228.0L180.91 232.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="180.91" y="249.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−5</text>
+<path d="M246.74 228.0L246.74 232.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="246.74" y="249.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M345.5 228.0L345.5 232.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="336.5" y="249.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M444.26 228.0L444.26 232.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="444.26" y="249.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M510.09 228.0L510.09 232.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="510.09" y="249.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5</text>
+<path d="M575.93 228.0L575.93 232.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="575.93" y="249.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">7</text>
+<path d="M246.74 228.0 L180.91 171.1 L180.91 228.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="180.91" y="165.1" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/2</text>
+<path d="M444.26 228.0 L510.09 171.1 L510.09 228.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="510.09" y="165.1" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/2</text>
+<path d="M32 355.0L662 355.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M345.5 362L345.5 272" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="667" y="345.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω/w</text>
+<text x="358.5" y="278" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Gₚ</text>
+<path d="M82.15 355.0L82.15 359.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="82.15" y="376.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−8</text>
+<path d="M147.99 355.0L147.99 359.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="147.99" y="376.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−6</text>
+<path d="M279.66 355.0L279.66 359.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="279.66" y="376.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M345.5 355.0L345.5 359.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="336.5" y="376.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M411.34 355.0L411.34 359.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="411.34" y="376.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M543.01 355.0L543.01 359.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="543.01" y="376.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">6</text>
+<path d="M608.85 355.0L608.85 359.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="608.85" y="376.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">8</text>
+<path d="M345.5 355.0 L279.66 301.77 L279.66 355.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="271.66" y="295.77" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/4</text>
+<path d="M147.99 355.0 L82.15 301.77 L82.15 355.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="74.15" y="295.77" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/4</text>
+<path d="M345.5 355.0 L411.34 301.77 L411.34 355.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="419.34" y="295.77" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/4</text>
+<path d="M543.01 355.0 L608.85 301.77 L608.85 355.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="616.85" y="295.77" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/4</text>
+<path d="M32 482.0L662 482.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M345.5 489L345.5 399" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="667" y="472.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω/w</text>
+<text x="358.5" y="405" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Y</text>
+<path d="M246.74 482.0L246.74 486.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="246.74" y="503.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M279.66 482.0L279.66 486.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="279.66" y="503.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M345.5 482.0L345.5 486.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="336.5" y="503.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M411.34 482.0L411.34 486.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="411.34" y="503.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M444.26 482.0L444.26 486.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="444.26" y="503.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M345.5 482.0 L279.66 428.77 L279.66 482.0" stroke="#167764" fill="none" stroke-width="2.6"/>
+<text x="271.66" y="422.77" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/4</text>
+<path d="M345.5 482.0 L411.34 428.77 L411.34 482.0" stroke="#167764" fill="none" stroke-width="2.6"/>
+<text x="419.34" y="422.77" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/4</text>
+</g></svg>

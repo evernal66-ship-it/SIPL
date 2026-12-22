@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 575 245" width="575" height="245" role="img" aria-label="虚线圆外的浅蓝区域为收敛域，圆周不在域内。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M28 14H368V230H28Z" stroke="#e6f3ff" fill="#e6f3ff" stroke-width="1.75"/>
+<circle cx="198.0" cy="128.0" r="78.17000000000002" fill="white" stroke="none" stroke-width="1.8"/>
+<path d="M276.17 128.0a78.17000000000002 78.17000000000002 0 1 1 -156.34000000000003 0a78.17000000000002 78.17000000000002 0 1 1 156.34000000000003 0" stroke="#91a2bc" fill="none" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M35 128.0L364 128.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M198.0 230L198.0 16" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="369" y="118.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Re z</text>
+<text x="211.0" y="22" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Im z</text>
+<circle cx="237.09" cy="128.0" r="6" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<path d="M114.83 123.0l10 10M124.83 123.0l-10 10" stroke="#167764" fill="none" stroke-width="2.45"/>
+<path d="M237.09 128.0L237.09 132.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="237.09" y="149.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">k/4</text>
+<path d="M119.83 128.0L119.83 132.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="119.83" y="149.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−k/2</text>
+<text x="396" y="77" text-anchor="start" font-size="16" font-weight="400" fill="#145aca">○   零点   k/4</text>
+<text x="396" y="111" text-anchor="start" font-size="16" font-weight="400" fill="#167764">×   极点   −k/2</text>
+<text x="396" y="151" text-anchor="start" font-size="15" font-weight="400" fill="#50627d">浅蓝区域为收敛域</text>
+<text x="396" y="184" text-anchor="start" font-size="18" font-weight="400" fill="#145aca">|z| &gt; k/2</text>
+</g></svg>

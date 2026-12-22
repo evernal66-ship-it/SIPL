@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 506 194" width="506" height="194" role="img" aria-label="电感和一欧姆电阻串联，以电阻电压为输出。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M88 50H397M88 50V154H397M318 50V154" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="88" cy="101" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="88" y="98" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="88" y="116" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="60" y="106" text-anchor="end" font-size="16" font-weight="400" fill="#167764">x(t)</text>
+<path d="M187 50L227 50" stroke="white" fill="none" stroke-width="3.6"/>
+<path d="M187 50a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0" stroke="#145aca" fill="none" stroke-width="2.3"/>
+<text x="207" y="33" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">1 H</text>
+<rect x="288.0" y="84.5" width="60" height="33" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="318" y="106.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">1 Ω</text>
+<circle cx="318" cy="50" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="318" cy="154" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<text x="419" y="61" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">+</text>
+<text x="419" y="151" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">−</text>
+<text x="427" y="107" text-anchor="middle" font-size="17" font-weight="400" fill="#145aca">y(t)</text>
+<circle cx="397" cy="50" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="397" cy="154" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<path d="M318 154L318 164" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M307 164L329 164" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M311 168L325 168" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M315 172L321 172" stroke="#253751" fill="none" stroke-width="1.75"/>
+</g></svg>

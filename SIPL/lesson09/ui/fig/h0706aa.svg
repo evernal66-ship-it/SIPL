@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 206" width="620" height="206" role="img" aria-label="偶对称延拓并将相隔半个周期的值反号。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M31 103.13L581 103.13" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M65.67 179L65.67 16" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="586" y="93.13" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="78.67" y="22" text-anchor="start" font-size="16" font-weight="400" fill="#253751">x(t)</text>
+<path d="M65.67 165.74L61.67 165.74" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="56.67" y="170.74" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<path d="M65.67 103.13 L65.67 40.51 L125.38 40.51 L125.38 103.13 L185.09 103.13 L244.79 103.13 L244.79 165.74 L304.5 165.74 L304.5 165.74 L364.21 165.74 L364.21 103.13 L483.62 103.13 L483.62 40.51 L543.33 40.51 L543.33 103.13" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M65.67 103.13L65.67 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="56.67" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M125.38 103.13L125.38 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="125.38" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T/8</text>
+<path d="M185.09 103.13L185.09 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="185.09" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T/4</text>
+<path d="M244.79 103.13L244.79 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="244.79" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3T/8</text>
+<path d="M304.5 103.13L304.5 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="304.5" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T/2</text>
+<path d="M364.21 103.13L364.21 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="364.21" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5T/8</text>
+<path d="M483.62 103.13L483.62 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="483.62" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">7T/8</text>
+<path d="M543.33 103.13L543.33 107.13" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="543.33" y="193.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T</text>
+<path d="M65.67 40.51L61.67 40.51" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="56.67" y="45.51" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">1</text>
+</g></svg>

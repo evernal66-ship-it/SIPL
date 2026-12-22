@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>SIPL · AI 教师与资料库</title>
+<link rel="icon" href="/assets/mark.svg">
+<link href="/ui/style.css" rel="stylesheet">
+<link href="/assets/sources.css" rel="stylesheet">
+<script src="/assets/sources.js" defer></script>
+<script src="/ui/feedback.js" defer></script>
+<link href="/ui/library.css" rel="stylesheet">
+<script src="/ui/library.js" defer></script>
+<script src="/ui/recommend.js" defer></script>
+<script src="/assets/account.js" defer></script>
+<link href="/assets/account.css" rel="stylesheet">
+<script src="/assets/picker.js" defer></script>
+<link href="/assets/picker.css" rel="stylesheet">
+<link href="/ui/math/katex.min.css" rel="stylesheet">
+<script src="/ui/math/katex.min.js" defer></script>
+<script src="/ui/exam.js" defer></script>
+<script src="/ui/main.js" defer></script>
+<link href="/assets/system.css" rel="stylesheet">
+<link href="/ui/classroom.css" rel="stylesheet">
+<link href="/ui/exam.css" rel="stylesheet">
+</head>
+<body>
+<header class="siplTop"><div class="siplTopInner"><div class="siplBrand"><a class="siplLogo" href="/" aria-label="SIPL 首页" title="Signal Intelligence &amp; Processing Learning Agent"><img width="32" height="32" src="/assets/mark.svg" alt="">SIPL</a><a class="homeLink" href="/#home"><svg class="glyph" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 11 9-8 9 8v10h-6v-7H9v7H3z"/></svg>回到主页</a></div><div class="siplTabs" role="navigation" aria-label="主导航"><a href="/#audio" data-primary="audio" >信号处理</a><a href="/classroom#ask" data-primary="teacher" aria-current="page">AI 教学</a><a href="/classroom#library" data-primary="library" >教材与题库</a><a href="/guide" data-primary="guide" >源码讲解</a></div><div class="siplCorner"><button class="gear" id="tutorSettings" hidden title="账号与模型设置"><svg class="glyph" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6h7m4 0h7M3 12h2m4 0h12M3 18h12m4 0h2M10 4h4v4h-4zM5 10h4v4H5zM15 16h4v4h-4z"/></svg>设置</button></div></div></header>
+<div class="siplApp">
+ <aside id="teachNav" class="siplRail" aria-label="教学功能"><h3>学习</h3><a href="#ask" data-teachnav="ask"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1-5a9 9 0 1 1 17-4ZM8 10h8m-8 4h5"/></svg>问老师</a><a href="#learn" data-teachnav="learn"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 16 17 3l4 4L8 20l-5 1ZM14 6l4 4M12 21h9"/></svg>练习室</a><a href="#memory" data-teachnav="memory"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 3h16v18H4zM8 8h8m-8 4h8m-8 4h4"/></svg>我的学习卡</a><h3>教学管理</h3><a href="#teaching" data-teachnav="teaching"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z"/></svg>教学方法</a><a href="#pool" data-teachnav="pool"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v18l-7-5-7 5z"/></svg>教学样本</a>
+ <div class="railEnd"><a href="#library" data-open-library><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v15"/></svg>教材与题库</a></div></aside>
+ <aside id="shelfNav" class="siplRail" aria-label="教材目录" hidden><h3>主教材</h3><button type="button" data-shelf="main"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v15"/></svg>郑君里教材</button><button type="button" data-shelf="comment"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 3h16v18H4zM8 8h8m-8 4h8m-8 4h4"/></svg>教与写的记忆</button><button type="button" data-shelf="exam"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 16 17 3l4 4L8 20l-5 1ZM14 6l4 4M12 21h9"/></svg>期末 B 卷</button><h3>补充学习</h3><button type="button" data-shelf="opp"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v15"/></svg>奥本海姆</button><button type="button" data-shelf="mit"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 5h1M4 12h1M4 19h1M9 5h12M9 12h12M9 19h12"/></svg>MIT 课程</button><button type="button" data-shelf="translated"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 2h14v20H5zM8 6h8M8 11h1m3 0h1m3 0h.1M8 15h1m3 0h1m3 0h.1M8 18h1m3 0h1"/></svg>中文习题</button><h3>资料管理</h3><button type="button" data-shelf="book"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 5h8l2 3h10v12H2z"/></svg>本机 PDF</button><button type="button" data-shelf="all"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/></svg>全部资料</button></aside>
+ <main id="page" class="siplMain"><p>正在读取本机学习资料…</p></main>
+</div>
+<dialog id="confirm"><form method="dialog"><h2 id="warn">确认删除？</h2><p id="why"></p><div class="row end"><button value="cancel" class="light">取消</button><button value="yes" class="red">确认删除</button></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

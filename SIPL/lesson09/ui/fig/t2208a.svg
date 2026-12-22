@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" width="720" height="160" role="img" aria-label="按四千赫兹周期重复的 V 形采样频谱，频带边界恰好相接。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M22 124.0L674 124.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M346.5 131L346.5 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="679" y="114.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">f / kHz</text>
+<text x="359.5" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Xₚ(f)</text>
+<path d="M48.86 124.0L48.86 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="48.86" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−10</text>
+<path d="M108.39 124.0L108.39 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="108.39" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−8</text>
+<path d="M167.92 124.0L167.92 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="167.92" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−6</text>
+<path d="M227.44 124.0L227.44 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="227.44" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−4</text>
+<path d="M286.97 124.0L286.97 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="286.97" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M346.5 124.0L346.5 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="337.5" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M406.03 124.0L406.03 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="406.03" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M465.56 124.0L465.56 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="465.56" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<path d="M525.08 124.0L525.08 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="525.08" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">6</text>
+<path d="M584.61 124.0L584.61 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="584.61" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">8</text>
+<path d="M644.14 124.0L644.14 128.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="644.14" y="145.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">10</text>
+<path d="M48.86 124.0 L48.86 51.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M167.92 124.0 L167.92 51.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M286.97 124.0 L286.97 51.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M406.03 124.0 L406.03 51.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M525.08 124.0 L525.08 51.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M644.14 124.0 L644.14 51.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M48.86 51.5 L108.39 124.0 L167.92 51.5 L227.44 124.0 L286.97 51.5 L346.5 124.0 L406.03 51.5 L465.56 124.0 L525.08 51.5 L584.61 124.0 L644.14 51.5" stroke="#145aca" fill="none" stroke-width="2.6"/>
+</g></svg>

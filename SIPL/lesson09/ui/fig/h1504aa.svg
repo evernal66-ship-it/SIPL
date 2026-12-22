@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 244" width="630" height="244" role="img" aria-label="开关频谱在π的整数倍上为权重π的冲激，乘积频谱为间距π、高二分之一的三角形序列。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M32 94.0L604 94.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M316.5 101L316.5 17" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="609" y="84.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Ω</text>
+<text x="329.5" y="23" text-anchor="start" font-size="16" font-weight="400" fill="#253751">P(Ω)</text>
+<path d="M144.85 94.0L144.85 39.45" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M316.5 94.0L316.5 39.45" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M488.15 94.0L488.15 39.45" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M144.85 94.0L144.85 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="144.85" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π</text>
+<path d="M316.5 94.0L316.5 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.5" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M488.15 94.0L488.15 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="488.15" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π</text>
+<text x="292.5" y="34.45" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π</text>
+<path d="M32 210.0L604 210.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M316.5 217L316.5 133" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="609" y="200.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Ω</text>
+<text x="329.5" y="139" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Y(Ω)</text>
+<path d="M101.94 210.0 L144.85 155.45 L187.76 210.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M273.59 210.0 L316.5 155.45 L359.41 210.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M445.24 210.0 L488.15 155.45 L531.06 210.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M144.85 210.0L144.85 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="144.85" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π</text>
+<path d="M316.5 210.0L316.5 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.5" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M488.15 210.0L488.15 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="488.15" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π</text>
+<path d="M273.59 210.0L273.59 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="273.59" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π/4</text>
+<path d="M359.41 210.0L359.41 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="359.41" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/4</text>
+<text x="292.5" y="150.45" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/2</text>
+</g></svg>

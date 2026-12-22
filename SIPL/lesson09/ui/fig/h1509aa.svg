@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 634 248" width="634" height="248" role="img" aria-label="上图为余弦谱的两条谱线。下图为加上常数一后的三条谱线。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M32 94.0L604 94.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M316.5 101L316.5 17" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="609" y="84.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="329.5" y="23" text-anchor="start" font-size="16" font-weight="400" fill="#253751">S(ω)</text>
+<path d="M182.11 94.0L182.11 55.04" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="182.11" y="48.04" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">π</text>
+<path d="M450.89 94.0L450.89 55.04" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="450.89" y="48.04" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">π</text>
+<path d="M182.11 94.0L182.11 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="182.11" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−ω₀</text>
+<path d="M316.5 94.0L316.5 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.5" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M450.89 94.0L450.89 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="450.89" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">ω₀</text>
+<text x="112" y="18" text-anchor="middle" font-size="16" font-weight="400" fill="#167764">cos(ω₀t)</text>
+<path d="M32 210.0L604 210.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M316.5 217L316.5 133" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="609" y="200.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="329.5" y="139" text-anchor="start" font-size="16" font-weight="400" fill="#253751">S(ω)</text>
+<path d="M182.11 210.0L182.11 182.73" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="182.11" y="175.73" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">π</text>
+<path d="M450.89 210.0L450.89 182.73" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="450.89" y="175.73" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">π</text>
+<path d="M316.5 210.0L316.5 155.45" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="296.5" y="151.45" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">2π</text>
+<path d="M182.11 210.0L182.11 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="182.11" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−ω₀</text>
+<path d="M316.5 210.0L316.5 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.5" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M450.89 210.0L450.89 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="450.89" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">ω₀</text>
+<text x="112" y="134" text-anchor="middle" font-size="16" font-weight="400" fill="#167764">1 + cos(ω₀t)</text>
+</g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 722 228" width="722" height="228" role="img" aria-label="串联电感、电阻电流源与电容并联的电路。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M90 54H655M90 54V191H655" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="90" cy="124" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="90" y="121" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="90" y="139" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="62" y="129" text-anchor="end" font-size="16" font-weight="400" fill="#167764">x(t)</text>
+<path d="M170 54L210 54" stroke="white" fill="none" stroke-width="3.6"/>
+<path d="M170 54a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0" stroke="#145aca" fill="none" stroke-width="2.3"/>
+<text x="190" y="37" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">1/4 H</text>
+<path d="M241 54L278 54" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="257" y="39" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">iL(t)</text>
+<path d="M325 54L325 191" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="325" cy="54" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="325" cy="191" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<path d="M423 54L423 191" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="423" cy="54" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="423" cy="191" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<path d="M617 54L617 191" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="617" cy="54" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="617" cy="191" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<rect x="288.0" y="108.0" width="74" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="325" y="129.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">1/3 Ω</text>
+<circle cx="423" cy="124" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<path d="M423 136L423 112" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="449" y="130" text-anchor="start" font-size="16" font-weight="400" fill="#167764">iₛ(t)</text>
+<path d="M617 120L617 128" stroke="white" fill="none" stroke-width="4"/>
+<path d="M600 119L634 119" stroke="#145aca" fill="none" stroke-width="2.5"/>
+<path d="M600 129L634 129" stroke="#145aca" fill="none" stroke-width="2.5"/>
+<text x="592" y="129" text-anchor="end" font-size="16" font-weight="400" fill="#145aca">1 F</text>
+<circle cx="655" cy="54" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="655" cy="191" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="668" y="77" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">+</text>
+<text x="668" y="173" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">−</text>
+<text x="677" y="131" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">vC(t)</text>
+<path d="M325 191L325 201" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M314 201L336 201" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M318 205L332 205" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M322 209L328 209" stroke="#253751" fill="none" stroke-width="1.75"/>
+</g></svg>

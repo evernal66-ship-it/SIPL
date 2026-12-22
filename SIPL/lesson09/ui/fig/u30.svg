@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 197" width="580" height="197" role="img" aria-label="两个一欧姆电阻和两个一法拉电容交叉连接，交点不相连">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M79 40L501 40" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="80" cy="40" r="4" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="501" cy="40" r="4" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="134" cy="40" r="4" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="446" cy="40" r="4" fill="#253751" stroke="none" stroke-width="1.8"/>
+<rect x="256.5" y="25.5" width="67" height="29" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="290" y="45.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">1 Ω</text>
+<path d="M79 156L501 156" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="80" cy="156" r="4" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="501" cy="156" r="4" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="134" cy="156" r="4" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="446" cy="156" r="4" fill="#253751" stroke="none" stroke-width="1.8"/>
+<rect x="256.5" y="141.5" width="67" height="29" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="290" y="161.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">1 Ω</text>
+<text x="80" y="24" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="80" y="185" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="80" y="103" text-anchor="middle" font-size="20" font-weight="400" fill="#253751">v₁(t)</text>
+<text x="501" y="24" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="501" y="185" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="501" y="103" text-anchor="middle" font-size="20" font-weight="400" fill="#253751">v₂(t)</text>
+<path d="M134 40L351.77074736689303 120.96604709794742" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M359.26925263310693 123.75395290205257L446 156" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M356.99807074959017 106.90634972379645L346.5434239841959 135.02574447209838" stroke="#145aca" fill="none" stroke-width="2.7"/>
+<path d="M364.49657601580407 109.6942555279016L354.0419292504098 137.81365027620353" stroke="#145aca" fill="none" stroke-width="2.7"/>
+<text x="368.52" y="102.36" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">1 F</text>
+<path d="M446 40L228.22925263310694 120.96604709794742" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M220.7307473668931 123.75395290205257L134 156" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M233.4565760158041 135.02574447209838L223.00192925040977 106.90634972379645" stroke="#145aca" fill="none" stroke-width="2.7"/>
+<path d="M225.95807074959026 137.81365027620353L215.50342398419593 109.6942555279016" stroke="#145aca" fill="none" stroke-width="2.7"/>
+<text x="211.48000000000002" y="102.36" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">1 F</text>
+</g></svg>

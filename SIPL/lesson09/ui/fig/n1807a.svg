@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 156" width="660" height="156" role="img" aria-label="从负三到三每隔二分之一出现一根权重为一的冲激。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M38 119.0L627 119.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M331.0 126L331.0 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="632" y="109.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Ω</text>
+<text x="344.0" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">V(jΩ)</text>
+<path d="M97.58 119.0L97.58 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="97.58" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M175.38 119.0L175.38 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="175.38" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M253.19 119.0L253.19 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="253.19" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<path d="M331.0 119.0L331.0 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="322.0" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M408.81 119.0L408.81 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="408.81" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M486.62 119.0L486.62 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="486.62" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M564.42 119.0L564.42 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="564.42" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M97.58 119.0L97.58 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M136.48 119.0L136.48 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M175.38 119.0L175.38 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M214.29 119.0L214.29 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M253.19 119.0L253.19 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M292.1 119.0L292.1 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M331.0 119.0L331.0 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M369.9 119.0L369.9 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M408.81 119.0L408.81 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M447.71 119.0L447.71 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M486.62 119.0L486.62 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M525.52 119.0L525.52 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M564.42 119.0L564.42 57.35" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="126" y="29" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">每根冲激的权重均为 1</text>
+</g></svg>

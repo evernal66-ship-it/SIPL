@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678 265" width="678" height="265" role="img" aria-label="源与两只电阻串联，电容初态电流向上，电感初态源下正上负。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M84 67H592M84 67V229H592M352 67V229M529 67V229" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="352" cy="67" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="352" cy="229" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="529" cy="67" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="529" cy="229" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="84" cy="150" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="84" y="147" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="84" y="165" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="56" y="155" text-anchor="end" font-size="16" font-weight="400" fill="#167764">3/s</text>
+<rect x="120.0" y="51.0" width="70" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="155" y="72.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">0.5 Ω</text>
+<rect x="227.0" y="51.0" width="70" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="262" y="72.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">0.5 Ω</text>
+<path d="M441 67L441 229" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="441" cy="67" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="441" cy="229" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<rect x="323.5" y="131.0" width="57" height="34" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="352" y="153.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">1/s</text>
+<circle cx="441" cy="148" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<path d="M441 160L441 136" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="467" y="154" text-anchor="start" font-size="16" font-weight="400" fill="#167764">2</text>
+<rect x="500.0" y="85.0" width="58" height="28" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="529" y="104.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">1 Ω</text>
+<rect x="500.0" y="130.0" width="58" height="28" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="529" y="149.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">s</text>
+<circle cx="529" cy="192" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="529" y="189" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="529" y="207" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="557" y="197" text-anchor="start" font-size="16" font-weight="400" fill="#167764">2</text>
+<text x="366" y="32" text-anchor="middle" font-size="15" font-weight="400" fill="#167764">等效电流源向上，串联电压源下端为正</text>
+<path d="M352 229L352 239" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M341 239L363 239" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M345 243L359 243" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M349 247L355 247" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="592" cy="67" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="592" cy="229" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="611" y="80" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">+</text>
+<text x="611" y="222" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">−</text>
+<text x="624" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="#145aca">Y(s)</text>
+</g></svg>

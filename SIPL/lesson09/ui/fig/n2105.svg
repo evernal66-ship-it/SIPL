@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 619 210" width="619" height="210" role="img" aria-label="仅第一只积分器的输出参与反馈，另两路前向支路相加。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><text x="32" y="51" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">X(s)</text>
+<path d="M61 45H105" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="118" cy="45" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="118" y="51" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M131 45H188" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="188.0" y="27.5" width="64" height="35" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="220" y="51.27" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">1/s</text>
+<path d="M252 45H370" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="370.0" y="27.5" width="64" height="35" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="402" y="51.27" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">2</text>
+<circle cx="509" cy="45" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="509" y="51" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M434 45H496" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M522 45H566" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="587" y="51" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">Y(s)</text>
+<path d="M303 45V125H370" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="370.0" y="107.5" width="64" height="35" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="402" y="131.27" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">1/s</text>
+<path d="M434 125H509V58" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M303 125V182H252" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="188.0" y="165.0" width="64" height="34" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="220" y="188.27" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−k</text>
+<path d="M188 182H118V58" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="303" cy="45" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="303" cy="125" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+</g></svg>

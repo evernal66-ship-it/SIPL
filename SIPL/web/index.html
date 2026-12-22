@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>SIPL · 语音工作台 · Signal Intelligence &amp; Processing Learning Agent</title>
+<link rel="stylesheet" href="/assets/app.css">
+<link rel="icon" href="/assets/mark.svg">
+<link rel="stylesheet" href="/assets/sources.css">
+<script defer src="/assets/sources.js"></script>
+<script defer src="/assets/plots.js"></script>
+<link rel="stylesheet" href="/assets/analysis.css">
+<script defer src="/assets/analysis.js"></script>
+<script defer src="/assets/import.js"></script>
+<script defer src="/assets/long.js"></script>
+<script defer src="/assets/studio.js"></script>
+<script defer src="/assets/account.js"></script>
+<link rel="stylesheet" href="/assets/account.css">
+<script defer src="/assets/picker.js"></script>
+<link rel="stylesheet" href="/assets/picker.css">
+<script defer src="/assets/workbench.js"></script>
+<script defer src="/assets/app.js"></script>
+<style id="surveyStyle">
+.longResult{background:#fff;padding:20px 24px;margin-bottom:16px;border:1px solid #d3d8e2;border-radius:15px;line-height:1.65;color:#19253b}
+.surveyTitle,.surveyTitle div,.surveyScale,#scanBox{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}.surveyTitle h2{font-size:19px;margin:0}
+.surveyMetrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(134px,1fr));gap:10px;margin:14px 0 20px}
+.surveyMetrics span,.surveyScale,.longResult p,#scanBox{color:#515a6a;font-size:13px;line-height:1.75}.longResult p{margin:10px 0 0}
+.surveyMetrics b{display:block;font-size:18px;line-height:1.5;font-variant-numeric:tabular-nums}
+.surveyGraph{display:grid;grid-template-columns:70px minmax(0,1fr);font-size:13px;line-height:31px}
+.surveyGraph svg{height:94px;width:100%;display:block}.surveyScale{margin-left:70px}
+.surveyRows{overflow:auto;margin:12px 0;max-height:350px}.surveyRows table{width:100%;font-size:13px;text-align:left;white-space:nowrap;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.surveyRows thead{position:sticky;top:0;background:#eff1f6}.surveyRows th,.surveyRows td{padding:9px 8px;text-align:left;border-bottom:1px solid #d9dee8}
+.surveyRows tr.here{background:#e8ecf3}.surveyRows button{font-size:14px;color:#15294d}
+#scanBox{margin-top:12px;background:#eceff5;padding:10px 12px}#scanSettings{width:100%}
+@media print{.surveyRows{overflow:visible;max-height:none}.surveyRows table,.surveyRows td,.surveyRows th{white-space:normal;padding:4px;font-size:11px}.surveyRows tr{break-inside:avoid}}
+</style><link rel="stylesheet" href="/assets/system.css">
+<link rel="stylesheet" href="/assets/studio.css">
+<link rel="stylesheet" href="/assets/workbench.css">
+
+</head>
+<body class="atPortal">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+ <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.4a1 1 0 0 1 1.5-.87l13.1 7.6a1 1 0 0 1 0 1.74l-13.1 7.6A1 1 0 0 1 6 19.6Z"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+ <symbol id="i-rewind" viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></symbol>
+ <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+ <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+ <symbol id="i-cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+ <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9h4l5-5v16l-5-5H4zM16 9c2 1.8 2 4.2 0 6m3-9q6 6 0 12"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-upRight" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+ <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1 6M4 5v6h6"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4v-4H2V6a2 2 0 0 1 2-2Z M7 9h10M7 13h6"/></symbol>
+ <symbol id="i-spark" viewBox="0 0 24 24"><path d="M10 4c.6 6 2.4 8 8 9-5.6.7-7.5 3-8 8-.8-5-2.3-7-8-8 5.5-1 7-3 8-9Zm9-2v6m-3-3h6"/></symbol>
+ <symbol id="i-lock" viewBox="0 0 24 24"><path d="M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></symbol>
+ <symbol id="i-bars" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-16v20m5-16v12m4-8v4"/></symbol>
+ <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM9 14h6m-6 3h4M14 3v5h5"/></symbol>
+</svg>
+<header class="siplTop"><div class="siplTopInner"><div class="siplBrand"><a class="siplLogo" href="/#home" aria-label="SIPL 首页" title="Signal Intelligence &amp; Processing Learning Agent"><img width="32" height="32" src="/assets/mark.svg" alt="">SIPL</a><a class="homeLink" href="/#home"><svg class="glyph" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m3 11 9-8 9 8v10h-6v-7H9v7H3z"/></svg>回到主页</a></div><div class="siplTabs" role="navigation" aria-label="主导航"><a href="/#audio" data-primary="audio" aria-current="page">信号处理</a><a href="/classroom#ask" data-primary="teacher" >AI 教学</a><a href="/classroom#library" data-primary="library" >教材与题库</a><a href="/guide" data-primary="guide" >源码讲解</a></div><div class="siplCorner"><span id="apiState" class="siplMode"><i></i>本机处理</span><button class="appSettings gear" id="appSettings" hidden title="账号与模型设置" aria-label="账号与模型设置"><svg class="glyph" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6h7m4 0h7M3 12h2m4 0h12M3 18h12m4 0h2M10 4h4v4h-4zM5 10h4v4H5zM15 16h4v4h-4z"/></svg>设置</button></div></div></header>
+    <div class="topAlerts"><div class="notice" id="problem" role="alert" hidden></div>
+ <div class="notice" id="dirty" role="status" hidden>参数已调整，图和分数仍属于上次分析。<button class="bare" id="undo">撤销参数改动</button></div>
+ <div id="loading" hidden role="status"><span class="spinner"></span>正在本机测量录音、比较处理方案…</div>
+ </div>
+    <main id="portal" class="portal">
+     <div class="portalCaption"><h1>信号与系统学习助手</h1><p>Signal Intelligence &amp; Processing Learning Agent</p></div>
+     <div class="choices">
+       <button class="choice" id="processPath">
+        <span class="scenery audioArt"><img src="/assets/flow.svg" alt=""></span>
+        <span class="choiceInfo"><b>信号处理</b>
+         <span>分析与处理录音，查看频谱、转写和智能解读。</span>
+         <strong id="processAction">开始分析 <svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></strong>
+        </span>
+       </button>
+       <a class="choice teacherPath" href="/classroom#ask">
+        <span class="scenery teachArt"><img src="/assets/book.svg" alt=""></span>
+        <span class="choiceInfo"><b>AI 教学</b>
+         <span>向老师提问，按郑君里的教材顺序学概念、做练习。</span>
+         <strong>进入课堂 <svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></strong>
+        </span>
+       </a>
+     </div>
+     <div id="offlinePortal" hidden><span>当前为本机模式，AI 深度讲解与录音智能解读暂不可用。</span><button type="button" class="appSettings" hidden>配置模型</button></div>
+    </main>
+    <main id="entry" class="entry" hidden>
+     <div id="resumeBar" hidden><button id="resume"><svg class="glyph" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 12H5m6 6-6-6 6-6"/></svg>返回上次分析<span id="resumeName"></span></button></div>
+     <section id="welcome">
+      <img src="/assets/flow.svg" class="flowArt" alt="">
+      <div class="welcomeCopy">
+       <div class="introName"><svg class="glyph" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-12v6m4-10v14m4-9v4"/></svg>语音分析</div>
+       <h1>从一段录音开始</h1>
+       <p>导入或拖入音频，自动分析并推荐处理方案。<br>试听前后差别，查看频谱、人声与文字。</p>
+       <div class="welcomeActions">
+       <button id="import" class="action"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>导入录音</button>
+       <button id="micEntry" class="outlined"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 10a7 7 0 0 0 14 0M12 17v4m-4 0h8"/></svg>现场录音</button></div>
+       <p class="privacyLine"><svg class="glyph" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg><span id="startPolicy">录音和转写留在本机。</span></p>
+      </div>
+     </section>
+     <section class="examples">
+       <h2>用示例体验 <small>只在本机分析</small></h2>
+       <div class="sampleGrid">
+       <button id="readSample" class="sample"><span class="sampleArt"><img src="/assets/read-sample.svg" alt=""></span><span><b>中文朗读<span>13 秒</span></b><small>比较降噪效果，体验普通话转写</small></span><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+       <button id="resetDemo" class="sample"><span class="sampleArt tone"><img src="/assets/course-sample.svg" alt=""></span><span><b>合成口令示例<span>4 秒</span></b><small>复现三声口令检测，逐帧核对评分</small></span><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+       </div>
+     </section>
+     <footer class="entryFooter"><span>Signal Intelligence &amp; Processing Learning Agent</span><a href="/guide#lab">第一次使用？查看项目导读 <svg class="glyph" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></footer>
+    </main>
+    <div class="siplApp" id="analysisApp" hidden>
+     <aside class="siplRail" id="analysisRail"><div class="railHead"><button id="newSession"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16m-8-8h16"/></svg>新建分析</button></div><h3>录音</h3><button type="button" data-viewpage="survey"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 1 18 0 9 9 0 0 1-18 0Zm9-5v5l4 2"/></svg>全程概览</button><button type="button" data-viewpage="overview"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>分析总览</button><button type="button" data-viewpage="voice"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-12v6m4-10v14m4-9v4"/></svg>人声与转写</button><button type="button" data-viewpage="plots"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 3v17h18M8 15v-5m5 5V5m5 10V8"/></svg>图表与数据</button><h3>解读与学习</h3><button type="button" data-viewpage="agent"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z"/></svg>智能解读</button><button type="button" data-viewpage="lab"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6h7m4 0h7M3 12h2m4 0h12M3 18h12m4 0h2M10 4h4v4h-4zM5 10h4v4H5zM15 16h4v4h-4z"/></svg>课程实验</button>
+     <div class="railEnd"><a href="/classroom#recording" class="toTeacher"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1-5a9 9 0 1 1 17-4ZM8 10h8m-8 4h5"/></svg>让老师讲本段</a>
+     <a href="/guide#improve"><svg class="glyph" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v15"/></svg>改进与优化</a></div></aside>
+     <main class="siplMain workArea">
+      <div class="headline"><div class="filehead"><div class="titleline"><h1 id="filename">合成口令</h1><span class="tag" id="source">DEMO</span></div><p id="metadata" class="meta">正在本机分析示例…</p></div>
+<div class="filebuttons"><button class="bare" id="openSurvey" hidden>全程概览</button><div class="download"><button id="download" class="action" disabled aria-expanded="false"><svg><use href="#i-save"/></svg><span id="exportLabel">导出结果</span><svg class="tiny"><use href="#i-down"/></svg></button>
+    <div class="popup" id="exports" hidden>
+     <button id="saveReport">图文报告 <small>HTML</small></button>
+     <button id="saveRecommendation">推荐音轨 <small>WAV</small></button>
+     <button id="allFiles">完整结果包 <small>ZIP</small></button>
+     <details id="moreExports"><summary>更多格式</summary>
+      <button id="saveFigures">全部高清图 <small>ZIP</small></button>
+      <button id="onlyAudio">课程输出 <small>WAV</small></button><button id="enhancedAudio" hidden>人声增强 <small>WAV</small></button>
+      <button id="altAudio" hidden>备选处理 <small>WAV</small></button>
+      <button id="clipsAudio" hidden>人声片段拼接 <small>WAV</small></button>
+      <button id="sourceAudio" hidden>分析用音频 <small>WAV</small></button><button id="onlyJson">测量记录 <small>JSON</small></button>
+     </details>
+    </div>
+   </div></div></div>
+      <div class="notice" id="paramsAlert" hidden>本页展示最近一次分析。<button class="bare" data-to="lab">查看待应用参数 →</button></div>
+      <div id="workspace" hidden>
+    <section data-zone="survey" hidden><section id="longResult" class="longResult" hidden aria-label="整段分析"></section>
+ </section>
+    <section data-zone="overview">
+     <section class="verdict" aria-label="本机处理建议">
+       <div class="finding"><div class="overline"><span id="soundKind"></span><span id="findingStatus">本机分析完成</span></div>
+        <h2 id="findingTitle"></h2><p id="findingReason"></p></div>
+       <div class="verdictOps"><button class="outlined" id="comparePlan">比较处理方案</button>
+        <button class="bare" id="readInsight" data-page="agent"><svg><use href="#i-spark"/></svg><span id="insightLink">智能解读</span> →</button></div>
+       <div id="snap" aria-label="分析结论"></div>
+     </section>
+     <section class="studio" aria-label="音频与时频图">
+     <div class="toolbar">
+      <div class="trackLine"><div class="group" id="track" aria-label="快速对比"><button data-track="0">原声</button><button id="quickTrack" data-track="1">推荐音轨</button></div>
+       <select id="trackSelect" aria-label="切换试听音轨"></select></div>
+      <div class="views" id="views" aria-label="信号视图"><button class="selected" data-view="wave">波形</button><button data-view="heat">语谱图</button><button data-view="fft">频谱</button><button data-view="energy">课程能量</button></div>
+     </div>
+     <div id="visual">
+      <canvas id="signal" tabindex="0" aria-label="当前波形。点击时间位置或用左右键调整播放位置。"></canvas>
+      <div id="hover" hidden></div>
+     </div>
+     <div class="playbar">
+      <button id="restart" aria-label="回到开头"><svg><use href="#i-rewind"/></svg></button>
+      <button id="play" class="play" aria-label="播放"><svg><use href="#i-play"/></svg></button>
+      <span id="elapsed" class="time">0.00</span><input id="seek" aria-label="播放位置" type="range" min="0" max="4" step="0.001" value="0"><span id="duration" class="time">4.00 s</span>
+      <div class="volume"><svg><use href="#i-volume"/></svg><input id="volume" aria-label="播放音量" type="range" min="0" max="1" value=".22" step=".01"></div>
+     </div>
+     <p id="viewnote"></p>
+     <audio id="audio" preload="metadata"></audio>
+    </section>
+    
+     
+     <div class="nextSteps"><button class="bare" id="goDetail">查看高清图表 <svg class="glyph" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button><button class="bare" id="openAssessment">查看课程评分 <svg class="glyph" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+    </section>
+    <section data-zone="plots" hidden><section class="box figures" id="detail">
+   <div class="row"><h2>高清图表 <span class="count" id="piccount"></span></h2>
+    <div class="imageActions"><button id="zoom" class="bare">放大查看</button>
+     <button id="savePic" class="outlined"><svg><use href="#i-save"/></svg>保存 PNG</button>
+     <button id="reportHere" class="action">保存图文报告</button></div>
+   </div>
+   <div id="plotTabs" aria-label="详细图表选择">
+     <button class="bare" id="chartBack" aria-label="上一张图">‹</button>
+     <select id="chartSelect" aria-label="选择高清图"></select>
+     <button class="bare" id="chartNext" aria-label="下一张图">›</button>
+     <div class="chartPins"><button data-pic="spectrum">频谱</button><button data-pic="fullband">全频语谱图</button><button data-pic="choice">处理对比</button></div>
+   </div>
+   <div id="plotStage">
+    <button id="imgClick" aria-label="放大当前高清图"><img id="detailPic" alt="本轮测量图" hidden></button>
+    <div id="imgState" role="status"></div>
+   </div>
+   <div class="readPlot"><b id="readName"></b><p id="readNote"></p></div>
+  </section>
+  <details class="box dataFold"><summary>音质、频带与详细测量</summary><section class="box detailstats" id="analysisDetails">
+   <div class="row"><h2>测量结果</h2><span class="muted">同一段录音 · 同一采样率</span></div>
+   <div id="qualitySummary"></div>
+   <div id="metricsTable"></div>
+   <details id="detailMeasures"><summary>各频带能量与测量方法</summary><div id="bandTable"></div></details>
+   <details id="soundDetails" hidden><summary>原声里有哪些声音？找到相似片段并对比试听</summary><div id="soundTable"></div></details>
+   
+  </section></details>
+  <div id="plotBook"></div></section>
+    <section data-zone="voice" hidden>
+      <section class="box scriptBox">
+       <div class="row">
+        <div><h2 id="scriptTitle">普通话转写</h2><p class="scriptAbout" id="scriptIntro"></p></div>
+        <div class="scriptOps"><button class="outlined" id="saveTxt" hidden>导出 TXT</button><button class="outlined" id="saveSrt" hidden>字幕 SRT</button>
+         <button class="action" id="transcribe">本机转写</button></div>
+       </div>
+       <div id="scriptState" role="status"></div>
+       <div id="scriptLines"></div><audio id="linePlayer" preload="none" hidden></audio>
+      </section>
+      <p class="policyLine" id="clipScope"></p>
+      <section class="box clipsbox">
+     <div class="row"><h2><span id="cliptitle">候选口令</span> <span class="count" id="clipcount"></span></h2>
+      <div id="clipSwitch" hidden><button data-list="voice">人声模型</button><button data-list="course">课程能量法</button></div><span class="muted" id="cliphint">点击试听各段</span></div>
+     <div class="clips" id="clips"></div><div id="warnings" role="status"></div>
+    </section>
+      <section class="box voiceStats"><details id="voiceDetails" hidden><summary>逐段查看人声、停顿和音高</summary><div id="segmentsTable"></div></details></section>
+  <div id="speechLink"></div></section>
+    <section data-zone="lab" hidden>
+      <section class="box controls" id="parameters">
+   <div class="controltitle"><h2>分析参数</h2><div class="mode" id="mode" aria-label="任务模式"><button data-mode="fixed">固定门限</button><button class="selected" data-mode="compare">对照调参</button><button data-mode="blind">盲测估计</button></div></div>
+   <div class="params">
+    <label><span id="thresholdName">起始门限</span><input type="number" id="threshold" min=".001" max=".99" step="any" value="0.18" required></label>
+    <label>品质因数 Q<input type="number" id="q" min="20" max="45" step="any" value="30" required></label>
+    <label>Hann 窗长<select id="window"><option value="128">128 点</option><option value="256" selected>256 点</option><option value="512">512 点</option></select></label>
+    <button id="rerun" class="action"><svg><use href="#i-reset"/></svg>重新分析</button>
+   </div>
+   <div class="paramnote"><p id="modehelp"></p><button class="bare" id="defaults">恢复课程默认值</button></div>
+   <details class="paramsLesson"><summary>这三个数分别控制什么？</summary>
+    <p><b>门限</b>　能量超过这条线才标为有口令。设得太高，轻声会被漏掉。太低，可能把两声中间的噪声也连进去。</p>
+    <p><b>品质因数 Q</b>　控制要压低的频率范围有多宽。数值越大，范围越窄。以 1 200 Hz、Q 为 30 举例，单程带宽约为 1 200 ÷ 30 ＝ 40 Hz。</p>
+    <p><b>Hann 窗长</b>　一次看多少个采样点。每秒分析 8 000 点，256 点就是 32 毫秒，每次挪半窗。长窗能看清相近的频率，短窗更容易跟上时间变化。</p>
+   </details>
+  </section>
+  <section class="box evaluate">
+    <div class="row"><h2 id="resultTitle">本轮自测</h2><button id="rules" class="bare">评分依据 <svg><use href="#i-upRight"/></svg></button></div>
+    <div id="scores"></div>
+   </section><div class="lower">
+   <section class="box diagnosis"><div class="row"><h2>课程干扰检测</h2><span id="res" class="muted"></span></div>
+    <div class="legend"><span>原始</span><span>课程输出</span></div>
+    <canvas id="spectrum" aria-label="滤波前后 0 到 2 000 Hz 的频谱对照"></canvas>
+    <div id="peakTable"></div><a class="bare" href="/guide#f3-18">为什么选择这两个频带 <svg><use href="#i-upRight"/></svg></a>
+   </section>
+   <details class="box log"><summary>智能体执行记录<span class="muted" id="method">本机规则</span></summary>
+    <ol id="trace"></ol>
+    <a class="bare" href="/guide#f7-167">查看工具调用原理 <svg><use href="#i-upRight"/></svg></a>
+   </details>
+  </div>
+  <div class="guideBar">
+   <strong><svg><use href="#i-bars"/></svg>相关讲解</strong>
+   <a class="bare" href="/guide#listen-first">什么是口令 ↗</a>
+   <a class="bare" href="/guide#why-window">为什么要分帧 ↗</a>
+   <a class="bare" href="/guide#gate">门限怎么改 ↗</a>
+   <a class="bare" href="/guide#always-no">交并比有什么用 ↗</a>
+   <a class="bare" href="/guide#terms">查名词 ↗</a>
+   <a class="bare" href="/guide#improve">改进与优化 ↗</a>
+  </div>
+  
+     <div class="foot"><span id="batch"></span><button class="bare" id="verify">复核已有结果包</button></div>
+    </section>
+    <section data-zone="agent" hidden>
+     <section class="box aiCard">
+      <div class="row"><div><div class="overline"><span id="aiBadge">智能解读</span><span id="aiMode"></span></div>
+       <h2 id="insightTitle">本次录音</h2></div><div class="scriptOps"><button class="outlined" id="saveInsight" hidden>解读 TXT</button><button class="action" id="generateInsight">生成解读</button></div></div>
+      <div id="insightState" role="status"></div>
+      <div id="insightText"></div>
+      <button class="bare" id="withInsight" hidden>导出含解读的图文报告 ↓</button>
+      <div class="aiFoot"><span id="insightNote"></span><div id="insightPicker"></div></div>
+     </section>
+     <div class="paneCaption"><h2>本机任务</h2><p id="scopeHint">本机任务不消耗在线额度。</p></div>
+     <section id="taskPanel" hidden aria-label="本机语音智能体">
+  <form id="taskForm">
+   <label for="instruction">输入指令</label>
+   <input id="instruction" autocomplete="off" maxlength="180" required placeholder="输入本机任务，例如“比较门限 0.18 和 0.02”" aria-describedby="taskTip">
+   <select id="taskDepth" aria-label="讲解方式"><option value="auto">按需讲解</option><option value="hint">只提示一步</option><option value="full">完整讲解</option></select>
+   <button type="submit" id="taskGo" class="action">本机执行</button>
+  </form>
+  <div class="taskExamples" id="taskTip"><span>试一试</span><button data-job="推荐什么处理方案">处理依据</button><button data-job="完整分析这段语音">完整分析</button><button id="voiceQuery" data-job="人声有几段，停顿多久" hidden>人声与停顿</button><button id="similarQuery" data-job="哪两段声音最相似" hidden>找相似片段</button><button data-job="比较门限 0.18 和 0.02">对比两个门限</button><button data-job="分数怎么算">解释本轮评分</button></div>
+  <div id="taskResult" hidden aria-live="polite">
+   <div class="row"><strong id="taskHeading"></strong><button class="bare" id="taskHide">收起</button></div>
+   <p id="taskText"></p><div id="taskChoices"></div><div id="taskSources"></div>
+  </div>
+ </section>
+ 
+     <section class="assistRow"><div><b>继续追问</b><p>针对当前片段提问。在线模型可调用测量工具，可能产生多次请求。</p></div><button class="outlined" id="askOpen">提问与讲解 <svg class="glyph" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></section>
+    </section>
+    
+    </div></main></div>
+    <dialog id="planDialog">
+     <div class="dialogTitle"><h2>比较处理方案</h2><button data-close aria-label="关闭"><svg><use href="#i-cross"/></svg></button></div>
+     <div id="planContent"></div>
+     <div class="dialogActions"><button class="outlined" data-close>回到总览</button><button class="action" id="downloadPlan">保存推荐 WAV</button></div>
+    </dialog>
+    <dialog id="importDialog">
+ <div class="dialogTitle"><h2>准备录音</h2><button data-close aria-label="关闭"><svg><use href="#i-cross"/></svg></button></div>
+ <div class="entryModes"><button data-inputmode="file" type="button">选择文件</button><button data-inputmode="mic" type="button">麦克风录音</button></div>
+ <div class="micRow"><button class="outlined" id="recordNow">开始录音</button><button class="action" id="recordEnd" hidden>停止录音</button><small>允许访问后开始录音，最长 30 秒。取消则不保留。</small></div>
+ <div class="files">
+
+  <label class="drop" id="wavDrop"><input type="file" id="wavFile" accept=".wav,.mp3,.flac,.m4a,.ogg,.opus,.webm,.aac,audio/wav"><svg><use href="#i-bars"/></svg><span><strong id="wavName">点击选择或拖入录音</strong><small>WAV、MP3、M4A、FLAC 等，取决于本机解码支持。0.25 秒至 10 分钟，最大 48 MiB。</small></span></label>
+  <div id="fileInfo" role="status" hidden></div>
+  <label class="field" id="scanSettings" hidden>范围<select id="scanMode"><option value="all">整段分析 · 自动分段，汇总全程结果</option><option value="part">只分析指定片段 · 最多 30 秒</option></select></label>
+  <div id="crop" hidden><label>起点（秒）<input id="fromSec" type="number" required min="0" step="0.001" value="0"></label><label>长度（秒）<input id="takeSec" type="number" required min="0.25" step="0.001" max="30" value="30"></label></div>
+ </div>
+ <details id="extraImport"><summary>课程自测与高级设置</summary>
+ <div class="files">
+  <label class="drop" id="refDrop"><input type="file" id="refFile" accept=".npz"><svg><use href="#i-file"/></svg><span><strong id="refName">选择同源 ref.npz（可选）</strong><small>仅课程自测需要，≤ 3 MiB。分析新录音可留空。</small></span></label>
+ </div>
+ <button id="removeRef" class="bare" hidden>本次不使用参考</button>
+ <label class="field">本次任务<select id="importMode"><option value="blind">盲测估计 · 按当前录音自动估计门限</option><option value="fixed">固定门限 · 课程默认值 0.18</option><option value="compare">对照调参 · 有同源基准时按评分调整</option></select></label>
+ <p>至少 0.25 秒。超过 30 秒可整段分析或指定一段。人声、频谱和课程算法同时运行。课程自测请用未改动的原始 WAV 和配套参考。 <a class="bare" href="/guide#files">WAV 和 NPZ 是什么 ↗</a></p>
+ </details>
+ <div id="scanBox" hidden><span id="scanMessage" role="status"></span><button id="scanStop" class="bare">停止分析</button></div>
+ <div id="importPolicy" class="policyLine"></div>
+ <div id="importError" class="error" role="alert"></div>
+ <div class="dialogActions"><button class="outlined" data-close>取消</button><button class="action" id="runFile">开始分析</button></div>
+</dialog>
+<dialog id="scoreDialog">
+ <div class="dialogTitle"><h2>本轮评分依据</h2><button data-close aria-label="关闭"><svg><use href="#i-cross"/></svg></button></div>
+ <div id="grades"></div><div class="dialogActions"><a class="bare" href="/guide#iou">自己圈六格试试 ↗</a><a class="bare" href="/guide#f6-23">查看逐帧评分原理 <svg><use href="#i-upRight"/></svg></a><button data-close class="action">知道了</button></div>
+</dialog>
+<dialog id="checkDialog">
+ <div class="dialogTitle"><h2>独立复核 ZIP</h2><button data-close aria-label="关闭"><svg><use href="#i-cross"/></svg></button></div>
+ <p>使用当前选择的音频和基准，按 ZIP 内的原始参数重新计算。逐项核对文件与批次，不会替换页面上的分析结果。</p>
+ <label class="drop"><input type="file" accept=".zip" id="zipFile"><svg><use href="#i-file"/></svg><span><strong id="zipName">选择本版本导出的完整 ZIP</strong><small id="against"></small></span></label>
+ <div id="checked" role="status"></div>
+ <div class="dialogActions"><button class="outlined" data-close>关闭</button><button id="checkNow" class="action">开始复核</button></div>
+</dialog>
+<dialog id="askDialog">
+ <div class="dialogTitle"><h2>提问与讲解</h2><button data-close aria-label="关闭"><svg><use href="#i-cross"/></svg></button></div>
+ <div class="askModelControls"><div id="voicePicker"></div><label id="budgetLabel">本次请求上限<select id="budget"><option value="2">2 次</option><option selected value="3">3 次</option><option value="4">4 次</option><option value="5">5 次</option><option value="6">6 次</option></select></label></div>
+ <p id="apiNote"></p>
+ <button id="dialogSettings" hidden class="bare appSettings" type="button">账号与模型设置</button>
+ <button type="button" id="usage" class="bare" data-manage-usage hidden>管理用量 ↗</button>
+ <form id="askForm" hidden>
+  <label class="field">本轮问题<textarea id="question" rows="3" maxlength="500" required placeholder="请结合本轮测量，解释为什么口令边缘会漏检。"></textarea></label>
+  <label id="trialLabel" class="tick"><input id="allowTrials" type="checkbox">允许模型另试最多两个门限，只作对照</label>
+  <details class="askDisclosure"><summary>会发送哪些数据</summary><p class="privacy">发送本次问题、完整教学指令、检索到的内置讲义、工具说明与必要数值，可能包含时间段、声音类别、相似度、音量、音高、频率和自测摘要。个人资料库不自动发送。不会自动发送原始音频、参考文件、本机路径或学习卡。不要在问题里粘贴密钥和个人信息。</p></details>
+  <p id="billing" class="policyLine"></p>
+  <div class="dialogActions"><button type="submit" class="action" id="send" disabled>发送问题</button></div>
+ </form>
+ <div id="apiAnswer" aria-live="polite"></div>
+ <details id="quickHelp"><summary>本机讲解与常见问题</summary>
+   <div class="localAnswer"><strong>本机讲解</strong><div id="helpers" class="chips"><button data-help="summary">找到了什么</button><button data-help="frames">为什么分帧</button><button data-help="iou">交并比有啥用</button><button data-help="score">分数怎么算</button><button data-help="records">两份 NPZ 是什么</button></div><p id="localAnswer"></p><a class="bare" href="/guide#improve-01">看一次判断怎样进入报告 ↗</a></div>
+ <details class="teachRule"><summary>这里怎样回答？</summary><p>语音智能体先查讲义，并从本轮数据里找依据。想自己试时可在工作台选择“只提示一步”。本机按钮不会发起收费请求。</p><p>需要在线解答时，程序会附上完整的五节教学提示词。先说明目标和条件，再从一个小例子检查结论。</p><a class="bare" href="/classroom#ask">查看教师设置和完整提示词 →</a></details>
+</details>
+</dialog>
+<dialog id="zoomDialog" aria-label="高清图表">
+ <div class="dialogTitle"><h2 id="zoomTitle"></h2>
+  <div class="imageActions"><button id="prevImg" class="bare">上一张</button><button id="nextImg" class="bare">下一张</button>
+   <button id="zoomSize" class="bare">原始大小</button><button id="saveZoom" class="outlined">保存 PNG</button>
+   <button data-close aria-label="关闭高清图"><svg><use href="#i-cross"/></svg></button></div>
+ </div>
+ <div id="zoomPane"><img id="largePic" alt="本轮高清图"></div><p id="zoomNote"></p>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

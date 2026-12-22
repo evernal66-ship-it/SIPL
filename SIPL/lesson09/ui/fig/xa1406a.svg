@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 196" width="610" height="196" role="img" aria-label="波形依次取零、二、一，原点为一，在二处的值取决于阶跃习惯。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M25 137.0L574 137.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M170.08 144L170.08 19" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="579" y="127.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="183.08" y="25" text-anchor="start" font-size="16" font-weight="400" fill="#253751">f(t)</text>
+<path d="M170.08 137.0L170.08 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="161.08" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M387.81 137.0L387.81 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="387.81" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<text x="156.08" y="51.4" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<text x="156.08" y="95.7" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M38.35 137.0 L170.08 137.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M170.08 48.4 L387.81 48.4" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M387.81 92.7 L551.11 92.7" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<circle cx="170.08" cy="92.7" r="4" fill="#167764" stroke="none" stroke-width="1.8"/>
+<path d="M387.81 137.0 L387.81 48.4" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<circle cx="170.08" cy="48.4" r="4" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<circle cx="170.08" cy="137.0" r="4" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<circle cx="387.81" cy="48.4" r="4" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<circle cx="387.81" cy="92.7" r="4" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<text x="303" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">实心点为 f(0) = 1，另一跳变点单列为 f(2) = 1 + ε(0)</text>
+</g></svg>

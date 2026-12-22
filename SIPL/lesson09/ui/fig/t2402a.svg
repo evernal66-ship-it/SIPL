@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 636 381" width="636" height="381" role="img" aria-label="两个系统分别按串联、并联和负反馈连接。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><text x="54" y="45" text-anchor="middle" font-size="16" font-weight="400" fill="#167764">串联</text>
+<text x="122" y="45" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">x[n]</text>
+<text x="584" y="45" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">y[n]</text>
+<path d="M154 40H232" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="232.0" y="20.0" width="80" height="40" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="272" y="45.94" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">h₁[n]</text>
+<path d="M312 40H401" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="401.0" y="20.0" width="80" height="40" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="441" y="45.94" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">h₂[n]</text>
+<path d="M481 40H557" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="54" y="155" text-anchor="middle" font-size="16" font-weight="400" fill="#167764">并联</text>
+<text x="122" y="155" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">x[n]</text>
+<text x="584" y="155" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">y[n]</text>
+<path d="M154 150H215" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="215" cy="150" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="489" cy="150" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="489" y="156" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M215 150V109H303" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="303.0" y="89.0" width="80" height="40" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="343" y="114.94" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">h₁[n]</text>
+<path d="M383 109H489V137" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M215 150V191H303" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="303.0" y="171.0" width="80" height="40" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="343" y="196.94" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">h₂[n]</text>
+<path d="M383 191H489V163" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M502 150H557" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="54" y="274" text-anchor="middle" font-size="16" font-weight="400" fill="#167764">负反馈</text>
+<text x="122" y="274" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">x[n]</text>
+<text x="584" y="274" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">y[n]</text>
+<path d="M154 269H202" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="215" cy="269" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="215" y="275" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M228 269H303" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="303.0" y="249.0" width="80" height="40" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="343" y="274.94" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">h₁[n]</text>
+<path d="M383 269H557" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="489" cy="269" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<path d="M489 269V343H383" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="303.0" y="323.0" width="80" height="40" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="343" y="348.94" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">h₂[n]</text>
+<path d="M303 343H215V282" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="198" y="298" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="187" y="258" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">+</text>
+</g></svg>

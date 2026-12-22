@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 151" width="620" height="151" role="img" aria-label="只给出前四分之一周期，前八分之一为一，后一段为零。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M31 116.0L581 116.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M65.67 123L65.67 16" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="586" y="106.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="78.67" y="22" text-anchor="start" font-size="16" font-weight="400" fill="#253751">x(t)</text>
+<path d="M65.67 116.0 L65.67 41.89 L125.38 41.89 L125.38 116.0 L185.09 116.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M65.67 116.0L65.67 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="56.67" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M125.38 116.0L125.38 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="125.38" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T/8</text>
+<path d="M185.09 116.0L185.09 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="185.09" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T/4</text>
+<path d="M244.79 116.0L244.79 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="244.79" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3T/8</text>
+<path d="M304.5 116.0L304.5 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="304.5" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T/2</text>
+<path d="M364.21 116.0L364.21 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="364.21" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5T/8</text>
+<path d="M483.62 116.0L483.62 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="483.62" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">7T/8</text>
+<path d="M543.33 116.0L543.33 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="543.33" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T</text>
+<path d="M65.67 41.89L61.67 41.89" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="56.67" y="46.89" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">1</text>
+<text x="364.21" y="77.46" text-anchor="middle" font-size="16" font-weight="400" fill="#50627d">待补全</text>
+<path d="M185.09 116.0 L185.09 48.56" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+</g></svg>

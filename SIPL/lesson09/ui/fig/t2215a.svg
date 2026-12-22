@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 168" width="548" height="168" role="img" aria-label="z 平面上空心圆为零点，叉号为极点，横轴位置由标出的数值给出。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M30 79.5L504 79.5" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M348.65 135L348.65 14" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="509" y="69.5" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Re z</text>
+<text x="361.65" y="20" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Im z</text>
+<path d="M119.28 79.5L119.28 83.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="119.28" y="100.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M348.65 79.5L348.65 83.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="339.65" y="100.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M405.99 79.5L405.99 83.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="405.99" y="100.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/2</text>
+<circle cx="348.65" cy="79.5" r="6" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<path d="M114.28 74.5l10 10M124.28 74.5l-10 10" stroke="#167764" fill="none" stroke-width="2.45"/>
+<path d="M400.99 74.5l10 10M410.99 74.5l-10 10" stroke="#167764" fill="none" stroke-width="2.45"/>
+<text x="267" y="154" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">○ 零点　× 极点</text>
+</g></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662 154" width="662" height="154" role="img" aria-label="每个主周期含四座四分之一高的三角形。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M23 110.0L632 110.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M326.0 117L326.0 18" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="637" y="100.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Ω</text>
+<text x="339.0" y="24" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Z(Ω)</text>
+<path d="M56.28 110.0 L110.22 41.82 L164.17 110.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M110.22 110.0 L110.22 41.82" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M164.17 110.0 L218.11 41.82 L272.06 110.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M218.11 110.0 L218.11 41.82" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M379.94 110.0 L433.89 41.82 L487.83 110.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M433.89 110.0 L433.89 41.82" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M487.83 110.0 L541.78 41.82 L595.72 110.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M541.78 110.0 L541.78 41.82" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M326.0 41.82L322.0 41.82" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="317.0" y="46.82" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">1/4</text>
+<path d="M56.28 110.0L56.28 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="56.28" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π</text>
+<path d="M110.22 110.0L110.22 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="110.22" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−4π/5</text>
+<path d="M164.17 110.0L164.17 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="164.17" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3π/5</text>
+<path d="M218.11 110.0L218.11 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="218.11" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2π/5</text>
+<path d="M272.06 110.0L272.06 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="272.06" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π/5</text>
+<path d="M326.0 110.0L326.0 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="317.0" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M379.94 110.0L379.94 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="379.94" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/5</text>
+<path d="M433.89 110.0L433.89 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="433.89" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2π/5</text>
+<path d="M487.83 110.0L487.83 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="487.83" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3π/5</text>
+<path d="M541.78 110.0L541.78 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="541.78" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4π/5</text>
+<path d="M595.72 110.0L595.72 114.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="595.72" y="131.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π</text>
+</g></svg>

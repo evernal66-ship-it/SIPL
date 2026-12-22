@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678 265" width="678" height="265" role="img" aria-label="旁路开关在第二只电阻上，零时刻断开。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M84 67H592M84 67V229H592M352 67V229M529 67V229" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="352" cy="67" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="352" cy="229" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="529" cy="67" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="529" cy="229" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="84" cy="150" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="84" y="147" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="84" y="165" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="56" y="155" text-anchor="end" font-size="16" font-weight="400" fill="#167764">3 V</text>
+<rect x="120.0" y="51.0" width="70" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="155" y="72.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">0.5 Ω</text>
+<rect x="227.0" y="51.0" width="70" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="262" y="72.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">0.5 Ω</text>
+<path d="M213 67V31H245L279 15M279 31H311V67" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="213" cy="67" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="311" cy="67" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="245" cy="31" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="279" cy="31" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<text x="330" y="29" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">S</text>
+<path d="M352 149L352 157" stroke="white" fill="none" stroke-width="4"/>
+<path d="M335 148L369 148" stroke="#145aca" fill="none" stroke-width="2.5"/>
+<path d="M335 158L369 158" stroke="#145aca" fill="none" stroke-width="2.5"/>
+<text x="377" y="158" text-anchor="start" font-size="16" font-weight="400" fill="#145aca">1 F</text>
+<rect x="499.0" y="100.5" width="60" height="31" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="529" y="121.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">1 Ω</text>
+<path d="M529 166L529 206" stroke="white" fill="none" stroke-width="3.6"/>
+<path d="M529 166a5 6 0 0 1 0 10a5 6 0 0 1 0 10a5 6 0 0 1 0 10a5 6 0 0 1 0 10" stroke="#145aca" fill="none" stroke-width="2.3"/>
+<text x="552" y="192" text-anchor="start" font-size="16" font-weight="400" fill="#145aca">1 H</text>
+<path d="M352 229L352 239" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M341 239L363 239" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M345 243L359 243" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M349 247L355 247" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="592" cy="67" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<circle cx="592" cy="229" r="3.7" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="611" y="80" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">+</text>
+<text x="611" y="222" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">−</text>
+<text x="624" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="#145aca">y(t)</text>
+</g></svg>

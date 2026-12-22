@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 175" width="660" height="175" role="img" aria-label="举例取二倍时间减六，三角脉冲缩短到原宽的一半，中心移到三。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M26 130.0L629 130.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M201.85 137L201.85 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="634" y="120.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<path d="M103.7 130.0L103.7 134.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="103.7" y="151.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<path d="M201.85 130.0L201.85 134.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="192.85" y="151.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M299.99 130.0L299.99 134.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="299.99" y="151.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M447.21 130.0L447.21 134.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="447.21" y="151.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5/2</text>
+<path d="M496.28 130.0L496.28 134.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="496.28" y="151.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M545.35 130.0L545.35 134.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="545.35" y="151.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">7/2</text>
+<path d="M496.28 130.0 L496.28 51.19" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M103.7 130.0 L201.85 51.19 L299.99 130.0" stroke="#50627d" fill="none" stroke-width="2.6" stroke-dasharray="4 4"/>
+<path d="M447.21 130.0 L496.28 51.19 L545.35 130.0" stroke="#167764" fill="none" stroke-width="2.6"/>
+<text x="152.77" y="45.19" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">f(t)</text>
+<text x="496.28" y="42.19" text-anchor="middle" font-size="15" font-weight="400" fill="#167764">示例  f(2t − 6)</text>
+</g></svg>

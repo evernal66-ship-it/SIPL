@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 197" width="612" height="197" role="img" aria-label="三角波每隔四个时间单位重复一次，正峰在一，负峰在负一。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M29 103.0L577 103.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M301.5 180L301.5 16" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="582" y="93.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="314.5" y="22" text-anchor="start" font-size="16" font-weight="400" fill="#253751">x(t)</text>
+<path d="M38.0 78.22 L58.8 41.05 L128.14 164.95 L197.49 41.05 L266.83 164.95 L336.17 41.05 L405.51 164.95 L474.86 41.05 L544.2 164.95 L565.0 127.78" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="128.14" y="94.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−5</text>
+<text x="197.49" y="124.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<text x="266.83" y="94.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<text x="336.17" y="124.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<text x="405.51" y="94.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<text x="474.86" y="124.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5</text>
+<text x="291.5" y="93.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+</g></svg>

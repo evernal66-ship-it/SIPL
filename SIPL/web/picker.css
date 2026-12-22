@@ -1,0 +1,52 @@
+/* Same locally served native-popover controls in the lesson and signal workspaces. */
+.siplPicker,.askModelControls,.tutorPickerRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.askModelControls,.tutorPickerRow{justify-content:space-between;gap:12px}
+.askModelControls [hidden]{display:none!important}
+#page .tutorPickerRow{margin-top:15px;padding-top:14px;border-top:1px solid #e9ebf1}
+#page .tutorPickerRow .small{margin:0;color:#657187;font-size:13px}
+.askModelControls label{display:flex;align-items:center;gap:7px;color:#4d5a70;font-size:13px;white-space:nowrap}
+.askModelControls label select{width:auto;min-height:34px;border-color:#dce1eb;padding:4px 9px;border-radius:9px}
+.siplPicker button,.siplPop button{font:inherit;appearance:none;display:flex;align-items:center;justify-content:flex-start;gap:7px;text-align:left;letter-spacing:normal;min-height:0;height:auto;margin:0;border:0;cursor:pointer;line-height:1.45;color:#222f46;background:transparent;box-shadow:none;transition:background .12s,box-shadow .12s}
+.siplPicker :is(.spModel,.spLevel){border-radius:10px;border:1px solid #d9dfeb;font-size:14px;font-weight:550;line-height:1.45;padding:7px 11px;background:#fff;white-space:nowrap}
+.siplPicker .spLevel{font-weight:450;font-size:13px;color:#514476}
+.siplPicker .spLevel i{display:flex;gap:2px;align-items:flex-end;width:14px;height:14px}
+.spLevel i b{height:4px;width:2.5px;background:#e1dff2;border-radius:2px}
+.spLevel i b:nth-child(2){height:7px}.spLevel i b:nth-child(3){height:10px}.spLevel i b:nth-child(4){height:13px}
+.spLevel i b.active{background:#7054bb}
+.siplPicker button svg{color:#7a8595}
+.siplPicker button:is(:hover,[aria-expanded=true]){background:#f5f6fb;border-color:#bdc8dd}
+.siplPicker button:disabled,.siplPop button:disabled{cursor:default;opacity:.56}
+.siplPicker [hidden]{display:none}
+.siplPicker button:focus-visible,.siplPop :is(button,input):focus-visible{outline:2px solid #3173d6;outline-offset:1px}
+.siplPop[popover]{position:fixed;inset:auto;box-sizing:border-box;width:min(270px,calc(100vw - 22px));max-width:none;max-height:min(466px,calc(100dvh - 20px));margin:0;padding:8px;line-height:1.5;border:1px solid #e1e4eb;border-radius:17px;background:#fff;color:#202935;text-align:left;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Microsoft YaHei UI",sans-serif;box-shadow:0 14px 48px #19254221,0 2px 7px #14233d0b;overflow:auto}
+.siplPop[popover]:popover-open{display:flex;flex-direction:column}
+.siplPop::backdrop{background:transparent;backdrop-filter:none}
+.siplPop :is(.spTitle,.spGroup){display:block;font-size:12.5px;color:#687181;text-align:left;padding:4px 9px 6px}
+.siplPop .spGroup{padding-top:10px;margin-top:5px;border-top:1px solid #ebedf2}
+.siplPop .spScroll{position:relative;overflow-y:auto;scrollbar-width:thin;padding:2px 0 4px;min-height:48px;scrollbar-color:#ced3df transparent}
+.siplPop button.spOption{width:100%;justify-content:space-between;padding:7px 10px;border-radius:9px;white-space:normal;overflow-wrap:anywhere;flex-shrink:0;color:#212837}
+.siplPop .spCaption{display:block;font-size:14px;line-height:1.48}
+.siplPop .spNote{display:block;color:#667285;font-weight:400;font-size:12px;margin-top:1px}
+.siplPop .spOption[aria-checked=true]{color:#153d94;background:#f1f5ff;font-weight:560}
+.siplPop .spCheck{font-family:"Segoe UI Symbol",sans-serif;color:#1e4fa5;font-size:16px}
+.siplPop .spFooter{display:block;flex-shrink:0;border-radius:9px;color:#33579f;text-align:left;margin-top:5px;font-size:13px;line-height:1.45;padding:9px 10px;background:#f7f8fa}
+.siplPop .spFooter:disabled{opacity:.56}
+.siplPop button:not(:disabled):hover{background:#ebedf2}
+.siplPop.spStrength{width:min(296px,calc(100vw - 22px));padding:14px 13px 10px;border-radius:18px}
+.siplPop .spHead{display:flex;align-items:center;gap:9px;font-size:13px;color:#6c7486;margin:0 3px 5px 4px}
+.siplPop .spRead{font-size:15px;font-weight:600;color:#563392;flex:1;text-align:center;margin-right:26px}
+.siplPop .spReset{font:20px/1.1 "Segoe UI Symbol",sans-serif;padding:2px 5px;border-radius:8px;color:#747b88}
+.siplPop input.spRange{display:block;appearance:none;box-shadow:none;margin:10px auto 7px;width:calc(100% - 14px);height:18px;min-height:18px;border:0;padding:0;border-radius:20px;cursor:pointer;background:linear-gradient(90deg,transparent var(--portion),#edebf6 var(--portion)),linear-gradient(106deg,#381976,#9465dd 63%,#5432ae)}
+.siplPop .spRange::-webkit-slider-thumb{appearance:none;height:24px;width:24px;background:white;border-radius:50%;border:2px solid #7755b8;box-shadow:0 2px 6px #30175b39}
+.siplPop .spTicks{display:flex;justify-content:space-between;align-items:center}
+.siplPop .spTick{display:block;white-space:nowrap;font-weight:450;min-width:30px;padding:4px 5px;text-align:center;font-size:12.5px;color:#667085;border-radius:7px}
+.siplPop .spTick[aria-pressed=true]{font-weight:620;color:#552e9e;background:#f2edff}
+.siplPop .spHint{font-size:12.5px;line-height:1.56;color:#6b7282;margin:10px 4px 6px}
+.siplPop.spStrength .spFooter{text-align:center}
+@media(max-height:560px){.siplPop[popover]{max-height:calc(100dvh - 22px)}.siplPop .spOption{padding-block:5px}}
+
+.siplPicker .spEllipsis{display:block;min-width:20px;max-width:min(190px,24vw);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.siplPop .msPickerList{max-height:min(342px,calc(100dvh - 164px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.siplPop .spNote{overflow-wrap:anywhere;white-space:normal;min-width:0}
+.siplPop .spCaption{overflow-wrap:anywhere;min-width:0}
+

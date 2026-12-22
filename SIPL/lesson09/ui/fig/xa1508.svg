@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563 188" width="563" height="188" role="img" aria-label="负一至零为负一，随后直线上升到二时刻的一，保持到三。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M28 100.5L528 100.5" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M180.15 170L180.15 21" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="533" y="90.5" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="193.15" y="27" text-anchor="start" font-size="16" font-weight="400" fill="#253751">f(t)</text>
+<path d="M180.15 100.5L180.15 104.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="171.15" y="121.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M271.91 100.5L271.91 104.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="271.91" y="121.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M363.67 100.5L363.67 104.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="363.67" y="121.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M455.44 100.5L455.44 104.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="455.44" y="121.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<text x="88.39" y="91.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<path d="M180.15 52.42L176.15 52.42" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="171.15" y="57.42" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">1</text>
+<text x="167.15" y="165.58" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<path d="M88.39 100.5 L88.39 148.58 L180.15 148.58 L363.67 52.42 L455.44 52.42 L455.44 100.5" stroke="#145aca" fill="none" stroke-width="2.6"/>
+</g></svg>

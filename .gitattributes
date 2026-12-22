@@ -1,0 +1,7 @@
+# Source bytes and teaching assets must survive Windows checkouts.
+* -text
+*.npz binary
+*.png binary
+*.ico binary
+*.wav binary
+*.woff2 binary

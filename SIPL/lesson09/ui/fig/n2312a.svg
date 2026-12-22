@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 531 204" width="531" height="204" role="img" aria-label="串联电阻、电感及电容，从电源正端读出电流。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M85 62H417V169H85V62" stroke="#253751" fill="none" stroke-width="1.75"/>
+<circle cx="85" cy="116" r="20" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="85" y="113" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">+</text>
+<text x="85" y="131" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">−</text>
+<text x="57" y="121" text-anchor="end" font-size="16" font-weight="400" fill="#167764">x(t)</text>
+<path d="M112 62L159 62" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="134" y="38" text-anchor="middle" font-size="16" font-weight="400" fill="#167764">y(t) = i(t)</text>
+<rect x="189.0" y="46.0" width="74" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="226" y="67.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">0.2 Ω</text>
+<path d="M317 62L357 62" stroke="white" fill="none" stroke-width="3.6"/>
+<path d="M317 62a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0" stroke="#145aca" fill="none" stroke-width="2.3"/>
+<text x="337" y="45" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">0.5 H</text>
+<path d="M417 114L417 122" stroke="white" fill="none" stroke-width="4"/>
+<path d="M400 113L434 113" stroke="#145aca" fill="none" stroke-width="2.5"/>
+<path d="M400 123L434 123" stroke="#145aca" fill="none" stroke-width="2.5"/>
+<text x="442" y="123" text-anchor="start" font-size="16" font-weight="400" fill="#145aca">1 F</text>
+<path d="M85 169L85 179" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M74 179L96 179" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M78 183L92 183" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M82 187L88 187" stroke="#253751" fill="none" stroke-width="1.75"/>
+</g></svg>

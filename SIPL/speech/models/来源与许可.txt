@@ -1,0 +1,8 @@
+本机语音活动检测（Silero VAD）
+原项目 https://github.com/snakers4/silero-vad
+发布来源 https://pypi.org/project/silero-vad/6.3/
+文件来自 silero_vad 6.3 wheel 内 silero_vad/data/silero_vad_16k_sequence.onnx，未改权重。
+原始 wheel SHA256 4ac390372ab796e13051684f3f61bb87e2ee49ed947626285f4d55a19e6a3b90
+模型 SHA256 b8918bcf4e9e13870dd43a6eda22ab4faaa0afcb22b9c7cd6bc85900d30cffca
+许可证见 Silero-LICENSE.txt。该模型只在本机估计哪一小段像说话，不能识别说了什么或是谁。
+课程能量法仍采用独立的 8 kHz 分析副本。人声模型的判断不参与课程自测。

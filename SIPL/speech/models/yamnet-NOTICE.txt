@@ -1,0 +1,33 @@
+YAMNet 预训练音频模型
+Copyright 2019 The TensorFlow Authors. All Rights Reserved.
+Copyright 2022 Google LLC. All rights reserved.
+Apache License, Version 2.0，原始许可全文见同目录 yamnet-LICENSE.txt。
+
+来源与复核
+本地分析使用 Google YAMNet 在 AudioSet 上预训练的 MobileNet V1 网络。
+官方项目 https://github.com/tensorflow/models/tree/master/research/audioset/yamnet
+原始参数 https://storage.googleapis.com/audioset/yamnet.h5
+原始参数 SHA-256  13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744
+类别表 https://github.com/tensorflow/models/blob/master/research/audioset/yamnet/yamnet_class_map.csv
+类别表 SHA-256  cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+许可来源 https://github.com/tensorflow/models/blob/master/LICENSE
+本地 ONNX SHA-256  5beacbd5619e581889800614e91694eee7a3c7b0d4c6a769ac8455d2639febda
+
+SIPL 修改说明
+将官方 HDF5 数据中的 110 个数值数组转换为 NCHW 布局的 ONNX 推理图（opset 17）。
+转换保留原有卷积、批归一化、ReLU、全局平均池化和 521 类 sigmoid 分类器。没有再次训练。
+原 TensorFlow 音频前处理由 NumPy 和 SciPy 重新实现。以本地 ONNX Runtime 的 CPU 后端推理。
+只使用本次输入，原声在本机转成 16 kHz 单声道。每个分析窗含 96 帧，覆盖 0.975 秒，
+步长 0.48 秒，末尾按需补零。每帧用 25 毫秒周期 Hann 窗、10 毫秒帧移、512 点 FFT，
+取幅度谱，映射到 125–7 500 Hz 的 64 个梅尔频带，再将幅度加 0.001 后取自然对数。
+
+显示与检索边界
+只显示以下 19 个官方类别编号的最高分，分值低于 0.30 时标记为“无明显线索”。
+门限属于本应用的显示选择。模型各类别可同时取得高分，分值不能解读为识别准确率。
+0、2、3 说话声，24 歌声，35 口哨声，132、262 音乐，387、388、475 提示音，
+396 哨声，490 嗡鸣声，495 纯音，507 噪声，508 环境噪声，509 静电杂音，
+510 工频嗡声，514 白噪声，515 粉红噪声。
+用每个窗口的 1 024 维向量计算余弦相似度，只在这段录音中比较没有共享采样时段的窗口。
+相似度反映声学特征接近程度。选择同一窗口中的最高分可能忽略背景音，音乐和说话声可能混淆，
+低频声可能漏检。本模块不识别说话人、年龄、情绪或说话内容，不参与课程评分。
+

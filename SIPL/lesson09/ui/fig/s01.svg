@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 158" width="540" height="158" role="img" aria-label="从负二到零高为一，从零到一线性下降，其余为零。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M28 119.0L511 119.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M326.46 126L326.46 16" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="516" y="109.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="339.46" y="22" text-anchor="start" font-size="16" font-weight="400" fill="#253751">f(t)</text>
+<path d="M99.43 119.0L99.43 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="99.43" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M212.95 119.0L212.95 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="212.95" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−1</text>
+<path d="M326.46 119.0L326.46 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="317.46" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M439.97 119.0L439.97 123.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="439.97" y="140.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M99.43 119.0 L99.43 40.82 L326.46 40.82 L439.97 119.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="338.46" y="35.82" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+</g></svg>

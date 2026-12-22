@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 231" width="580" height="231" role="img" aria-label="两个单位延迟构成的离散系统">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><circle cx="132" cy="27" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="132" y="33" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<circle cx="132" cy="118" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="132" y="124" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<circle cx="448" cy="27" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="448" y="33" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<circle cx="448" cy="118" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="448" y="124" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M55 27H119" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="30" y="32" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">x[n]</text>
+<path d="M145 27H435" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M461 27H524" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="551" y="32" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">y[n]</text>
+<path d="M290 27L290 55" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="259.0" y="55.0" width="62" height="34" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="290" y="78.6" text-anchor="middle" font-size="20" font-weight="400" fill="#253751">z⁻¹</text>
+<path d="M290 89L290 118" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M290 118L290 146" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="259.0" y="146.0" width="62" height="34" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="290" y="169.6" text-anchor="middle" font-size="20" font-weight="400" fill="#253751">z⁻¹</text>
+<path d="M290 180L290 209" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M132 105L132 40" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M448 105L448 40" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M290 118L240 118" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="183.0" y="102.0" width="56" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="211" y="123.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">2/3</text>
+<path d="M290 118L340 118" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="341.0" y="102.0" width="56" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="369" y="123.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">−5</text>
+<path d="M183 118H145" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M397 118H435" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M290 209L240 209" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="183.0" y="193.0" width="56" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="211" y="214.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">−1/9</text>
+<path d="M290 209L340 209" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="341.0" y="193.0" width="56" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="369" y="214.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">4</text>
+<path d="M183 209H132V131" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M397 209H448V131" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="290" cy="27" r="3.6" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="290" cy="118" r="3.6" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="290" cy="209" r="3.6" fill="#253751" stroke="none" stroke-width="1.8"/>
+</g></svg>

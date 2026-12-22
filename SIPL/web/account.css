@@ -1,0 +1,206 @@
+#siplConnection{position:fixed;inset:0;width:min(506px,calc(100vw - 38px));max-width:none;max-height:calc(100dvh - 40px);height:fit-content;text-align:left;margin:auto;overflow-y:auto;padding:26px 29px 27px;border:1px solid #d9dfeb;border-radius:21px;color:#16203a;background:#fff;box-shadow:0 20px 76px #14274c29;font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Microsoft YaHei",sans-serif}
+#siplConnection::backdrop{background:#101d3540;backdrop-filter:blur(4px)}
+#siplConnection :is(.acTitle,.acLine,.acActions,.acChoice,.acState){display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#siplConnection h2{margin:0;font-size:22px;line-height:1.35;font-weight:650;letter-spacing:-.04em;color:#141d34}
+#siplConnection button{font-family:inherit;font-weight:500;font-size:13.5px;line-height:1.4;padding:8px 14px;min-height:35px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:white;color:#253557;border-radius:9px;border:1px solid #dce2ec;box-shadow:none;transition:background .16s}
+#siplConnection button:hover{background:#f1f5fa}#siplConnection button:disabled{cursor:default;opacity:.55}
+#siplConnection .acTitle button{padding:0;width:32px;min-height:32px;font-size:22px;color:#677480;line-height:30px;border-radius:50%;background:#f3f4f7;border:0}
+#siplConnection .acState{margin:17px 0;background:#f5f7fa;padding:11px 13px;border-radius:10px;color:#425375;font-size:13px;overflow-wrap:anywhere}
+#siplConnection .acState i{display:inline-block;border-radius:50%;width:8px;height:8px;background:#8091aa;margin-right:8px}
+#siplConnection .acState i.isOn{background:#0e9460}
+#siplConnection strong{font-size:16px;line-height:24px;font-weight:620;color:#151e34}
+#siplConnection p{margin:8px 0 0;color:#526075;font-size:13.5px;line-height:1.75}
+#siplConnection .acFine{font-size:12.5px}
+#siplConnection label{display:flex;align-items:center;gap:10px;margin:0;font-size:13px;color:#445575}
+#siplConnection label.acChoice{margin-top:10px}
+#siplConnection select{padding:6px 9px;width:auto;max-width:75%;height:35px;border-radius:8px;font:inherit;color:#142447;background-color:white;border:1px solid #dbe1eb}
+#siplConnection .acActions{flex-wrap:wrap;margin-top:14px}
+#siplConnection button.acMain{flex:1;min-height:42px;border-radius:12px;background:#15171b;color:white;padding:9px 17px;font:600 15px/1.5 "Segoe UI",system-ui,sans-serif;border-color:#15171b;white-space:nowrap}
+#siplConnection .acMain:hover{background:#2d3239}
+#siplConnection .acText{padding:4px 0;min-height:0;font-size:13.5px;font-weight:500;color:#135ec8;border:0;background:transparent}
+#siplConnection .acText:hover{text-decoration:underline}
+#siplConnection .acRule{height:1px;background:#e6ebf1;margin:16px 0}
+#siplConnection :is(.acNotice,.acWelcome){padding:12px 15px;margin:11px 0 16px;background:#eff5ff;color:#1c54ac;border-radius:10px;line-height:1.7}
+#siplConnection :is(.acNotice,.acWelcome) button{margin:7px 0 0 8px}
+#siplConnection .acError{color:#8b4008;background:#fff5e9}
+#siplConnection [hidden]{display:none!important}
+#siplConnection:not([open]){display:none}
+#siplConnection .acModels{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+#siplConnection .acModels button{min-width:0;display:flex;flex-direction:column;gap:5px;align-items:flex-start;text-align:left;line-height:1.4;border-radius:13px;padding:13px 15px}
+#siplConnection .acModels b{font-weight:620;font-size:15px;letter-spacing:-.02em}
+#siplConnection .acModels small{font-size:12.5px;color:#53647d}
+#siplConnection .acModels .acViewing{border-color:#679ce6;background:#f1f6ff;box-shadow:0 0 0 1px #679ce6 inset;color:#1256bd}
+#siplConnection .acModels [aria-pressed=true] small{color:#126342}
+#siplConnection .acModels [aria-pressed=true] small:before{content:"";display:inline-block;width:7px;height:7px;background:#0e9460;border-radius:50%;margin-right:6px}
+#siplConnection .acFine{color:#566581}
+#siplConnection .acTabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;border-radius:11px;padding:4px;background:#f0f2f6;margin:16px 0 18px}
+#siplConnection .acTabs button{border:0;min-height:32px;color:#515e71;background:none;padding:6px 14px}
+#siplConnection .acTabs button[aria-pressed=true]{font-weight:600;color:#17243c;background:white;box-shadow:0 1px 4px #1b314e17}
+#siplConnection .acScope{padding:13px 15px;border-radius:12px;background:#f5f7fc;margin-top:15px}
+#siplConnection .acScope label{font-size:14px;color:#273649;margin:4px 0 10px;cursor:pointer}
+#siplConnection .acScope label:has(:disabled){cursor:default;color:#6b768b}
+#siplConnection .acScope input{width:16px;height:16px;padding:0;margin:0;accent-color:#2065d8;flex-shrink:0}
+#siplConnection [data-connect=api]{margin-top:10px}
+#siplConnection :is(button,select):focus-visible{outline:3px solid #1568d9;outline-offset:3px}
+#siplConnection code{font-family:Consolas,monospace;background:#f2f5fa;padding:1px 4px;border-radius:4px;font-size:.98em}
+@media(max-height:700px){#siplConnection{padding:17px 24px}#siplConnection .acRule{margin:11px 0}#siplConnection .acState{margin:10px 0}}
+#siplConnection button.voiceSwitch{display:inline-flex;flex:0 0 46px;min-width:46px;width:46px;height:26px;min-height:26px;padding:3px;align-items:center;justify-content:flex-start;border:none;border-radius:16px;background:#969fae;box-shadow:inset 0 0 0 1px #111a2a0b}
+#siplConnection button.voiceSwitch[aria-checked=true]{background:#1970e5;justify-content:flex-end}
+#siplConnection button.voiceSwitch i{display:block;width:20px;height:20px;border-radius:50%;background:white;box-shadow:0 1px 3px #162a4b33}
+
+/* 公用版首次启动 */
+#siplWelcome,#siplConnection{box-sizing:border-box;border:1px solid #e2e7ef;box-shadow:0 28px 88px #10264e29,0 5px 15px #1021400b;background:#fff;color:#14223c;text-align:left;font-family:"Segoe UI","Microsoft YaHei UI",system-ui,sans-serif;max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#siplWelcome *,#siplConnection *{box-sizing:border-box}
+#siplWelcome::backdrop,#siplConnection::backdrop{background:#0b1c383f;backdrop-filter:blur(6px)}
+#siplWelcome{position:fixed;margin:auto;inset:0;border-radius:23px;width:min(492px,calc(100vw - 28px));padding:30px 33px 28px;max-width:none}
+#siplWelcome .mwBrand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:700;letter-spacing:-.7px;color:#19294a}
+#siplWelcome .mwBrand img{width:31px;height:31px;box-shadow:0 4px 12px #236ced1c;border-radius:9px}
+#siplWelcome h2{color:#131f35;font-size:25px;margin:21px 0 8px;line-height:1.4;font-weight:650;letter-spacing:-.4px}
+#siplWelcome p{font-size:14px;line-height:1.72;margin:0;color:#4b5c75}
+#siplWelcome #setupWhy{font-size:14.5px;color:#34455c}
+#siplWelcome #setupWhy strong{font-weight:640;color:#172942;font-size:inherit}
+#siplWelcome #setupOptions{margin:20px 0 15px;border-radius:15px;background:#f5f8fc;padding:17px 20px}
+#siplWelcome .mwRow{display:flex;gap:12px;align-items:flex-start}
+#siplWelcome .mwRow>span{display:flex;padding-top:2px;color:#205fca;flex:0 0 auto}
+#siplWelcome .mwRow b{font-size:14.5px;color:#152c51;font-weight:620;line-height:23px}
+#siplWelcome .mwRow p{margin-top:3px;color:#4e617e;font-size:13.8px;line-height:1.68}
+#siplWelcome .mwRow+.mwRow{border-top:1px solid #dee6f3;margin-top:13px;padding-top:13px}
+#siplWelcome .mwRow+.mwRow>span{color:#267767}
+#siplWelcome .mwFoot{color:#5b6980;font-size:13px}
+#siplWelcome .mwActions{display:flex;align-items:center;justify-content:flex-end;gap:11px;margin:24px 0 0}
+#siplWelcome button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:100px;min-height:42px;line-height:1.4;font:550 14px "Microsoft YaHei UI",sans-serif;padding:10px 18px;border:1px solid #d4dce8;color:#344562;border-radius:11px;background:white;cursor:pointer;box-shadow:0 1px 2px #17273608}
+#siplWelcome button svg{width:17px;height:17px}
+#siplWelcome #setupChoose{min-width:124px;background:#175edb;color:#fff;border-color:#175edb;box-shadow:0 3px 7px #235ab21c}
+#siplWelcome button:hover{background:#f2f6fb}
+#siplWelcome #setupChoose:hover{background:#104dbd}
+#siplWelcome button:focus-visible{outline:3px solid #7cb7ff;outline-offset:3px}
+body:has(:is(#siplWelcome,#siplConnection)[open]){overflow:hidden}
+#siplConnection{width:min(690px,calc(100vw - 30px));padding:24px 27px 21px}
+#siplConnection [hidden]{display:none!important}
+#siplConnection .acTabs{display:flex;gap:24px;background:none;border-bottom:1px solid #e4e9f1;border-radius:0;padding:0;margin:15px 0 19px}
+#siplConnection .acTabs button{padding:5px 0 11px;border-radius:0;margin-bottom:-1px;border-bottom:2px solid transparent;box-shadow:none}
+#siplConnection .acTabs button[aria-pressed=true]{color:#1259cb;border-color:#2267dd}
+#siplConnection .msLayout{display:grid;grid-template-columns:170px minmax(0,1fr);align-items:start;gap:23px}
+#siplConnection .msNav{display:grid;grid-template-columns:1fr;gap:5px;margin:0;padding:0;border:0;background:none;position:static;width:100%;height:auto;box-shadow:none}
+#siplConnection .msProvider{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border-radius:11px;background:none;border:1px solid transparent;padding:10px 13px;gap:3px;min-width:0}
+#siplConnection .msProvider span{font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:6px}
+#siplConnection .msProvider i{height:7px;width:7px;border-radius:50%;background:#198068}
+#siplConnection .msProvider small{font-size:12px;color:#61718a}
+#siplConnection .msProvider:hover{background:#f4f7fb}
+#siplConnection .msProvider[aria-pressed=true]{background:#edf4ff;color:#1259c6;border-color:#d7e7ff}
+#siplConnection .msProvider[aria-pressed=true] small{color:#446799}
+#siplConnection .msSection{display:block;min-width:0;position:static;background:white;border:none;margin:0;padding:0 0 0 23px;border-left:1px solid #e1e7ef;box-shadow:none;border-radius:0;overflow:visible}
+#siplConnection :is(.msTop,.msButtons,.msFooter){display:flex;align-items:center;min-width:0;gap:9px;justify-content:space-between}
+#siplConnection h3{font-size:17px;line-height:1.45;letter-spacing:-.2px;color:#172943;font-weight:650;margin:0}
+#siplConnection .msTop>.acText,#siplConnection .msTop small{padding:1px 0;min-height:20px;font-size:12.5px;line-height:20px}
+#siplConnection .msTop small{color:#267464}
+#siplConnection .msTop>.acText{color:#195dcb}
+#siplConnection .msSection p{font-size:13px;margin:7px 0;line-height:1.62}
+#siplConnection .msSection .msLabel{display:block;font-size:13px;margin:11px 0 5px;font-weight:580;color:#253754}
+#siplConnection .msForm>.msTop{align-items:baseline}
+#siplConnection .msSection :is(input,select){display:block;border:1px solid #cfd9e8;border-radius:9px;background:#fff;width:100%;padding:8px 11px;color:#14233f;font-size:14px;line-height:1.4;min-height:38px;box-shadow:none;font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;min-width:0;margin:0}
+#siplConnection .msSection :is(input,select):focus{border-color:#4082eb;outline:none;box-shadow:0 0 0 3px #daeaff}
+#siplConnection .msSection input::placeholder{color:#707e93;font-size:13px;opacity:1}
+#siplConnection .msSection .msHost{display:flex;align-items:flex-start;gap:5px;color:#526782;margin:9px 0 13px;font-size:12px;overflow-wrap:anywhere}
+#siplConnection .msHost svg{width:14px;height:14px;flex:0 0 auto;margin-top:3px}
+#siplConnection .msButtons{flex-wrap:wrap;justify-content:flex-start;margin:13px 0 7px;gap:7px}
+#siplConnection .msButtons button{padding:8px 12px;white-space:nowrap}
+#siplConnection button.acMain{background:#175edb;color:white;border-color:#175edb}
+#siplConnection button.acMain:hover:not(:disabled){background:#124db5}
+#siplConnection button.msDelete{color:#a1372c;border-color:transparent;margin-left:auto;padding:7px}
+#siplConnection button.msDelete:hover{background:#fff1ee}
+#siplConnection .msSection p.acFine{font-size:12.3px;color:#5e6f87;margin:6px 0 0;line-height:1.6}
+#siplConnection .msBehavior{padding-top:11px;border-top:1px solid #e6ebf2;margin-top:13px}
+#siplConnection .msBehavior .msTop{color:#20314e;font-weight:550;font-size:13.5px}
+#siplConnection .msBehavior .msTop+.msTop{margin-top:12px}
+#siplConnection .msBehavior .msTop label{font-size:13.5px;color:inherit;font-weight:550}
+#siplConnection .msBehavior #accountEffort{width:auto;max-width:52%;min-height:31px;font-size:13px;padding:4px 8px}
+#siplConnection .msConfirm{margin:12px 0 0;padding:9px 14px;border:1px solid #ddE7f4;border-radius:11px;background:#f4f8ff}
+#siplConnection .msConfirm p{color:#1e385d}
+#siplConnection .msConfirm .msButtons{justify-content:flex-end}
+#siplConnection .msFooter{padding:15px 0 0;margin-top:19px;border-top:1px solid #e3e8f1;justify-content:flex-end}
+#siplConnection .msFooter>span{display:block;margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#526581;font-size:13px}
+#siplConnection .msFooter button{flex:0 0 auto}
+#siplConnection .msFooter button:last-child{min-width:84px}
+#siplConnection .msPrivacy h3:not(:first-child){margin-top:19px}
+#siplConnection .msPrivacy .msFooter{justify-content:space-between}
+#siplConnection .acNotice{font-size:13px;line-height:1.55;overflow-wrap:anywhere;margin:12px 0 0}
+@media(max-height:650px){
+ #siplWelcome{padding:20px 27px}#siplWelcome h2{font-size:23px;margin:11px 0 5px}
+ #siplWelcome #setupOptions{margin:12px 0;padding:12px 16px}#siplWelcome .mwActions{margin-top:13px}
+ #siplWelcome .mwRow+.mwRow{padding-top:10px;margin-top:10px}
+ #siplConnection{padding:17px 22px}#siplConnection .acTabs{margin:7px 0 13px}
+ #siplConnection .msFooter{margin-top:12px;padding-top:12px}
+}
+@media(max-width:620px){
+ #siplConnection .msLayout{display:block}#siplConnection .msNav{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:15px}
+ #siplConnection .msProvider{padding:7px 10px;min-height:34px}#siplConnection .msProvider small{display:none}
+ #siplConnection .msProvider span{font-size:13px}#siplConnection .msSection{border:0;padding:0}
+ #siplWelcome{padding:20px}#siplWelcome .mwActions button{flex:1}
+}
+
+#offlinePortal:not([hidden]){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;font:13.5px/1.65 "Segoe UI","Microsoft YaHei UI",sans-serif;color:#647087;gap:6px;margin:22px 0 0}
+#offlinePortal .appSettings{color:#135fc7;font:inherit;font-weight:550;padding:3px 6px;background:none;border:0;border-radius:6px;box-shadow:none;cursor:pointer}
+#offlinePortal .appSettings:hover{background:#eaf2fd}
+#siplWelcome{width:min(524px,calc(100vw - 28px));padding:26px 31px 25px}
+#siplWelcome h2{margin:17px 0 5px;font-size:25px}
+#siplWelcome #setupOptions{margin:16px 0;padding:15px 17px}
+#siplWelcome .mwPrivate p,#siplWelcome .mwPrivate label{display:flex;gap:11px;align-items:flex-start;color:#4f627c;font-size:13px;line-height:1.72;cursor:default}
+#siplWelcome .mwPrivate p svg{flex:0 0 17px;align-self:flex-start;margin:2px 0;color:#396481}
+#siplWelcome .mwPrivate b{font-weight:600;color:#253d55}
+#siplWelcome .mwPrivate label{cursor:pointer;margin:12px 0 0;color:#1a3353;font-size:13.5px;font-weight:550}
+#siplWelcome .mwPrivate input{accent-color:#175edb;width:16px;height:16px;flex:0 0 16px;margin:4px 1px 0 0}
+#siplWelcome .mwPrivate small{display:block;font-size:12.5px;line-height:1.62;color:#5c6c82;font-weight:400}
+#siplWelcome .mwActions{margin-top:16px}
+#siplWelcome .mwFoot{margin:14px 0 0;padding-top:12px;border-top:1px solid #e7ecf4;font-size:12.8px}
+#siplConnection .msButtons{justify-content:flex-start;flex-wrap:wrap}
+#siplConnection .msFooter button.acMain,#siplConnection .msButtons button.acMain,#siplConnection .msSecure button.acMain{flex:0 0 auto;min-height:37px;font-size:14px;border-radius:10px;line-height:1.35}
+#siplConnection .msButtons button.msDelete{margin-left:auto}
+#siplConnection .msPrivacy .privacyBox{background:#f4f7fb;border:1px solid #e1e9f5;padding:16px 19px;border-radius:15px}
+#siplConnection .msPrivacy .privacyBox h3{margin-top:0;font-size:15px}
+#siplConnection .msPrivacy .privacyBox p{font-size:13.5px}
+#siplConnection .privacyBox .msTop:not(:first-child){border-top:1px solid #dde6f4;padding-top:14px;margin-top:14px}
+#siplConnection .privacyBox summary{color:#175bb4;padding:0;font-size:13px;cursor:pointer;background:none}
+#siplConnection .privacyBox details{margin-top:8px}
+#siplConnection .msSecure button{margin:12px 8px 0 0}
+.exRate{display:flex;align-items:center;gap:8px;margin:15px 0;color:#596c80;font-size:13px}
+.exRate button{color:#284a71!important;display:inline-flex;align-items:center;justify-content:center;border:1px solid #dce5ee!important;background:#fff!important;border-radius:12px!important;font-size:13px!important;min-height:30px!important;padding:4px 10px!important;cursor:pointer}
+.exRate button:hover{background:#eef5ff!important}
+@media(max-height:670px){#siplWelcome{width:min(574px,calc(100vw - 24px));padding:18px 25px 17px}#siplWelcome .mwBrand img{height:25px;width:25px}#siplWelcome .mwBrand{font-size:18px}#siplWelcome h2{font-size:22px;margin:9px 0 3px}#siplWelcome #setupOptions{margin:10px 0;padding:10px 14px}#siplWelcome .mwFoot{padding-top:8px;margin-top:8px}#siplWelcome .mwActions{margin-top:9px}#siplWelcome .mwRow+.mwRow{margin-top:8px;padding-top:8px}#siplWelcome .mwRow p{margin-top:0;font-size:13.2px}#siplWelcome .mwPrivate label{margin-top:6px}}
+
+
+#siplConnection .providerScope{margin:18px 0 0;padding:0;border:1px solid #e6ebf3;border-radius:13px}
+#siplConnection .providerScope summary{cursor:pointer;color:#1d365a;font-weight:600;padding:14px 16px;font-size:14px}
+#siplConnection .providerScope[open]{padding:0 16px 14px}
+#siplConnection .providerScope[open] summary{padding-left:0;padding-right:0}
+#siplConnection .msNav .msProvider{background-clip:padding-box}
+#siplConnection .acTabs button[aria-pressed=true]{box-shadow:none}
+#siplConnection .msFooter{align-items:center}
+#siplConnection .msFooter .acText{padding:7px 10px}
+#siplConnection .msFooter>span{line-height:1.5}
+#siplConnection .msFooter>span:not(:only-child){min-width:0}
+#siplConnection .msFooter .acMain{min-width:88px}
+#siplConnection .msPrivacy details>p{overflow-wrap:anywhere}
+#siplConnection .msNav .msProvider{gap:2px}
+#siplWelcome .mwPrivate label{display:flex;align-items:flex-start;gap:10px}
+#siplWelcome .mwActions button{font-size:14px;padding:10px 21px}
+#siplWelcome .mwActions button:focus-visible{outline-offset:2px;outline-width:2px}
+#siplConnection .acTabs button:focus-visible{outline-width:2px}
+#siplConnection .msTop .acText{background:transparent}
+#siplConnection .msForm input{font-size:14px}
+#siplConnection .msForm .msLabel{font-size:13.5px}
+@media(max-height:780px){
+ #siplConnection{padding:20px 25px}
+ #siplConnection .acTabs{margin:11px 0 14px}
+ #siplConnection .msFooter{padding-top:13px;margin-top:13px}
+ #siplConnection .msBehavior{margin-top:10px}
+}
+@media(max-height:620px){
+ #siplConnection{padding:15px 22px}
+ #siplConnection .msSection{max-height:calc(100dvh - 212px);overflow-y:auto;padding-right:9px;scrollbar-width:thin}
+ #siplConnection .msProvider{padding:7px 10px}
+ #siplConnection .msFooter{padding-top:10px;margin-top:10px}
+ #siplConnection .acTabs{margin:10px 0 12px}
+ #siplConnection .acTabs button{padding-bottom:8px}
+}
+

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 202" width="578" height="202" role="img" aria-label="卷积折线在一至三为正三角，三至五为负三角。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M37 107.5L538 107.5" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M62.41 186L62.41 19" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="543" y="97.5" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="75.41" y="25" text-anchor="start" font-size="16" font-weight="400" fill="#253751">f(t)</text>
+<path d="M144.46 107.5 L226.51 40.99 L390.62 174.01 L472.67 107.5" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M62.41 40.99 L226.51 40.99 L226.51 107.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M62.41 174.01 L390.62 174.01 L390.62 107.5" stroke="#889ab1" fill="none" stroke-width="1.15" stroke-dasharray="4 4"/>
+<path d="M62.41 107.5L62.41 111.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="53.41" y="128.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M144.46 107.5L144.46 111.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="144.46" y="128.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M226.51 107.5L226.51 111.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="226.51" y="128.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M308.56 107.5L308.56 111.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="308.56" y="128.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M472.67 107.5L472.67 111.5" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="472.67" y="128.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5</text>
+<text x="390.62" y="99.5" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<path d="M62.41 40.99L58.41 40.99" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="53.41" y="45.99" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M62.41 174.01L58.41 174.01" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="53.41" y="179.01" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">−2</text>
+</g></svg>

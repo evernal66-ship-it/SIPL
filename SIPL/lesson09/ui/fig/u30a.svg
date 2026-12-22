@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 165" width="488" height="165" role="img" aria-label="s 平面零点在加一，极点在负一">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M48 77L440 77" stroke="#253751" fill="none" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M244 140L244 15" stroke="#253751" fill="none" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="454" y="70" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">Re s</text>
+<text x="272" y="20" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">Im s</text>
+<text x="232" y="97" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">0</text>
+<path d="M120 69L136 85M120 85L136 69" stroke="#167764" fill="none" stroke-width="3"/>
+<circle cx="360" cy="77" r="8" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<text x="128" y="106" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">−1</text>
+<text x="360" y="106" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">+1</text>
+<text x="128" y="55" text-anchor="middle" font-size="15" font-weight="400" fill="#167764">极点</text>
+<text x="360" y="55" text-anchor="middle" font-size="15" font-weight="400" fill="#145aca">零点</text>
+</g></svg>

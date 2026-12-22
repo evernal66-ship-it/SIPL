@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 681 158" width="681" height="158" role="img" aria-label="正半轴从八千赫兹到十千赫兹线性上升，负半轴镜像。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M31 123.0L617 123.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M322.5 130L322.5 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="622" y="113.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">f / kHz</text>
+<text x="335.5" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">X(f)</text>
+<path d="M87.08 123.0L87.08 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="87.08" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−10</text>
+<path d="M134.17 123.0L134.17 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="134.17" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−8</text>
+<path d="M322.5 123.0L322.5 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="313.5" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M510.83 123.0L510.83 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="510.83" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">8</text>
+<path d="M557.92 123.0L557.92 127.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="557.92" y="144.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">10</text>
+<path d="M134.17 123.0 L87.08 44.82 L87.08 123.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M510.83 123.0 L557.92 44.82 L557.92 123.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+</g></svg>

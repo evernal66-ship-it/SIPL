@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>SIPL · 信号与系统学习助手 | Windows 免费下载</title>
+  <meta name="description" content="SIPL 是中文信号与系统学习助手。在 Windows 本机分析录音、对照源码、练习 1,555 个作答单元，也可接入自己的大模型进行讲解。">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="sipl.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></symbol>
+  <symbol id="wave" viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-16v20m4-13v6m4-10v14m4-9v4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 3.5 2 4v15q6-1 10 2 4-3 10-2V4c-4-.5-7 0-10 2v15M6 9l2 .5m8 0 2-.5"/></symbol>
+  <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="tag" viewBox="0 0 24 24"><path d="M3 3h9l9 9-9 9-9-9Z"/><circle cx="8" cy="8" r="1"/></symbol>
+</svg>
+<header class="bar">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="SIPL 首页"><img src="mark.svg" alt="" width="34" height="34">SIPL</a>
+    <nav aria-label="主导航"><a href="#features">功能</a><a href="#practice">练习室</a><a href="#start">使用指南</a></nav>
+    <a class="source" href="https://github.com/evernal66-ship-it/SIPL"><svg aria-hidden="true"><use href="#code"/></svg>GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+</header>
+<main id="main">
+  <section class="intro" aria-label="SIPL 软件与下载">
+    <div class="container hero">
+      <div class="summary">
+        <a class="release" href="https://github.com/evernal66-ship-it/SIPL/releases/tag/v2.0.0">
+          <svg aria-hidden="true"><use href="#tag"/></svg>v2.0.0<span>发行说明</span><svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+        <h1>从一段录音，<br>读懂<span>信号与系统</span>。</h1>
+        <p>用 SIPL 在本机分析声音，结合波形和频谱理解公式。遇到难点，追问 AI 教师，再做一道同类题。</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Setup-Win64.msi"><svg aria-hidden="true"><use href="#windows"/></svg>下载 Windows 安装包</a>
+          <a class="button second" href="https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Win64.zip"><svg aria-hidden="true"><use href="#download"/></svg>ZIP 完整包</a>
+        </div>
+        <p class="system">Windows 10 / 11 x64 <i>·</i> 免费用于非商业学习 <i>·</i> <a href="#start">安装说明</a></p>
+      </div>
+      <figure class="player" aria-label="可试听的信号分析示例">
+        <div class="panel-top">
+          <div class="sample">
+            <button id="play" hidden type="button" aria-label="播放合成示例" title="播放合成示例">
+              <svg class="play" aria-hidden="true" viewBox="0 0 20 20"><path d="M6 3.6v12.8L16.5 10Z"/></svg>
+              <svg class="pause" aria-hidden="true" viewBox="0 0 20 20"><path d="M5 4h3v12H5zm7 0h3v12h-3z"/></svg>
+            </button>
+            <audio id="audio" src="notes.wav" preload="metadata"></audio>
+            <div><b>合成音示例</b><small><span id="time">0.00</span> / 4.00 s</small></div>
+          </div>
+          <div class="switch" hidden role="group" aria-label="切换分析图">
+            <button type="button" data-plot="stft" aria-pressed="true">语谱图</button>
+            <button type="button" data-plot="fft" aria-pressed="false">频谱图</button>
+          </div>
+          <noscript><a href="notes.wav">试听示例</a></noscript>
+        </div>
+        <div class="chart">
+          <div class="waveform"><img alt="4 秒音频的峰值波形" src="waveform.svg"></div>
+          <div class="graph" id="stft">
+            <img alt="短时傅里叶变换语谱图。横轴是时间，纵轴是频率，亮色代表较强的频率分量。" src="spectrogram.png">
+            <div class="vertical" aria-hidden="true"><span>4 kHz</span><span>2 kHz</span><span>0</span></div>
+            <div class="scale" aria-hidden="true"><span>0 s</span><span>1 s</span><span>2 s</span><span>3 s</span><span>4 s</span></div>
+          </div>
+          <div class="graph" id="fft" hidden>
+            <img alt="整段录音的单边 FFT 相对幅度谱。最大值在 439.75 Hz。" src="fft.svg">
+            <div class="vertical" aria-hidden="true"><span>0 dB</span><span>−40</span><span>−80</span></div>
+            <div class="peak">439.75 Hz</div>
+            <div class="scale" aria-hidden="true"><span>0</span><span>1 kHz</span><span>2 kHz</span><span>3 kHz</span><span>4 kHz</span></div>
+          </div>
+          <div class="cursor" hidden></div>
+          <input id="seek" type="range" hidden min="0" max="4" step=".01" value="0" aria-label="拖动波形调整播放位置（秒）">
+        </div>
+        <figcaption><span id="hint" aria-live="polite"><b>STFT</b> 亮线表示此刻较强的频率分量。</span><a class="sample-file" href="notes.wav" download="SIPL-demo-8k.wav" title="下载此合成音，采样率为 8 kHz"><svg aria-hidden="true"><use href="#download"/></svg>下载样音</a></figcaption>
+        <span class="sr" id="mediaError" role="status"></span>
+      </figure>
+    </div>
+  </section>
+  <section class="container paths" id="features">
+    <p class="label">两个入口</p>
+    <h2>想做实验，<span>还是想解题？</span></h2>
+    <div class="tracks">
+      <article>
+        <span class="symbol"><svg aria-hidden="true"><use href="#wave"/></svg></span>
+        <div><h3>信号处理</h3>
+          <p>录制或导入一段声音，查看波形、FFT 频谱和 STFT 语谱图。对比降噪前后的听感，查看普通话转写。</p>
+          <p class="example">打开<b>「源码讲解」</b>，看分帧、选窗和滤波分别改变了什么。</p>
+        </div>
+      </article>
+      <article>
+        <span class="symbol"><svg aria-hidden="true"><use href="#book"/></svg></span>
+        <div><h3>AI 教学</h3>
+          <p>输入一道题，或拿刚分析的录音追问。让 AI 教师解释公式里的符号，再把计算结果与本机图表对照。</p>
+          <p class="example"><b>试着问</b>　为什么语谱图里有很多条亮线，却只听到几个音？</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="study" id="practice">
+    <div class="container practice-inner">
+      <div>
+        <p class="label">练习室</p>
+        <h2>做错的题，<span>换个条件再练。</span></h2>
+        <p class="description">按郑君里《信号与系统》第 1 至 5、7、8 章编排，学到 Z 变换。本机根据作答和订正情况，推荐需要复习的原题与同类练习。</p>
+        <dl class="numbers">
+          <div><dt>考研真题</dt><dd>297</dd></div>
+          <div><dt>课后习题</dt><dd>304</dd></div>
+          <div><dt>课本例题</dt><dd>44</dd></div>
+          <div><dt>自编练习</dt><dd>910</dd></div>
+        </dl>
+        <p class="note">共 1,555 个作答单元，含 7 所高校的真题小问和 91 组自编变式。另附福州大学期末 B 卷与 21 道复算。</p>
+      </div>
+      <article class="question">
+        <div class="q-row"><p>第 3 章 · 抽样定理</p><span>自编题</span></div>
+        <h3 id="question">实低通信号的最高频率为 200&nbsp;Hz。不计保护带，理论奈奎斯特速率是多少？</h3>
+        <div class="options" role="group" aria-labelledby="question" hidden>
+          <button type="button"><span>A</span>100 Hz</button>
+          <button type="button"><span>B</span>800 Hz</button>
+          <button type="button"><span>C</span>200 Hz</button>
+          <button type="button"><span>D</span>400 Hz</button>
+        </div>
+        <p class="result" role="status" hidden>选一个答案，看看解题思路。</p>
+        <noscript><p>答案为 400 Hz。理论奈奎斯特速率是最高频率的两倍。</p></noscript>
+      </article>
+    </div>
+  </section>
+  <section class="container help" id="start">
+    <div>
+      <p class="label">使用指南</p>
+      <h2>第一次用 SIPL</h2>
+      <a class="button primary" href="https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Setup-Win64.msi"><svg aria-hidden="true"><use href="#download"/></svg>免费下载</a>
+    </div>
+    <div class="questions">
+      <details open><summary>下载后怎样打开？</summary>
+        <p>在 64 位 Windows 10 或 11 上双击 <code>SIPL-Setup-Win64.msi</code>，安装后从桌面打开「SIPL 公用版」。也可下载<a href="https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SIPL-Win64.exe">免安装单文件版</a>。选择 ZIP 时，请先完整解压，再运行文件夹中的 <code>SIPL.exe</code>。</p>
+        <p>本版本未数字签名。可用 PowerShell 的 <code>Get-FileHash</code> 核对文件，与<a href="https://github.com/evernal66-ship-it/SIPL/releases/latest/download/SHA256SUMS.txt">官方校验值</a>比较。请保留系统防护。</p>
+        <p>无需另外安装 Python。若缺少运行环境，请从微软获取 <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2 运行时</a> 和 <a href="https://dotnet.microsoft.com/download/dotnet-framework/net48">.NET Framework 4.8</a>。</p>
+      </details>
+      <details><summary>怎么在电脑上复现网页示例？</summary>
+        <p>点击上方「下载样音」，把 4 秒的合成音导入「信号处理」。它的采样率为 8 kHz，共 32,000 个采样点。试着找出 440 Hz 附近的谱峰，看看语谱图中哪些时刻出现了这个频率。</p>
+        <p>网页示例对整段信号做 32,000 点 FFT，频率间隔为 0.25 Hz。语谱图使用 32 毫秒 Hann 窗、4 毫秒帧移和 512 点 FFT。应用选用不同的窗长、帧移或谱线间隔时，图形与峰值读数可能略有不同。</p>
+      </details>
+      <details><summary>可以先跳过模型配置吗？</summary>
+        <p>可以。<strong>跳过配置后，大部分 AI 讲解功能暂不可用</strong>，包括在线追问和录音智能解读。仍可使用本机音频分析、普通话转写、源码讲解、资料检索、练习室和内置题解。</p>
+      </details>
+      <details><summary>支持哪些模型？需要付费吗？</summary>
+        <p>首次打开选择「去配置」，或稍后从右上角「设置」进入。可使用自己的 ChatGPT 授权、OpenAI API、DeepSeek、豆包（火山方舟）或 GLM（智谱开放平台）。</p>
+        <p>软件不附赠模型额度。配置后，进入教学提问页或换一批会调用当前模型生成三道课程问题，可在设置中关闭。可用型号、推理强度和费用取决于你的服务商与账号权限。在线回答请结合教材和计算结果核对。</p>
+      </details>
+      <details><summary>可以分享软件或复用代码吗？</summary>
+        <p>原创程序代码采用 <a href="https://github.com/evernal66-ship-it/SIPL">MIT 许可</a>，第三方组件和课程资料按各自许可使用。完整学习包限非商业分享，请保留署名和许可声明。</p>
+        <p>练习室含 MIT OpenCourseWare 课后习题和例题的中文整理，相关改编沿用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>。Rice University 教材例题沿用 <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>。各题出处可在应用内查看。</p>
+      </details>
+    </div>
+  </section>
+</main>
+<footer><div class="container foot"><div class="brand"><img src="mark.svg" alt="" width="26" height="26">SIPL <span>Signal Intelligence &amp; Processing Learning Agent</span></div><nav aria-label="页脚"><a href="privacy.html">隐私说明</a><a href="https://github.com/evernal66-ship-it/SIPL/releases">版本记录</a><a href="https://github.com/evernal66-ship-it/SIPL">GitHub</a></nav></div></footer>
+</body>
+</html>

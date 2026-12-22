@@ -1,0 +1,178 @@
+/* Shared teaching and library surfaces. */
+:root{--green:var(--ui-blue);--dim:var(--ui-note);--stroke:var(--ui-line);--paper:white;--dark:#152647;--muted:#f1f4fa;--lime:#9ad9ff;font-family:var(--ui-face);background:var(--ui-bg);color:var(--ui-ink)}
+html{scrollbar-gutter:stable;scroll-behavior:auto}
+body{background:#f7f8fa}
+main,aside,.stack,.info>*,.libStack{min-width:0}
+button:hover:not(:disabled),.btn:hover{opacity:1}
+#page>.pagehead,.tutorHome .pagehead{margin:0 0 24px}
+#page .pagehead h1,.libTop h1{font-size:28px;color:#171e2c;line-height:1.45}
+#page .pagehead .description,.libTop .description{margin:7px 0 0;font-size:15px;line-height:1.8;color:#606c7e}
+#page a.link:hover,.libPage a:hover{text-decoration:underline;text-underline-offset:4px}
+#page .prose,.libPage .libBody{font-size:16px;line-height:1.98;color:#273449;letter-spacing:.01em;overflow-wrap:anywhere}
+#page input,#page textarea,#page select{font-family:var(--ui-face);color:#212938;accent-color:#1a68de}
+#page :is(textarea,input[type=text],input[type=number],select){background:#fff;border-radius:9px;border:1px solid #d1d8e4}
+#page :is(textarea,input,select):focus{border-color:#709fff;box-shadow:0 0 0 3px #2b70fb17;outline:0}
+#page :is(textarea,input)::placeholder{color:#7a8392}
+#page .tag{background:#edf3fe;color:#345682;border-radius:6px}
+#page .stack{gap:17px}
+#page .info{gap:19px;grid-template-columns:minmax(0,1fr) minmax(242px,28%)}
+#page[data-page="ask"],#page[data-page="learn"],#page[data-page="teaching"]{max-width:910px}
+#page[data-page="library"]{max-width:1112px}
+#page[data-page="ask"]{margin:0 auto}
+.tutorHome.starting{padding-top:clamp(8px,4.3vh,52px)}
+.tutorHome.starting .pagehead h1{font-size:clamp(27px,2.7vw,36px)!important;letter-spacing:-.024em}
+#page #chat{position:relative;box-shadow:0 2px 4px #14233e03,0 6px 24px #12244205;border:1px solid #d7deec;padding:19px 23px 15px;border-radius:18px;transition:box-shadow .16s,border-color .16s}
+#page #chat:focus-within{box-shadow:0 0 0 3px #206efd14,0 6px 18px #12244207;border-color:#90b6ff}
+#page #question{resize:vertical;width:100%;max-width:100%;min-height:102px;height:104px;font-size:17px;padding:3px 0;margin:0 0 12px;line-height:1.9;background:white;display:block;box-shadow:none;border:none;outline:none;border-radius:0}
+#page .starting #question{min-height:132px;height:132px}
+.forReader{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%)}
+.chatActions,.depthPicker,.recLine,.exercisePick{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+.chatActions .depthPicker{gap:9px;white-space:nowrap;margin:0;color:#556278;font-size:14px}
+#page #depth,#page #effort{padding:8px 28px 8px 11px;color:#233048;width:auto;max-width:100%;font-size:14px;line-height:1.4;min-height:36px}
+.recordingCheck{color:#536278;font-weight:400;line-height:1.55;font-size:14px;gap:6px;white-space:nowrap}
+.recordingCheck input{margin:0}
+#sendLocal{margin-left:auto}
+.recLine{background:#eff5ff;justify-content:space-between;line-height:1.6;font-size:14px;padding:11px 15px;border-radius:9px;margin:16px 0 0;color:#334d71}
+.recLine span{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#page .tutorSend{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-left:auto}
+#page .tutorSend button{min-height:38px;height:auto;line-height:1.5;border-radius:10px;padding:8px 15px;margin:0;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+#page .tutorSend #sendLocal.light{background:#fff;color:#324059;border:1px solid #d7deea}
+#page .tutorSend #sendLocal.light:hover{background:#f5f8fd}
+#page .tutorSend #remote{background:#155fd3;color:#fff;font-weight:550;border:1px solid transparent}
+#page .tutorSend #remote:hover{background:#104fab}
+#page .tutorPickerRow .recLine{margin-top:0}
+#messages:empty{display:none}
+.tutor .explainStep{display:block;font-size:.96em;color:#1b3e75;font-weight:640;line-height:1.7;margin-bottom:3px}
+.answerActions{margin-top:13px;justify-content:flex-end;gap:19px}.answerActions .link{font-size:13.5px}
+.questionExamples[hidden]{display:none!important}
+#messages{margin-top:22px}
+#messages article{display:block;padding:23px 28px;scroll-margin-top:8px}
+#messages .prompt{color:#172039;font-weight:600;line-height:1.6;font-size:18px;margin:0 0 15px}
+#page .tutor{white-space:pre-wrap;line-height:2;margin:16px 0 20px}
+#messages .lessonRef{display:block;padding:11px 16px;background:#f2f6ff;border:1px solid #e0e9fb;border-radius:10px;color:#1151b6;font-size:14px;margin:18px 0 8px}
+#messages .lessonRef:hover{text-decoration:underline}
+#messages summary{color:#4a6185;font-size:14px;cursor:pointer}
+#page .questionExamples{margin:35px 0 0}
+.suggestTitle{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 13px}
+.suggestTitle button.link{font-size:14px;font-weight:500;color:#566889;padding:5px 9px;border-radius:8px}
+.suggestTitle button.link:hover{color:#1455c6;background:#e8eef9}
+#page .suggestTitle h2{margin:0}
+#page .earlier{margin-top:12px}
+#page .questionMore .earlier .box{padding:18px 22px}
+#page .earlier .prompt{font-size:17px;font-weight:600;margin-bottom:13px}
+#page .earlier details{margin-top:15px}
+#page .earlier .tutor{margin-bottom:7px}
+.questionExamples h2{margin:0 0 15px;font-size:17px}
+#page :is(.questionExamples,.questionMore) .box{padding:0 22px;border-radius:14px}
+#page :is(.questionMore,.questionExamples) button.quick{padding:16px 0;line-height:1.65;color:#344359;width:100%;font-weight:500;justify-content:space-between;gap:12px;font-size:15px}
+#page button.quick:hover{color:#145acf}
+button.quick svg{flex:none;color:#8895a9}
+#page .questionMore{margin-top:22px}
+.questionMore summary{font-size:14px;line-height:1.6;color:#637087;font-weight:500;cursor:pointer}
+.questionMore .box{margin-top:16px}
+.exercisePick{justify-content:space-between;color:#58677b;font-size:14px}
+#page #pick{font-size:15px;width:auto;padding:10px 30px 10px 14px;line-height:1.5;color:#1d3760}
+#page .lesson{border:1px solid var(--ui-line);border-radius:17px;box-shadow:var(--ui-shadow)}
+#page .hero{background:linear-gradient(109deg,#11203c,#1c325b 65%,#303772);padding:26px 30px 20px}
+#page .hero h1{font-size:25px;line-height:1.5;color:white;margin:10px 0 8px}
+#page .hero p{font-size:16px;line-height:1.8;color:#e8f0ff}
+#page .hero .eyebrow{color:#a6d7ff;letter-spacing:.02em}
+#page .hero .flexchart{color:#c3e1ff;background:#0c1a355e}
+#page .answer{padding:26px 30px}
+#page .strategy ol{padding:0;list-style:none;counter-reset:item}
+#page .strategy li{counter-increment:item;padding:14px 0 16px 38px;position:relative;border-bottom:1px solid #eff1f6}
+#page .strategy li:before{content:counter(item);display:grid;place-items:center;position:absolute;left:0;top:15px;width:24px;height:24px;border-radius:8px;background:#eaf2ff;color:#135ccc;font-weight:600}
+#page .strategy li p{margin:5px 0 0;color:#53627a;line-height:1.85}
+#page .strategy .teachingCopy{font:15px/1.95 var(--ui-face);overflow-wrap:anywhere;white-space:pre-wrap;background:#f7f9fc;padding:16px;color:#303c52}
+#page .strategy .teachRule{margin-top:18px;color:#165cc6}
+#page .strategy .teachRule summary{cursor:pointer}
+#page .sample input,#page .sample textarea{font-size:15px}
+#page .sample .editA{min-height:145px}
+#page .assessment{background:#f3f6fc;padding:11px 14px}
+#page .divider{border-color:#e9ecf2}
+#page .note{color:#264167;background:#eaf2ff}
+#page .under{margin:0}
+#page :is(.hero,.answer) .check{font-size:14px}
+#page .info aside{position:static}
+/* Library */
+.libPage{--rule:var(--ui-line);--sub:#5b677d}
+#page .libTop{margin:0 0 24px}
+.libTop .libCount{font-size:14px;color:#63718a;font-variant-numeric:tabular-nums}
+.libPage .libFinder{background:none;color:inherit;margin:0 0 22px;padding:0;box-shadow:none;border-radius:0}
+.libPage #libFind{flex-direction:row;display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+#page #libFind input{border:1px solid #d9dfeb;background:#fff;border-radius:11px;flex:1 1 0;min-width:80px;height:47px;font-size:15px;color:#232c3c;padding:11px 15px;box-shadow:none}
+#page #libFind input:focus{border-color:#7eacfa;box-shadow:0 0 0 3px #1463df1a}
+#page #libFind button.go{height:46px;font-size:15px;color:white;background:#1463df;padding-inline:23px;border-radius:10px;flex:none;width:auto}
+#page #libFind button.go:hover{background:#0e55c7}
+#page #scopePick{height:46px;max-width:26%;padding:9px 12px;font-size:14px}
+.volumes{display:flex;align-items:center;gap:6px;margin:22px 0 14px}
+.volumes button{display:flex;align-items:center;padding:8px 18px;font-size:14px;font-weight:600;border:1px solid transparent;border-radius:9px;color:#50617b}
+.volumes button[aria-pressed=true]{color:#1459cd;background:#e5eeff}
+.volumes button[aria-pressed=false]:hover{background:#eceff5}
+.volumes span{margin-left:auto;font-size:14px;color:#68758b;font-variant-numeric:tabular-nums}
+#page .toc{padding:0;overflow:hidden}
+.toc details{margin:0;padding:0;border:none}
+.toc details+details{border-top:1px solid #e6eaf1}
+.toc summary{display:grid;grid-template-columns:87px minmax(0,1fr) auto auto;align-items:center;gap:14px;padding:19px 24px;font-size:16px;color:#1f293a;list-style:none;cursor:pointer;line-height:1.65}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary span{font-size:14px;color:#4b5e7a;font-variant-numeric:tabular-nums;font-weight:500}
+.toc summary b{font-weight:600}
+.toc summary small{font-size:14px;color:#66738a;font-weight:400}
+.toc summary svg,.topicRows a svg{color:#7786a0;transition:transform .2s;flex-shrink:0}
+.toc summary:hover{background:#f7f9fc;color:var(--ui-blue)}
+.toc details[open] summary{background:#f3f7ff;color:#1054c0}
+.toc details[open] summary svg{transform:rotate(90deg)}
+.topicRows{padding:8px 24px 10px}
+.toc .topicRows{padding-left:calc(24px + 101px)}
+.topicRows a{display:flex;align-items:center;gap:15px;justify-content:space-between;text-decoration:none;color:#3b4c64;font-size:15px;padding:12px 0;line-height:1.65}
+.topicRows a+a{border-top:1px solid #f0f2f7}
+#page .topicRows a:hover,.topicRows .chapterExample{color:#135ccf;text-decoration:none}
+.libPage .libStack{gap:17px}
+.libPage .libScope{color:#647089;border:none;border-top:1px solid #e0e4ed;margin-top:9px}
+.libScope summary{font-size:14px;color:#61708a;font-weight:500}
+.libPage .libRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.libPage .libRow{background:#fff;display:block;min-width:0;padding:19px 21px;box-shadow:var(--ui-shadow);line-height:1.7;border:1px solid #dfe3eb}
+.libPage .libRow>div{font-size:13px;color:#5d708a}
+.libPage .libRow h3{color:#1e2d45;font-size:16px;margin:7px 0 0}
+.libPage .libRow p{font-size:14px;color:#53627c}
+#page .libPage a.libRow:hover{border-color:#9bbdf7;text-decoration:none;box-shadow:0 3px 15px #26477608}
+#page .libPage a.libRow:hover h3{color:#145cdd}
+.libPage .libGrid.libDetail{grid-template-columns:minmax(0,1fr) clamp(202px,18vw,245px);gap:18px}
+.libPage .libGrid.libDetail aside{top:calc(var(--barH) + 22px);max-height:calc(100vh - var(--barH) - 42px);scrollbar-width:thin}
+.libPage .libGrid.libDetail aside .box{padding:18px}
+.libGrid aside .libRef small{font-size:13px;color:#66758c}
+.libGrid aside .libRef strong{font-weight:550;color:#204983}
+.libGrid aside .libJump{font-size:14px;color:#1459ca}
+.libPage .libCrumb{font-size:14px;justify-content:start;gap:16px;margin-bottom:17px}
+.libCrumb .sectionSequence{margin-left:auto;display:flex;align-items:center;gap:22px}
+.libCrumb a{color:#175abc;white-space:nowrap}
+#page .libArticle{padding:27px 30px}
+.libArticle .libMeta{font-size:14px;line-height:1.7;color:#3462a2;font-weight:500}
+#page .libArticle h1{font-size:25px;line-height:1.55;margin:8px 0 23px}
+#page .libArticle h3{font-size:16px;font-weight:650;margin-top:21px;color:#152642}
+#page .libBody{font-size:16px;margin-top:7px;line-height:2;white-space:pre-wrap;color:#263349}
+.libArticle .exampleQ,.libArticle .selfCheck{background:#f3f7fe;padding:17px 20px;margin:21px 0 0;border-radius:12px}
+.libArticle .selfCheck{background:#f6f6fe}
+#page .libArticle :is(.exampleQ,.selfCheck) h3{margin:0;color:#2054a3}
+#page .libArticle .selfCheck h3{color:#594ea9}
+#page .libFold{margin:17px 0 0;padding:15px 0 0;border-color:#e4e9f2}
+.libArticle .libFold summary{color:#1258c4;font-size:15px;font-weight:550}
+.libArticle .libActions{gap:9px}
+.libPage .libSmall{font-size:14px;color:#57657c;line-height:1.9}
+#page .readerBar{justify-content:start;gap:10px 22px}
+#page .readerBar button{color:#135ccc}
+#page .readingHelp{background:#f3f7ff;border-color:#dfe7f5}
+.libPage .libSheet{border-radius:7px;max-height:74vh}
+.libPage .libOrigin p{font-size:14px;line-height:1.8;color:#5b677b}
+#page .importBook{border:1px solid #dfe4ec;border-radius:15px;padding:22px;background:white;margin:0 0 15px}
+.importBook summary{color:#25487c;font-size:17px;font-weight:600}
+#page .importBook p{color:#546078;font-size:14px;line-height:1.85}
+#page .importBook #addBook input{min-width:0;padding:10px 12px}
+#page .importBook #addBook button{white-space:normal}
+#page #libList,#page .libFinder,#page .feedback{scroll-margin-top:0}
+#page .libActions .light,#page .libActions .go{padding:9px 15px;font-size:14px}
+#page .libDoc h2{font-size:17px}
+@media(max-width:1210px){#page .libArticle{padding:22px}.libPage .libGrid.libDetail{gap:14px;grid-template-columns:minmax(0,1fr) 205px}#page .info{gap:13px}.libPage .libGrid.libDetail aside .box{padding:16px}.toc summary{grid-template-columns:72px minmax(0,1fr) auto auto}.toc .topicRows{padding-left:110px}.tutorHome.starting{padding-top:5px}}
+@media(max-width:1020px){#page[data-page=ask]{max-width:none}.tutorHome.starting{padding-top:12px}#page .libTop{margin-bottom:16px}.toc summary{padding:17px 21px}#page .libArticle{padding:22px 23px}.libPage .libGrid.libDetail{grid-template-columns:minmax(0,1fr) 214px}}
+@media(max-width:820px){.libPage .libGrid.libDetail{display:flex;flex-direction:column;gap:16px}.libPage .libGrid.libDetail aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;position:static;max-height:none}#page .info{display:flex;flex-direction:column;gap:15px;align-items:stretch}.libPage .libRows{grid-template-columns:1fr}.toc summary{font-size:15px;gap:11px;grid-template-columns:65px minmax(0,1fr) auto auto}.toc .topicRows{padding-left:40px}#page .libArticle h1{font-size:22px}.sectionSequence a{font-size:14px}.chatActions{gap:10px}#page #depth{padding-inline:9px}.libPage .libCount{display:none}.questionExamples{margin-top:23px}}
+@media(max-width:650px){#page .libGrid.libDetail aside{display:flex}.libPage .libCrumb span{display:none}#page .libArticle{padding:18px 17px}#page .libBody,#page .prose{font-size:15px}.libPage .libMeta{font-size:13px}.libPage .libGrid.libDetail aside{display:flex;flex-direction:column}.toc summary{padding:15px;grid-template-columns:56px minmax(0,1fr) auto}.toc summary small{display:none}.toc summary span{font-size:13px}.toc .topicRows{padding-left:23px}.volumes span{font-size:13px}.libPage #libFind{flex-wrap:wrap}#page #scopePick{width:100%;max-width:none}#page #libFind button.go{padding-inline:14px}#page .starting #question{min-height:88px;height:88px;font-size:16px}#page #chat{padding:15px 16px}#page .questionExamples{margin-top:23px}.chatActions .depthPicker{font-size:13px}#page :is(.questionExamples,.questionMore) .box{padding-inline:16px}#page .hero{padding:17px}#page .hero h1{font-size:22px}#page .answer,#messages article{padding:19px}.libArticle .exampleQ,.libArticle .selfCheck{padding:13px 15px}#onlineOptions summary span{margin-left:8px;font-size:12px}}

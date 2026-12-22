@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 197" width="612" height="197" role="img" aria-label="方波在负二到一为正，随后三个单位为负，按六为周期。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M29 103.0L577 103.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M301.5 180L301.5 16" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="582" y="93.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="314.5" y="22" text-anchor="start" font-size="16" font-weight="400" fill="#253751">x(t)</text>
+<path d="M38.0 41.05 L128.14 41.05 L128.14 164.95 L232.16 164.95 L232.16 41.05 L336.17 41.05 L336.17 164.95 L440.18 164.95 L440.18 41.05 L544.2 41.05 L544.2 164.95 L559.8 164.95" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="113.13999999999999" y="125.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−5</text>
+<text x="217.16" y="125.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<text x="321.17" y="125.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<text x="425.18" y="125.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<text x="529.2" y="125.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">7</text>
+<path d="M301.5 103.0L301.5 107.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="292.5" y="124.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+</g></svg>

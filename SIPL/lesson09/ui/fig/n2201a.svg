@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 215" width="588" height="215" role="img" aria-label="宽四高一的矩形脉冲在二时刻叠加权重为负二的冲激。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M36 115.71L545 115.71" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M106.0 198L106.0 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="550" y="105.71" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="119.0" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">h(t)</text>
+<path d="M106.0 115.71L106.0 119.71" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="97.0" y="136.70999999999998" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M193.14 115.71L193.14 119.71" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="193.14" y="136.70999999999998" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M367.43 115.71L367.43 119.71" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="367.43" y="136.70999999999998" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M454.57 115.71L454.57 119.71" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="454.57" y="136.70999999999998" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4</text>
+<text x="268.29" y="135.70999999999998" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M106.0 47.27L102.0 47.27" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="97.0" y="52.27" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M106.0 115.71 L106.0 47.27 L454.57 47.27 L454.57 115.71" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M280.29 115.71L280.29 175.94" stroke="#167764" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="296.29" y="171.94" text-anchor="start" font-size="15" font-weight="400" fill="#167764">权重 −2</text>
+</g></svg>

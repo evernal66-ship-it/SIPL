@@ -1,0 +1,83 @@
+/* Shared navigation and study shell */
+:root{--ui-bg:#f6f7fa;--ui-ink:#191d26;--ui-line:#dee2e9;--ui-body:#485264;--ui-note:#687386;--ui-blue:#145cdd;--ui-strong:#0c4cb7;--ui-soft:#eaf1ff;--ui-paper:#fff;--ui-shadow:0 1px 2px #12284704,0 3px 12px #12284703;--ui-face:"Segoe UI Variable Display","Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;--ui-mono:"Cascadia Mono",Consolas,monospace;--shell-max:1480px;--barH:65px;--outer:clamp(20px,4vw,72px);--rail:186px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{font-family:var(--ui-face);color:var(--ui-ink);background:var(--ui-bg);font-size:15px;letter-spacing:0;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::selection{background:#c9ddff}
+button,input,textarea,select{font-family:inherit}
+button,a{touch-action:manipulation}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #7daaff;outline-offset:3px}
+button:not(:disabled),summary,select:not(:disabled){cursor:pointer}
+button:disabled{cursor:default}
+svg.glyph{display:inline-block;vertical-align:middle;flex:none;stroke:currentColor;stroke-width:1.75;fill:none;stroke-linecap:round;stroke-linejoin:round}
+header.siplTop{position:sticky;top:0;z-index:48;width:100%;height:var(--barH);padding:0;margin:0;box-shadow:none;background:#fffffff5;border-bottom:1px solid var(--ui-line);backdrop-filter:blur(20px) saturate(165%);font-family:var(--ui-face)}
+.siplTopInner,.siplTabs,.siplCorner,.siplMode,a.siplLogo,.siplTop .gear{display:flex;align-items:center}
+.siplTopInner{height:100%;max-width:var(--shell-max);padding:0 var(--outer);margin:auto;gap:clamp(23px,3.8vw,60px);flex-wrap:nowrap;justify-content:start}
+.siplTop a,.siplTop button,.siplRail a,.siplRail button{text-decoration:none;outline-offset:0;white-space:nowrap;letter-spacing:0;box-shadow:none;border:0;transition:background .15s,color .15s}
+.siplTop a.siplLogo{gap:9px;font:700 23px/1 "Segoe UI",sans-serif;color:#151a25;letter-spacing:-.8px;border:0;background:none}
+.siplLogo img{display:block;box-shadow:0 3px 8px #273f8b17;border-radius:9px}
+.siplTabs{height:100%;gap:clamp(18px,2.2vw,36px)}
+.siplTabs a{position:relative;display:flex;align-items:center;font-size:14px;color:#505967;font-weight:500;line-height:1;height:100%;padding:0 1px}
+.siplTabs a:hover,.siplTabs a[aria-current]{color:#115ad4}
+.siplTabs a[aria-current]{font-weight:650}
+.siplTabs a[aria-current]:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;border-radius:3px 3px 0 0;background:#2169e9}
+.siplCorner{gap:21px;margin-left:auto}
+.siplMode{gap:8px;font-size:13px;color:var(--ui-note);white-space:nowrap}
+.siplMode i{height:7px;width:7px;border-radius:50%;background:#1f9e63}
+.siplTop .gear{padding:7px 10px;border-radius:8px;gap:7px;font-weight:500;line-height:1.55;font-size:14px;color:#353e4e;background:transparent}
+.siplTop .gear:hover{background:#eef2f6}
+.siplApp{width:100%;max-width:var(--shell-max);margin:0 auto;display:grid;grid-template-columns:var(--rail) minmax(0,1fr);align-items:start;gap:clamp(26px,3vw,52px);padding:32px var(--outer) 50px}
+.siplApp .siplMain{display:block;width:100%;margin:0;padding:0;min-width:0;max-width:none;overflow:visible}
+.siplRail{display:flex;flex-direction:column;position:sticky;top:calc(var(--barH) + 25px);padding:0 1px 10px;gap:4px;max-height:calc(100vh - var(--barH) - 38px);overflow:auto;scrollbar-width:thin;min-width:0}
+.siplRail h3{font:600 12px/1.6 var(--ui-face);color:#727c8d;margin:23px 12px 5px;letter-spacing:.025em}
+.siplRail h3:first-child{margin-top:4px}
+.siplRail a,.siplRail button{background:transparent;font:500 14px/1.45 var(--ui-face);color:#374254;padding:11px 13px;display:flex;align-items:center;gap:12px;min-height:41px;border-radius:9px;text-align:left;width:100%;justify-content:flex-start}
+.siplRail a:hover,.siplRail button:hover{background:#e8ebf1;color:#182330}
+.siplRail a[aria-current],.siplRail button[aria-current]{background:#e4edff;color:#1058cb;font-weight:650}
+.siplRail .glyph{width:18px;height:18px}
+.siplRail .railHead{margin-bottom:3px}
+.siplRail .railHead button,.siplRail .railHead a{border:1px solid #d7dce5;background:#fff;box-shadow:0 1px 3px #152e5005;color:#293445;font-weight:600;justify-content:center}
+.siplRail .railHead button:hover,.siplRail .railHead a:hover{border-color:#97b9f7;color:var(--ui-blue)}
+.siplRail .railEnd{margin-top:16px;padding-top:17px;border-top:1px solid var(--ui-line)}
+.siplRail .railEnd a{font-size:14px;color:#5b6577}
+.siplRail .railEnd a:hover{color:var(--ui-blue)}
+.siplMain .box,.siplMain .longResult{border-radius:15px;border:1px solid var(--ui-line);box-shadow:var(--ui-shadow);background:var(--ui-paper);color:var(--ui-ink)}
+.siplMain h1,.siplMain h2,.siplMain h3,.siplMain h4{color:var(--ui-ink);letter-spacing:0}
+.siplMain h1{font-size:28px;font-weight:660;line-height:1.4}
+.siplMain h2{font-size:18px;font-weight:650;line-height:1.5}
+.siplMain h3{font-size:15px;font-weight:650;line-height:1.5}
+.siplMain :is(p,small,.prose){overflow-wrap:anywhere}
+.siplMain a:not(.siplRail a):focus-visible{outline-offset:2px}
+.siplMain button,.siplMain a,.siplMain input,.siplMain select,.siplMain textarea{transition:color .14s,border-color .14s,background .14s,box-shadow .14s}
+.siplMain .muted,.siplMain .small,.siplMain .description{color:#616c7e}
+.siplMain button.go,button.action{background:#1463df;color:white;border:1px solid #135dde;font:600 14px/1.3 var(--ui-face);box-shadow:0 1px 2px #08316d17;display:inline-flex;align-items:center;justify-content:center;border-radius:9px;min-height:40px;gap:8px;padding:10px 17px}
+.siplMain button.go:hover:not(:disabled),button.action:hover:not(:disabled){background:#0e55c7;border-color:#0e55c7}
+.siplMain button.light,button.outlined{background:#fff;border:1px solid #d6dce5;color:#23304a;font-weight:550;font-size:14px;min-height:40px;line-height:1.35;border-radius:9px;padding:10px 16px;gap:8px;box-shadow:0 1px 2px #2c417208}
+.siplMain button.light:hover:not(:disabled),button.outlined:hover:not(:disabled){color:#0e55c7;border-color:#b2c9ef;background:#f7faff}
+.siplMain .bare,.siplMain .link,.siplMain a.link{color:var(--ui-blue)}
+.siplMain .bare:hover:not(:disabled),.siplMain .link:hover:not(:disabled){color:#0e45a2}
+.siplMain :is(input,textarea,select):focus,dialog :is(input,textarea,select):focus{outline:0;border-color:#377bf0;box-shadow:0 0 0 3px #1463df1c}
+:where(.siplMain) :is(button,input)[disabled]{opacity:.5}
+:where(.siplMain) :is(input[type=checkbox],input[type=radio]){accent-color:#1463df}
+html{scroll-padding-top:calc(var(--barH) + 16px)}
+@media(max-width:1160px){:root{--outer:26px;--rail:166px}.siplApp{gap:24px;padding-top:24px}.siplRail button,.siplRail a{gap:9px;padding-inline:10px}}
+@media(max-width:1020px){
+.siplApp{display:block;padding-top:14px}.siplApp .siplRail{display:flex;flex-flow:row nowrap;gap:6px;position:relative;top:0;align-items:center;margin-bottom:12px;overflow-x:auto;padding-bottom:9px;max-height:none;scrollbar-width:thin}
+.siplRail .railHead,.siplRail .railEnd{display:contents}.siplRail a,.siplRail button,.siplRail .railHead button,.siplRail .railEnd a{font-size:13px;min-height:37px;padding:8px 11px;gap:6px;width:auto;flex:none}
+.siplRail h3{display:none}.siplRail .glyph{width:16px;height:16px}.siplApp .siplRail .railEnd a:last-child:not(:first-child){display:none}.siplCorner{gap:10px}
+}
+@media(max-width:850px){:root{--outer:18px;--barH:59px}.siplTopInner{gap:24px}.siplTop .siplMode{display:none}.siplTabs{gap:18px}.siplTabs a{font-size:14px}.siplTop .siplLogo{font-size:20px}.siplLogo img{width:29px;height:29px}.siplRail a .glyph,.siplRail button .glyph{display:none}.siplApp .siplMain h1{font-size:25px}}
+@media(max-width:650px){:root{--barH:98px;--outer:15px}.siplTopInner{display:grid;grid-template-columns:1fr auto;grid-template-rows:52px 45px;gap:0}.siplCorner{grid-column:2;grid-row:1}.siplTabs{grid-column:1/3;grid-row:2;gap:0;justify-content:space-between}.siplTop .siplMode{display:flex}.siplMain .box{padding:17px}.siplTabs a{font-size:13px}.siplApp .siplRail{padding-bottom:6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header.siplTop,.siplRail{display:none!important}.siplApp{display:block;padding:0}}
+.siplBrand,.siplTop .homeLink{display:flex;align-items:center;flex:none}
+.siplBrand{gap:16px}
+.siplTop .homeLink{color:#4a576a;padding:8px 9px;gap:6px;font-size:14px;border-radius:9px;line-height:1.4}
+.siplTop .homeLink:hover{color:#145cdd;background:#f1f5fc}
+.siplTop .homeLink:before{content:"";display:block;margin:0 10px 0 -10px;border-left:1px solid #dce1e9;height:17px}
+.siplTop .homeLink .glyph{height:16px;width:16px}
+.atPortal .siplTabs,.atPortal .homeLink{display:none}
+@media(max-width:960px){.siplTopInner{gap:17px}.siplBrand{gap:12px}.siplCorner{gap:6px}.siplTop .siplMode{display:none}.atPortal .siplMode{display:flex}}
+@media(max-width:760px){.siplTabs{gap:14px}.siplTopInner{gap:12px}.siplTop .siplLogo{font-size:19px}.siplTop .gear{font-size:13px;gap:4px;padding:7px}.siplTop .homeLink{font-size:13px}.siplBrand{gap:9px}.siplTop .homeLink:before{margin-right:4px}}
+@media(max-width:650px){.atPortal header.siplTop{height:53px}.siplTopInner{gap:0}.siplTop .siplMode{display:none}.siplTop .siplLogo{font-size:20px}}
+@media(max-width:430px){.atPortal .siplMode{display:none}}

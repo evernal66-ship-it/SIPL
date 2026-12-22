@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 179" width="700" height="179" role="img" aria-label="给定区间内六根等权冲激分别位于正负十π、正负五十π和正负七十π。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M24 137.0L675 137.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M348.0 144L348.0 23" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="680" y="127.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="361.0" y="29" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Xₛ(jω)</text>
+<path d="M42.17 137.0L42.17 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="42.17" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−100π</text>
+<path d="M133.92 137.0L133.92 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="133.92" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−70π</text>
+<path d="M195.09 137.0L195.09 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="195.09" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−50π</text>
+<path d="M317.42 137.0L317.42 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="317.42" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−10π</text>
+<path d="M378.58 137.0L378.58 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="378.58" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">10π</text>
+<path d="M500.91 137.0L500.91 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="500.91" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">50π</text>
+<path d="M562.08 137.0L562.08 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="562.08" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">70π</text>
+<path d="M653.83 137.0L653.83 141.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="653.83" y="158.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">100π</text>
+<path d="M133.92 137.0L133.92 65.15" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M195.09 137.0L195.09 65.15" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M317.42 137.0L317.42 65.15" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M378.58 137.0L378.58 65.15" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M500.91 137.0L500.91 65.15" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M562.08 137.0L562.08 65.15" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="148" y="37" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">每根冲激的权重均为 60π</text>
+</g></svg>

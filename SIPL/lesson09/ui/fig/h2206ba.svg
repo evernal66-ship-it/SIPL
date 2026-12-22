@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 248" width="518" height="248" role="img" aria-label="收敛域为全部有限 z，在原点标有零点。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M48.0 235.0 L48.0 31.0 L252.0 31.0 L252.0 235.0 L48.0 235.0" stroke="#dceefa" fill="#dceefa" stroke-width="0.3"/>
+<path d="M39 133.0L264 133.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M150.0 242L150.0 14" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="269" y="123.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Re</text>
+<text x="163.0" y="20" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Im</text>
+<circle cx="150.0" cy="133.0" r="6" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<text x="138.0" y="154.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<text x="315" y="66" text-anchor="start" font-size="19" font-weight="400" fill="#145aca">全部有限 z</text>
+<text x="315" y="110" text-anchor="start" font-size="15" font-weight="400" fill="#50627d">浅蓝为收敛域</text>
+<text x="315" y="144" text-anchor="start" font-size="15" font-weight="400" fill="#50627d">○  零点   无有限极点</text>
+</g></svg>

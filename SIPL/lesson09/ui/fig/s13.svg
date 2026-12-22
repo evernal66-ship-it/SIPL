@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 164" width="625" height="164" role="img" aria-label="两个矩形通带分别来自角频率负五百零一至负四百九十九、四百九十九至五百零一，幅值为二。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M21 118.0L607 118.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M312.5 125L312.5 18" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="612" y="108.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="325.5" y="24" text-anchor="start" font-size="16" font-weight="400" fill="#253751">|H(ω)|</text>
+<path d="M312.5 42.55L308.5 42.55" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="303.5" y="47.55" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M449.04 118.0 L449.04 42.55 L552.62 42.55 L552.62 118.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M449.04 118.0L449.04 122.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="449.04" y="139.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">499</text>
+<path d="M552.62 118.0L552.62 122.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="552.62" y="139.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">501</text>
+<path d="M72.38 118.0 L72.38 42.55 L175.96 42.55 L175.96 118.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M72.38 118.0L72.38 122.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="72.38" y="139.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−501</text>
+<path d="M175.96 118.0L175.96 122.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="175.96" y="139.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−499</text>
+<path d="M312.5 118.0L312.5 122.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="303.5" y="139.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M211.22 118L230.22 118" stroke="white" fill="none" stroke-width="3"/>
+<path d="M212.22 124L218.22 112" stroke="#253751" fill="none" stroke-width="1.5"/>
+<path d="M222.22 124L228.22 112" stroke="#253751" fill="none" stroke-width="1.5"/>
+<path d="M395.78 118L414.78 118" stroke="white" fill="none" stroke-width="3"/>
+<path d="M396.78 124L402.78 112" stroke="#253751" fill="none" stroke-width="1.5"/>
+<path d="M406.78 124L412.78 112" stroke="#253751" fill="none" stroke-width="1.5"/>
+<text x="310" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">横轴断开示意，两侧通带等宽</text>
+<text x="432" y="23" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">φ(ω) = 0</text>
+</g></svg>

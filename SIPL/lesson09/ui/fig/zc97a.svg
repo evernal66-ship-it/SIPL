@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 571 189" width="571" height="189" role="img" aria-label="当公比为二分之一时，每隔 T 一次冲激，箭头标注的是冲激的面积。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M25 149.0L539 149.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M81.99 156L81.99 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="544" y="139.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="94.99" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">h(t)</text>
+<path d="M81.99 149.0L81.99 153.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="72.99" y="170.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M169.25 149.0L169.25 153.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="169.25" y="170.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">T</text>
+<path d="M256.5 149.0L256.5 153.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="256.5" y="170.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2T</text>
+<path d="M343.76 149.0L343.76 153.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="343.76" y="170.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3T</text>
+<path d="M431.02 149.0L431.02 153.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="431.02" y="170.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">4T</text>
+<path d="M81.99 149.0 L81.99 48.1" stroke="#145aca" fill="none" stroke-width="2.1"/>
+<path d="M81.99 48.1l-4.1 7.2h8.2Z" stroke="#145aca" fill="#145aca" stroke-width="0.5"/>
+<text x="61.989999999999995" y="38.1" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">K₁</text>
+<path d="M169.25 149.0 L169.25 98.55" stroke="#145aca" fill="none" stroke-width="2.1"/>
+<path d="M169.25 98.55l-4.1 7.2h8.2Z" stroke="#145aca" fill="#145aca" stroke-width="0.5"/>
+<text x="169.25" y="88.55" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">K₁q</text>
+<path d="M256.5 149.0 L256.5 123.77" stroke="#145aca" fill="none" stroke-width="2.1"/>
+<path d="M256.5 123.77l-4.1 7.2h8.2Z" stroke="#145aca" fill="#145aca" stroke-width="0.5"/>
+<text x="256.5" y="113.77" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">K₁q²</text>
+<path d="M343.76 149.0 L343.76 136.39" stroke="#145aca" fill="none" stroke-width="2.1"/>
+<path d="M343.76 136.39l-4.1 7.2h8.2Z" stroke="#145aca" fill="#145aca" stroke-width="0.5"/>
+<text x="343.76" y="126.38999999999999" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">K₁q³</text>
+<path d="M431.02 149.0 L431.02 142.69" stroke="#145aca" fill="none" stroke-width="2.1"/>
+<path d="M431.02 142.69l-4.1 7.2h8.2Z" stroke="#145aca" fill="#145aca" stroke-width="0.5"/>
+<text x="431.02" y="132.69" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">K₁q⁴</text>
+<text x="496.46" y="143.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">…</text>
+<text x="426.65" y="48.1" text-anchor="middle" font-size="16" font-weight="400" fill="#167764">q = K₁K₂ = 1/2</text>
+</g></svg>

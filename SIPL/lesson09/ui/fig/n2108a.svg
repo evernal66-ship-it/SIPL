@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 642 165" width="642" height="165" role="img" aria-label="内层在负三到三高十三π除十五，外层在两翼延伸到正负五，高π除五。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M28 125.0L612 125.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M318.5 132L318.5 19" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="617" y="115.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">Ω</text>
+<text x="331.5" y="25" text-anchor="start" font-size="16" font-weight="400" fill="#253751">X(jΩ)</text>
+<path d="M83.92 125.0L83.92 129.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="83.92" y="146.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−5</text>
+<path d="M177.75 125.0L177.75 129.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="177.75" y="146.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M318.5 125.0L318.5 129.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="309.5" y="146.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M459.25 125.0L459.25 129.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="459.25" y="146.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">3</text>
+<path d="M553.08 125.0L553.08 129.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="553.08" y="146.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">5</text>
+<path d="M83.92 125.0 L83.92 107.2 L177.75 107.2 L177.75 47.87 L459.25 47.87 L459.25 107.2 L553.08 107.2 L553.08 125.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="238.74" y="38.87" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">13π/15</text>
+<text x="506.17" y="98.2" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/5</text>
+</g></svg>

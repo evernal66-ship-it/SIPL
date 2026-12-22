@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 514 148" width="514" height="148" role="img" aria-label="变换后从左到右线性上升。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M24 111.0L490 111.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M412.19 118L412.19 19" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="495" y="101.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="425.19" y="25" text-anchor="start" font-size="16" font-weight="400" fill="#253751">x(−t)</text>
+<path d="M98.81 111.0L98.81 115.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="98.81" y="132.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−3</text>
+<path d="M412.19 111.0L412.19 115.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="403.19" y="132.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<text x="427.19" y="45.82" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1</text>
+<path d="M412.19 111.0 L412.19 42.82 L98.81 111.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<circle cx="412.19" cy="42.82" r="3.2" fill="#167764" stroke="none" stroke-width="1.8"/>
+</g></svg>

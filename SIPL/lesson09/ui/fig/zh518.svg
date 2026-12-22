@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 192" width="668" height="192" role="img" aria-label="同一输入分两路。上路乘余弦，下路通过希尔伯特变换后乘负正弦，最后相加。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><text x="34" y="99" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">f(t)</text>
+<path d="M57 93H87V56H345" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="87" cy="93" r="3.6" fill="#253751" stroke="none" stroke-width="1.8"/>
+<path d="M87 93V138H125" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="125.0" y="116.5" width="148" height="43" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="199" y="143.28" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">希尔伯特变换</text>
+<path d="M273 138H345" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="307" y="120" text-anchor="middle" font-size="18" font-weight="400" fill="#167764">f̂(t)</text>
+<circle cx="360" cy="56" r="15" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<text x="360" y="62" text-anchor="middle" font-size="22" font-weight="400" fill="#145aca">×</text>
+<text x="360" y="16" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">cos(ω₀t)</text>
+<circle cx="360" cy="138" r="15" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<text x="360" y="144" text-anchor="middle" font-size="22" font-weight="400" fill="#145aca">×</text>
+<text x="360" y="187" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">−sin(ω₀t)</text>
+<path d="M360 19V41" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M360 170V153" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M375 56H511V80" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<path d="M375 138H511V106" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="511" cy="93" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="511" y="99" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M524 93H593" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="616" y="99" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">s(t)</text>
+</g></svg>

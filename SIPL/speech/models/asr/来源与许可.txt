@@ -1,0 +1,23 @@
+SIPL 本机普通话转写
+模型采用 k2-fsa Zipformer CTC Small 中文版，非流式 int8 ONNX，发行日期 2025-07-16。
+作者与来源为 k2-fsa，模型发布人 csukuangfj。模型卡注明 Apache License 2.0，随附 LICENSE.txt。
+本文件夹的模型与词表按原样保留。未打包第三方用户录音、上游演示音频或外部执行脚本。
+
+官方发行包
+https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16.tar.bz2
+发行包 SHA-256   6a71c0cc442ba85ac1455ca23e4561e2a1ef18e55269a184a649d54e9cd0524c
+
+模型卡与许可
+https://huggingface.co/csukuangfj/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16/tree/220fccc064f49a904d0db9500e4d7e50a9da2490
+https://www.apache.org/licenses/LICENSE-2.0.txt
+model.int8.onnx   SHA-256   32e5f17cc9a77d480f8d94bda97b7cc7a40965b6651b35385813f561a74129c8
+tokens.txt        SHA-256   6fed8c6c248516f38e7faa19404b57413e8ce259f1cbc1fa4aebc86eac32fdfd
+
+工作方式
+仅在本机根据当前录音的分析声道转写普通话。先排除静音、持续纯音和无可靠人声的情况，再使用 16 kHz 波形、
+80 维对数梅尔滤波器组、ONNX Runtime CPU 推理、CTC 贪心解码及字节子词还原。词表中的字节映射遵循
+Icefall 的 Byte-BPE 格式，参见 https://github.com/k2-fsa/icefall/blob/master/icefall/byte_utils.py 。
+声学模型和词表第一次加载时核验 SHA-256。识别过程中不连接网络，无需云端密钥。
+转写用的 80 维特征独立计算，与教学图表所用的梅尔谱及 MFCC 参数不同。转写不作为课程评分或参考答案。
+时间范围是按原声和候选停顿估计的复听区间。分行没有自动补标点。轻声、同音字、数字、专有名词、重叠说话、
+强噪声和非普通话片段可能错字、漏字或略过。请以原声为准。模型分值和本机筛选条件不代表实测准确率。

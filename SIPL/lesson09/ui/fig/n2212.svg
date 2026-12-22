@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 209" width="716" height="209" role="img" aria-label="第一只延迟的输出送回左边并同时送给中间加法器，第二只取输出反馈。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><text x="30" y="46" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">x[n]</text>
+<path d="M55 40H97" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="110" cy="40" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="110" y="46" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M123 40H335" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="348" cy="40" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="348" y="46" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M361 40H453" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<circle cx="466" cy="40" r="13" fill="white" stroke="#253751" stroke-width="1.8"/>
+<text x="466" y="46" text-anchor="middle" font-size="21" font-weight="400" fill="#253751">+</text>
+<path d="M479 40H526" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="526.0" y="22.5" width="58" height="35" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="555" y="46.27" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">z⁻¹</text>
+<path d="M584 40H660" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<text x="684" y="46" text-anchor="middle" font-size="18" font-weight="400" fill="#253751">y[n]</text>
+<path d="M229 40V80" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="200.0" y="80.5" width="58" height="35" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="229" y="104.27" text-anchor="middle" font-size="19" font-weight="400" fill="#253751">z⁻¹</text>
+<path d="M229 116V172" stroke="#253751" fill="none" stroke-width="1.75"/>
+<path d="M229 172H110V53" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="138.5" y="156.0" width="55" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="166" y="177.61" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">2K</text>
+<path d="M229 172H348V53" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="257.5" y="156.0" width="55" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="285" y="177.61" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">1.5</text>
+<path d="M620 40V172H466V53" stroke="#253751" fill="none" stroke-width="1.75" marker-end="url(#arr)"/>
+<rect x="522.5" y="156.0" width="55" height="32" rx="4" fill="#f2f6fe" stroke="#5f7fac" stroke-width="1.4"/>
+<text x="550" y="177.61" text-anchor="middle" font-size="17" font-weight="400" fill="#253751">0.8</text>
+<text x="229" y="24" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">v[n]</text>
+<text x="405" y="24" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">w[n]</text>
+<circle cx="229" cy="40" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="229" cy="172" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+<circle cx="620" cy="40" r="3.45" fill="#253751" stroke="none" stroke-width="1.8"/>
+</g></svg>

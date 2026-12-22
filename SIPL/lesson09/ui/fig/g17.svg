@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 172" width="650" height="172" role="img" aria-label="系统的输入和输出">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M24 123L275 123" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M44 142L44 11" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="59" y="24" text-anchor="start" font-size="14" font-weight="400" fill="#50627d">输入</text>
+<text x="275" y="143" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="31" y="62" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">1</text>
+<text x="37" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">0</text>
+<text x="108" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">1</text>
+<text x="172" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">2</text>
+<text x="236" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">3</text>
+<path d="M44 58L172 58" stroke="#50627d" fill="none" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M356 123L607 123" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M376 142L376 11" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="391" y="24" text-anchor="start" font-size="14" font-weight="400" fill="#50627d">零状态响应</text>
+<text x="607" y="143" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="363" y="62" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">1</text>
+<text x="369" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">0</text>
+<text x="440" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">1</text>
+<text x="504" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">2</text>
+<text x="568" y="143" text-anchor="middle" font-size="15" font-weight="400" fill="#253751">3</text>
+<path d="M376 58L504 58" stroke="#50627d" fill="none" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M44 123V58H172V123" stroke="#145aca" fill="none" stroke-width="2.7"/>
+<path d="M376 123L440 58H504L568 123" stroke="#167764" fill="none" stroke-width="2.7"/>
+</g></svg>

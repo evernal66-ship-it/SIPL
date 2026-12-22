@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 157" width="600" height="157" role="img" aria-label="角频率在负二π除以九、零、二π除以九的三条谱线，面积各为二π除以九。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M31 116.0L568 116.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M298.0 123L298.0 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="573" y="106.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="311.0" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Y(ω)</text>
+<path d="M154.67 116.0L154.67 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="154.67" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2π/9</text>
+<path d="M298.0 116.0L298.0 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="289.0" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M441.33 116.0L441.33 120.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="441.33" y="137.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2π/9</text>
+<path d="M154.67 116.0L154.67 49.05" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="154.67" y="41.05" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">2π/9</text>
+<path d="M298.0 116.0L298.0 49.05" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="272.0" y="41.05" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">2π/9</text>
+<path d="M441.33 116.0L441.33 49.05" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<text x="441.33" y="41.05" text-anchor="middle" font-size="16" font-weight="400" fill="#145aca">2π/9</text>
+</g></svg>

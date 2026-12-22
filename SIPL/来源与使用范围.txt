@@ -1,0 +1,77 @@
+SIPL  |  Signal Intelligence & Processing Learning Agent
+
+公开材料
+
+Alan V. Oppenheim, RES.6-007 Signals and Systems, MIT OpenCourseWare, Massachusetts Institute of Technology.
+https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/
+https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/pages/readings/
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+讲义、习题与解答的原页及改编沿用 CC BY-NC-SA 4.0，保留署名、非商业用途、相同方式共享。
+本项目将原 PDF 转为页图并建立文本和向量索引，另写中文导读、例子、题意和解法，标注部分勘误。
+原文版权属于相应作者或注明的第三方，中文整理没有得到作者或学校的背书。
+各讲卡片保留文件来源网址。英文主教材目录取自 Pearson 第 2 版，ISBN 9780138147570。
+https://www.pearson.com/en-us/subject-catalog/p/signals-and-systems/P200000003155/9780138147570
+郑君里教材对照以上下册章节及高等教育出版社目录为依据，各章卡片附来源。
+课程章目、公开课和自编题是不同来源。当前未获得两套教材完整原书与全部原版例题。
+
+练习室的题目与图示
+
+共 1,555 个作答单元。按郑君里第三版的第 1、2、3、4、5、7、8 章索引。
+• 297 个考研真题作答单元，按 7 所内地高校、20 份试卷整理。题意重述并另作推导，图示经重绘。原卷以对应学校公布版本为准。西安电子科技大学的 4 份来源为公开整理的扫描件，未获校方核定。原试题权利归原权利人，不适用程序 MIT 许可。
+• 另列 12 个例题和 5 个课后习题，按教材与公开教学资料整理，保留题号及来源。题库共 44 个例题、304 个课后习题。
+• 910 个 SIPL 自编练习，91 组题型各 10 道参数变式。自编部分按 CC BY 4.0 分享，署名 SIPL contributors。
+  https://creativecommons.org/licenses/by/4.0/
+• 299 个课后习题或独立小问和 6 个示例按上述 MIT 公开课整理，中文转述、重排、重绘、增补条件与解法。改编内容同样适用 CC BY-NC-SA 4.0。
+• 26 个例题选自 Richard Baraniuk 等，Rice University，Signals and Systems，OpenStax CNX / Engineering LibreTexts。英文材料经中文转述、节选和复算，适用 CC BY 3.0。
+  https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Signals_and_Systems_(Baraniuk_et_al.)
+  https://creativecommons.org/licenses/by/3.0/
+随题出处保留具体作者、课程和链接。公开课题目与资料页有交叉，不能将两者重复计数。另附福州大学 2021–2022 学年第一学期《信号与系统》期末 B 卷 9 页与 21 道独立复算，未计入练习室题量。按提供者确认的公开再发布授权随附，原卷权利归原权利人。复算结果与卷面的差异已单独标明。未附私人笔记或聊天记录。
+SIPL 原创程序采用 MIT 许可证，见 LICENSE.txt。程序许可不替代课程、第三方软件和模型的各自许可。包含 MIT 课程的完整学习包限非商业分享，保留署名、来源、许可与改编标注，不得声称得到上游机构背书。
+
+软件与模型
+
+BGE-small-zh-v1.5　中文检索　BAAI　MIT License 见 lesson06/BGE-LICENSE.txt
+https://github.com/FlagOpen/FlagEmbedding
+https://huggingface.co/BAAI/bge-small-zh-v1.5
+使用已有项目中的本机量化 ONNX 权重，512 维，按文件摘要校验模型与分词文件。
+模型 SHA-256   15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc
+分词文件 SHA-256   48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26
+检索方法参见 https://github.com/facebookresearch/DPR 和 https://arxiv.org/abs/2005.11401
+本应用在本机实现分段、向量与文字检索、题号定位及基于出处的讲解。未使用该论文的原始生成模型。
+Silero VAD 6.3 和 YAMNet 的来源、权重及许可见 speech/models 下的来源说明、NOTICE 和 LICENSE 文件。
+中文朗读是用于学习和程序自测的本机合成语音，包含人为添加的背景声。不能证明真实场景识别效果。
+微软 WebView2 及第三方声明见 desktop 下 WebView2-LICENSE.txt 和 WebView2-NOTICE.txt。
+Python 及各库版本见 runtime_versions.txt 与 runtime 内的许可文件。
+KaTeX 0.19.1 在本机排版数学公式。样式仅保留本机 WOFF2 字体引用。MIT 许可见 lesson09/ui/math/LICENSE.txt。
+https://github.com/KaTeX/KaTeX
+
+在线接口及登录依据　2026 年 12 月 19 日核对
+
+ChatGPT 官方授权、模型目录和 Responses 接口
+https://developers.openai.com/siwc/token-sharing-open-source
+https://developers.openai.com/api/docs/models/gpt-6.3-astra
+https://chatgpt.com/settings/usage
+GPT 可选型号和强度由账号目录决定。列在目录中表示可以选择，不等于已成功运行推理。
+
+DeepSeek 官方更新与接口
+https://api-docs.deepseek.com/zh-cn/news/news261214/
+https://api-docs.deepseek.com/zh-cn/api/list-models/
+https://api-docs.deepseek.com/zh-cn/guides/responses_api/
+https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/
+DeepSeek-V4.1-Flash-1214 对应官方服务的 deepseek-flash 别名，版本可能更新。
+访问模型的权限、使用限制和费用以服务商当前政策为准。
+
+豆包（火山方舟）及智谱 GLM
+https://www.volcengine.com/docs/82379
+https://github.com/volcengine/volcengine-python-sdk
+https://docs.bigmodel.cn/
+SIPL 按所选平台使用固定服务地址，并根据模型切换接口。不包含平台密钥。新的模型版本及参数支持以服务商为准。
+
+本机普通话转写与自动处理
+
+普通话转写使用 k2-fsa Zipformer CTC Small 中文非流式 int8 ONNX 版，2025-07-16。
+官方发布于 https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models ，作者模型卡标明 Apache License 2.0。
+权重、词表及完整许可见 speech/models/asr/。下载地址、散列值和特征算法见同目录“来源与许可.txt”。
+在本机使用 16 kHz 分析副本、80 维对数梅尔特征和 CTC 贪心解码。转写仅供听辨和复习，不能代替原声。
+推荐处理使用本机数字信号处理与人声活动估计，对照相同候选人声时段内外的变化。测量不能代替主观听感。
+自动解读是对本机测量值的说明，不识别说话人，不上传录音与转写，不训练用户专属声纹或语言模型。

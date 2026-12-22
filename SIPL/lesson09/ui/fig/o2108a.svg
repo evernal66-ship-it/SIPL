@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 558 139" width="558" height="139" role="img" aria-label="频率轴上处处取二分之一的常数。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M36 104.0L520 104.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M276.5 111L276.5 18" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="525" y="94.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="289.5" y="24" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Y(jω)</text>
+<path d="M276.5 104.0L276.5 108.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="267.5" y="125.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M45.0 54.71 L508.0 54.71" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<text x="259.5" y="47.71" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/2</text>
+<text x="31.0" y="59.71" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">…</text>
+<text x="522.0" y="59.71" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">…</text>
+</g></svg>

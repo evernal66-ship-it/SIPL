@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 238" width="630" height="238" role="img" aria-label="抽样谱以角频率二π除以T为间距重复，恢复谱只留下中间高一除以T的一份。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M32 94.0L604 94.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M316.5 101L316.5 17" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="609" y="84.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="329.5" y="23" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Xₚ(ω)</text>
+<path d="M81.83 94.0 L128.77 39.45 L175.7 94.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M269.57 94.0 L316.5 39.45 L363.43 94.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M457.3 94.0 L504.23 39.45 L551.17 94.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M128.77 94.0L128.77 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="128.77" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2π/T</text>
+<path d="M269.57 94.0L269.57 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="269.57" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π/2T</text>
+<path d="M316.5 94.0L316.5 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.5" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M363.43 94.0L363.43 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="363.43" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/2T</text>
+<path d="M504.23 94.0L504.23 98.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="504.23" y="115.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2π/T</text>
+<text x="292.5" y="35.45" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/T</text>
+<path d="M32 210.0L604 210.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M316.5 217L316.5 133" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="609" y="200.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="329.5" y="139" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Xᵣ(ω)</text>
+<path d="M269.57 210.0 L316.5 155.45 L363.43 210.0" stroke="#145aca" fill="none" stroke-width="2.6"/>
+<path d="M128.77 210.0L128.77 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="128.77" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2π/T</text>
+<path d="M269.57 210.0L269.57 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="269.57" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−π/2T</text>
+<path d="M316.5 210.0L316.5 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.5" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M363.43 210.0L363.43 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="363.43" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">π/2T</text>
+<path d="M504.23 210.0L504.23 214.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="504.23" y="231.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2π/T</text>
+<text x="292.5" y="151.45" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">1/T</text>
+</g></svg>

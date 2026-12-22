@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 708 186" width="708" height="186" role="img" aria-label="十的整数倍处为高冲激，每隔左右两单位各有一个权重减半的冲激。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><path d="M31 132.0L673 132.0" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<path d="M350.5 139L350.5 20" stroke="#253751" fill="none" stroke-width="1.35" marker-end="url(#arr)"/>
+<text x="678" y="122.0" text-anchor="end" font-size="16" font-weight="400" fill="#253751">ω</text>
+<text x="363.5" y="26" text-anchor="start" font-size="16" font-weight="400" fill="#253751">Xₛ(jω)</text>
+<path d="M95.29 132.0L95.29 92.08" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M95.29 132.0L95.29 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="95.29" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−12</text>
+<path d="M137.83 132.0L137.83 52.17" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M137.83 132.0L137.83 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="137.83" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−10</text>
+<path d="M180.36 132.0L180.36 92.08" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M180.36 132.0L180.36 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="180.36" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−8</text>
+<path d="M307.97 132.0L307.97 92.08" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M307.97 132.0L307.97 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="307.97" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">−2</text>
+<path d="M350.5 132.0L350.5 52.17" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M350.5 132.0L350.5 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="341.5" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">0</text>
+<path d="M393.03 132.0L393.03 92.08" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M393.03 132.0L393.03 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="393.03" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">2</text>
+<path d="M520.64 132.0L520.64 92.08" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M520.64 132.0L520.64 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="520.64" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">8</text>
+<path d="M563.17 132.0L563.17 52.17" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M563.17 132.0L563.17 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="563.17" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">10</text>
+<path d="M605.71 132.0L605.71 92.08" stroke="#145aca" fill="none" stroke-width="2.25" marker-end="url(#arr)"/>
+<path d="M605.71 132.0L605.71 136.0" stroke="#253751" fill="none" stroke-width="1.1"/>
+<text x="605.71" y="153.0" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">12</text>
+<text x="137.83" y="43.17" text-anchor="middle" font-size="15" font-weight="400" fill="#50627d">20000π</text>
+<text x="513.64" y="84.08" text-anchor="end" font-size="15" font-weight="400" fill="#50627d">10000π</text>
+<text x="350" y="179" text-anchor="middle" font-size="14" font-weight="400" fill="#50627d">横轴每单位为 1000π rad/s，箭头旁标冲激权重</text>
+</g></svg>

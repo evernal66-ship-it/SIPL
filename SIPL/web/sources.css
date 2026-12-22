@@ -1,0 +1,7 @@
+.sourcePanel{display:block;margin:12px 0 5px;padding:12px 15px;border-radius:10px;background:#f1f3f7;border:1px solid #dbdfe7;color:#353f50;font:14px/1.76 "Microsoft YaHei UI",sans-serif}
+.sourcePanel summary{cursor:pointer;color:#162c53;font-weight:650;min-height:22px;overflow-wrap:anywhere}
+.sourcePanel p,#taskResult .sourcePanel p,.sourcePanel[open]>p{font-size:14px;white-space:pre-wrap;margin:8px 0 0;color:#364359;overflow-wrap:anywhere}
+.srcPiece{border-top:1px solid #d3d9e3;margin-top:12px;padding-top:10px}.srcPiece>div,.sourcePanel .sourceFoot{font-size:13px;color:#555e6f}.srcPiece a,.sourcePanel a{font-weight:600;color:#172e56;text-decoration:underline;text-underline-offset:3px}
+.sourcePanel .materialRef{display:block;padding:5px 0}.depthPicker{display:inline-flex;align-items:center;gap:9px;color:#555f70;font-size:14px}.depthPicker select,#taskDepth{padding:8px 10px;min-height:38px;color:#1a2a47;font:14px/1.4 "Microsoft YaHei UI",sans-serif;border:1px solid #d1d7e1;border-radius:9px;background:#fff}
+.teachRule{color:#36445e;font-size:14px;margin-top:13px}.teachRule summary{color:#162c53;cursor:pointer;font-weight:600}.teachRule p{margin-top:8px}.teachingCopy{max-height:42vh;overflow:auto;white-space:pre-wrap;font:14px/1.8 "Microsoft YaHei UI",sans-serif;overflow-wrap:anywhere;padding:15px;background:#eff2f7;border-radius:10px}
+@media(max-width:710px){#taskForm #instruction{grid-column:1/-1}#taskForm #taskDepth{justify-self:start}.sourcePanel{padding:9px 10px}}

@@ -1,0 +1,165 @@
+/* 语音工作台的任务分区 */
+#entry .examples h2 small{font-size:13px;font-weight:400;letter-spacing:0;margin-left:10px;color:#657286}
+#welcome.dropHere{box-shadow:inset 0 0 0 3px #3875db}
+#startPolicy{max-width:480px}
+#appSettings svg,#readInsight svg,#scriptLines svg{width:17px;height:17px}
+#analysisApp .headline{padding-bottom:19px;align-items:center}
+#analysisApp .filehead{flex:1;min-width:0}
+#analysisApp #filename{letter-spacing:-.025em}
+#analysisApp [data-zone]>:first-child{margin-top:0}
+.verdict{display:grid;grid-template-columns:minmax(0,1fr) auto;background:#fff;border:1px solid var(--ui-line);box-shadow:var(--ui-shadow);border-radius:17px;overflow:hidden;margin-bottom:17px}
+.finding{padding:22px 16px 21px 25px}
+.overline{display:flex;align-items:center;gap:12px;color:#63728a;line-height:1.55;font-size:13px}
+.overline span:first-child{display:inline-flex;align-items:center;color:#19634f;font-weight:620}
+.overline span:first-child:before{content:"";height:7px;width:7px;border-radius:10px;background:#2b9b78;margin-right:7px}
+.overline span+span{border-left:1px solid #dce1eb;padding-left:12px}
+.finding h2,.aiCard h2{margin:8px 0 6px;color:#152136;font-size:clamp(20px,1.8vw,25px);font-weight:660;letter-spacing:-.02em;line-height:1.35}
+.finding p,.scriptAbout,.policyLine,#scriptState,#insightState,.aiFoot,#insightText small,.aiSource{color:#55637a;line-height:1.72;font-size:14px;margin:0}
+.finding p{max-width:44em}
+.verdictOps{display:flex;flex-direction:column;justify-content:center;gap:10px;align-items:stretch;padding:18px 24px 18px 10px}
+.verdictOps button{justify-content:center;gap:7px;min-height:33px}
+.verdict #snap{grid-column:1/-1;margin:0;border:0;border-top:1px solid #e6ebf3;border-radius:0;box-shadow:none;background:#fbfcfe;padding:15px 0}
+.verdict #snap>div{padding:0 24px;gap:4px}
+#analysisApp .studio .toolbar,.trackLine,.scriptOps,.aiFoot,.chartPins,#plotTabs,#scriptLines span:first-child{display:flex;align-items:center;gap:10px}
+#analysisApp .studio .toolbar,.aiFoot{justify-content:space-between;flex-wrap:wrap}
+.trackLine,.scriptOps,.chartPins{flex-wrap:wrap}
+#analysisApp .studio .toolbar{margin-bottom:10px}
+#trackSelect{max-width:210px;color:#c8daf6;background:#162845;border:1px solid #3b5275;font-size:13px;min-height:34px;height:36px;padding:4px 9px;border-radius:9px}
+#trackSelect:focus-visible{outline:2px solid #83bfff}
+#trackSelect option{background:white;color:#172039}
+#analysisApp .studio .group .selected{box-shadow:none}
+#analysisApp .studio #visual{min-height:0;flex:none;height:clamp(178px,23vh,260px)}
+#analysisApp .studio #signal{height:100%}
+#analysisApp .studio #viewnote{margin-bottom:0}
+#moreExports{padding-top:4px;margin-top:4px;border-top:1px solid var(--ui-line)}
+#moreExports summary{color:#5b6678;font-size:14px;padding:10px 12px;cursor:pointer}
+#exports details button{width:100%}
+#analysisApp .nextSteps{gap:28px}
+#planDialog{width:min(700px,94vw)}
+#planDialog .dialogTitle{margin-bottom:8px}
+.planNext{color:#45556f;line-height:1.75;margin:8px 0 17px}
+.planRow{display:grid;align-items:center;grid-template-columns:minmax(115px,1.45fr) minmax(83px,1fr) minmax(83px,1fr) 48px;gap:2px 12px;padding:11px 8px;border-bottom:1px solid #e3e9f1;color:#253755;font-size:15px;font-variant-numeric:tabular-nums}
+.planRow p{grid-column:1/-1;margin:0;color:#586379;font-size:13px;line-height:1.75}
+.planRow div span{display:inline-block;font-size:12px;background:#e0f4ec;color:#116548;border-radius:5px;padding:2px 6px;margin-left:8px}
+.planHead{background:#f5f7fb;font-size:13px;color:#5d6980;padding-block:8px;border-radius:7px 7px 0 0}
+#planDialog details{font-size:14px;color:#43526a;line-height:1.8;margin-top:18px}
+#planDialog ol{padding-left:22px;margin:10px 0}
+#planDialog li+li{margin-top:5px}
+#planDialog .policyLine,#importPolicy{margin-top:12px;font-size:13px}
+#analysisApp summary,#planDialog summary,.partDetails summary{font-weight:600;color:#253651;cursor:pointer}
+#plotTabs{border:0;margin:16px 0 12px;flex-wrap:wrap;padding:0;overflow:visible}
+#plotTabs #chartSelect{font-size:14px;background:white;border:1px solid #d4ddea;border-radius:9px;font-weight:500;min-width:176px;max-width:100%;height:36px;padding:3px 8px}
+#plotTabs #chartBack,#plotTabs #chartNext{font-size:23px;line-height:1;min-width:32px;height:35px;border:1px solid #dde4ee;border-radius:9px;padding:0 9px}
+#plotTabs .chartPins{margin-left:auto;gap:4px}
+#plotTabs .chartPins button{padding:6px 10px;border-radius:8px;line-height:1.6;border:0}
+#plotTabs .chartPins button:not(.selected){background:transparent;color:#56647b}
+#plotTabs .chartPins button:hover{background:#e6effc;color:#1657ae}
+.dataFold,.voiceStats,.scriptBox,.aiCard,.clipsbox,.scriptOps,.aiFoot{min-width:0}
+.dataFold,.voiceStats{margin-top:16px}
+.dataFold #analysisDetails{margin-top:17px;padding:14px 0 0;border:none;border-radius:0;box-shadow:none}
+.voiceStats #voiceDetails{margin:0;padding:0;border:0}
+.scriptBox .row,.aiCard .row{gap:16px;margin:0;flex-wrap:wrap}
+.scriptAbout{margin-top:7px}
+#scriptState:not(:empty),#insightState:not(:empty){margin-top:15px;background:#f3f7fd;border-radius:9px;padding:11px 15px;color:#415876}
+#scriptLines:not(:empty){margin-top:17px}
+#scriptLines button{width:100%;display:grid;grid-template-columns:98px 1fr;align-items:baseline;text-align:left;padding:14px 11px;gap:8px;border:none;border-top:1px solid #e9ecf3;border-radius:0;line-height:1.8;color:#172643;background:transparent;font-size:16px}
+#scriptLines button:hover,#scriptLines button[aria-pressed=true]{background:#eff6ff;border-radius:8px}
+#scriptLines button span:first-child{color:#165dc4;font-size:14px;font-variant-numeric:tabular-nums;gap:7px}
+#scriptLines svg{width:14px;height:14px}
+#scriptLines button[aria-pressed=true] svg{color:#138356}
+#scriptLines button span:last-child{overflow-wrap:anywhere}
+#analysisApp .clipsbox{padding-top:20px}
+#analysisApp .aiCard{padding:23px 25px}
+#aiBadge{color:#254ec5}
+#aiBadge:before{background:#5479e6}
+.aiFoot{border-top:1px solid #e6ebf3;padding-top:15px;margin-top:19px;font-size:13px}
+.aiFoot>span{flex:1;min-width:255px}
+#insightText{font-size:16px;line-height:1.88;color:#1c2d48;overflow-wrap:anywhere;max-width:51em}
+#insightText h3{font-size:17px;line-height:1.6;padding-top:10px}
+#insightText p{margin:10px 0}
+#withInsight{margin-top:15px}
+#clipScope:not(:empty){margin-top:18px}
+#clipScope:not(:empty)+.clipsbox{margin-top:8px}
+#insightText .aiSource{margin-bottom:15px;font-size:13px;color:#47648b}
+#analysisApp .paneCaption{padding-top:25px}
+#taskPanel .taskExamples{gap:10px}
+#analysisApp .assistRow{margin-top:18px}
+#analysisApp .longResult p.surveySummary{font-size:15px;color:#334159}
+#analysisApp .longResult .partDetails{padding:16px 0 0}
+.partDetails summary{font-size:14px}
+#analysisApp .longResult .surveyRows{max-height:440px;border:1px solid #e5e8ef;border-radius:10px}
+#analysisApp .longResult .surveyRows th,#analysisApp .longResult .surveyRows td{padding:10px 14px;font-size:14px}
+#analysisApp .longResult th{background:#f5f7fa;color:#57657d;font-weight:500}
+#analysisApp .longResult tr.here{background:#f0f6ff}
+#analysisApp .longResult tr.here button{color:#0b61da}
+#analysisApp .foot{margin-top:18px}
+#analysisApp .railHead button{color:#1d55bb}
+@media(max-width:1050px){
+  .finding{padding:18px 12px 16px 20px}
+  .verdictOps{padding-right:18px}
+  .verdict #snap>div{padding-inline:18px}
+  .trackLine,.scriptOps,.aiFoot,#plotTabs{gap:7px}
+  #plotTabs .chartPins{margin-left:0}
+  #analysisApp .studio .toolbar{gap:11px}
+}
+@media(max-height:780px) and (min-width:800px){
+  #analysisApp{padding-top:16px}
+  #analysisApp .headline{padding-bottom:13px}
+  .finding,.verdictOps{padding-block:15px}
+  .finding h2{margin-block:4px}
+  .verdict #snap{padding-block:11px}
+  .verdict #snap b{font-size:19px}
+  #analysisApp .studio{padding-block:14px}
+  #analysisApp .studio #visual{height:clamp(123px,20vh,166px)}
+  #analysisApp .studio #viewnote{margin-top:6px}
+}
+@media(max-width:700px){
+  .verdict{grid-template-columns:1fr}
+  .finding{padding:17px}
+  .verdictOps{flex-direction:row;align-items:center;justify-content:flex-start;padding:0 17px 13px;gap:15px;flex-wrap:wrap}
+  .verdict #snap>div{padding-inline:14px}
+  .planRow{font-size:13px;grid-template-columns:1.35fr 1fr 1fr 40px;gap:4px}
+  .planRow div span{margin-left:2px;padding:1px 4px}
+  #analysisApp .studio #visual{height:165px}
+  #analysisApp .aiCard{padding:16px}
+  #analysisApp .nextSteps{gap:12px}
+  #scriptLines button{font-size:15px;grid-template-columns:78px 1fr;padding-inline:3px}
+  #scriptLines button span:first-child{font-size:12px}
+  #plotTabs{gap:6px}
+  .aiFoot>span{min-width:0}
+}
+#trackSelect.extraSelected{background:#e6f2ff;color:#142a50}
+#quickHelp,.askDisclosure{border-top:1px solid var(--ui-line);margin-top:15px;padding-top:12px}
+#quickHelp summary,.askDisclosure summary{color:#465977;font-size:14px;cursor:pointer}
+#askDialog #apiNote,#askDialog #billing{font-size:13px;line-height:1.6;color:#54647e}
+#askDialog #usage{margin-left:10px}
+#askDialog #question{min-height:98px}
+#askDialog #apiAnswer:empty{display:none}
+#planDialog{max-width:calc(100vw - 40px)}
+#analysisApp .studio .group:has(#quickTrack[hidden]) button.selected{background:transparent;color:#fff}
+#analysisApp .studio .group:has(#quickTrack[hidden]){border-color:#435572}
+@media(min-width:675px) and (max-width:910px){
+ #analysisApp .headline{flex-direction:row;flex-wrap:nowrap}
+ #analysisApp .headline .filehead{min-width:0}
+ #analysisApp .headline .titleline{flex-wrap:nowrap}
+ #analysisApp .headline h1{font-size:20px}
+ #analysisApp .headline #metadata{font-size:12px}
+ #analysisApp .headline .tag{font-size:12px;flex:none}
+}
+@media(max-height:720px) and (min-width:675px){
+ #analysisApp{padding-top:10px}
+ #analysisApp .siplRail{margin-bottom:4px;padding-bottom:5px}
+ #analysisApp .headline{padding-bottom:11px}
+ #analysisApp .headline h1{font-size:21px}
+ #analysisApp .headline #metadata{margin-top:3px}
+ #analysisApp .verdict{margin-bottom:12px}
+ #analysisApp .finding,#analysisApp .verdictOps{padding-block:11px}
+ #analysisApp .finding h2{font-size:19px;margin-block:2px}
+ #analysisApp .verdict #snap{padding-block:9px}
+ #analysisApp .verdict #snap>div{gap:2px}
+ #analysisApp .studio{padding:12px 17px}
+ #analysisApp .studio #visual{height:clamp(106px,19vh,141px)}
+ #analysisApp .studio .toolbar{margin-bottom:6px}
+ #analysisApp .studio .playbar{margin-top:7px}
+ #analysisApp .studio #viewnote{font-size:12px}
+}

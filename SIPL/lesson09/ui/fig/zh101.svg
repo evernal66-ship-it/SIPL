@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 304" width="676" height="304" role="img" aria-label="四种信号的示意图。上排为随时间变化的连续曲线和分段恒定波形。下排为限于三个电平的样值和幅度未量化的样值。">
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" viewBox="0 0 7 7"><path fill="#253751" d="M0 0 7 3.5 0 7 2 3.5Z"/></marker></defs>
+<g font-family="Cambria,Microsoft YaHei,Arial,sans-serif" fill="#253751" stroke-linejoin="round" stroke-linecap="round"><text x="30" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#253751">(a)</text>
+<path d="M40 80L306 80" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M52 138L52 16" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="317" y="84" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="41" y="99" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">0</text>
+<path d="M52.00 80.00L53.00 78.98L54.00 77.96L55.00 76.94L56.00 75.92L57.00 74.91L58.00 73.90L59.00 72.89L60.00 71.89L61.00 70.90L62.00 69.91L63.00 68.92L64.00 67.95L65.00 66.98L66.00 66.02L67.00 65.08L68.00 64.14L69.00 63.21L70.00 62.29L71.00 61.39L72.00 60.50L73.00 59.62L74.00 58.76L75.00 57.91L76.00 57.08L77.00 56.26L78.00 55.46L79.00 54.67L80.00 53.90L81.00 53.15L82.00 52.42L83.00 51.71L84.00 51.02L85.00 50.34L86.00 49.69L87.00 49.06L88.00 48.45L89.00 47.86L90.00 47.29L91.00 46.75L92.00 46.23L93.00 45.73L94.00 45.25L95.00 44.80L96.00 44.37L97.00 43.97L98.00 43.59L99.00 43.24L100.00 42.91L101.00 42.61L102.00 42.33L103.00 42.08L104.00 41.85L105.00 41.65L106.00 41.48L107.00 41.33L108.00 41.21L109.00 41.12L110.00 41.05L111.00 41.01L112.00 41.00L113.00 41.01L114.00 41.05L115.00 41.12L116.00 41.21L117.00 41.33L118.00 41.48L119.00 41.65L120.00 41.85L121.00 42.08L122.00 42.33L123.00 42.61L124.00 42.91L125.00 43.24L126.00 43.59L127.00 43.97L128.00 44.37L129.00 44.80L130.00 45.25L131.00 45.73L132.00 46.23L133.00 46.75L134.00 47.29L135.00 47.86L136.00 48.45L137.00 49.06L138.00 49.69L139.00 50.34L140.00 51.02L141.00 51.71L142.00 52.42L143.00 53.15L144.00 53.90L145.00 54.67L146.00 55.46L147.00 56.26L148.00 57.08L149.00 57.91L150.00 58.76L151.00 59.62L152.00 60.50L153.00 61.39L154.00 62.29L155.00 63.21L156.00 64.14L157.00 65.08L158.00 66.02L159.00 66.98L160.00 67.95L161.00 68.92L162.00 69.91L163.00 70.90L164.00 71.89L165.00 72.89L166.00 73.90L167.00 74.91L168.00 75.92L169.00 76.94L170.00 77.96L171.00 78.98L172.00 80.00L173.00 81.02L174.00 82.04L175.00 83.06L176.00 84.08L177.00 85.09L178.00 86.10L179.00 87.11L180.00 88.11L181.00 89.10L182.00 90.09L183.00 91.08L184.00 92.05L185.00 93.02L186.00 93.98L187.00 94.92L188.00 95.86L189.00 96.79L190.00 97.71L191.00 98.61L192.00 99.50L193.00 100.38L194.00 101.24L195.00 102.09L196.00 102.92L197.00 103.74L198.00 104.54L199.00 105.33L200.00 106.10L201.00 106.85L202.00 107.58L203.00 108.29L204.00 108.98L205.00 109.66L206.00 110.31L207.00 110.94L208.00 111.55L209.00 112.14L210.00 112.71L211.00 113.25L212.00 113.77L213.00 114.27L214.00 114.75L215.00 115.20L216.00 115.63L217.00 116.03L218.00 116.41L219.00 116.76L220.00 117.09L221.00 117.39L222.00 117.67L223.00 117.92L224.00 118.15L225.00 118.35L226.00 118.52L227.00 118.67L228.00 118.79L229.00 118.88L230.00 118.95L231.00 118.99L232.00 119.00L233.00 118.99L234.00 118.95L235.00 118.88L236.00 118.79L237.00 118.67L238.00 118.52L239.00 118.35L240.00 118.15L241.00 117.92L242.00 117.67L243.00 117.39L244.00 117.09L245.00 116.76L246.00 116.41L247.00 116.03L248.00 115.63L249.00 115.20L250.00 114.75L251.00 114.27L252.00 113.77L253.00 113.25L254.00 112.71L255.00 112.14L256.00 111.55L257.00 110.94L258.00 110.31L259.00 109.66L260.00 108.98L261.00 108.29L262.00 107.58L263.00 106.85L264.00 106.10L265.00 105.33L266.00 104.54L267.00 103.74L268.00 102.92L269.00 102.09L270.00 101.24L271.00 100.38L272.00 99.50L273.00 98.61L274.00 97.71L275.00 96.79L276.00 95.86L277.00 94.92L278.00 93.98L279.00 93.02L280.00 92.05L281.00 91.08L282.00 90.09L283.00 89.10L284.00 88.11L285.00 87.11L286.00 86.10L287.00 85.09L288.00 84.08L289.00 83.06L290.00 82.04L291.00 81.02L292.00 80.00" stroke="#145aca" fill="none" stroke-width="2.9"/>
+<text x="368" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#253751">(b)</text>
+<path d="M378 80L644 80" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M390 138L390 16" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="655" y="84" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">t</text>
+<text x="379" y="99" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">0</text>
+<path d="M390 119L631 119" stroke="#50627d" fill="none" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="380" y="124" text-anchor="end" font-size="14" font-weight="400" fill="#50627d">−1</text>
+<path d="M390 41L631 41" stroke="#50627d" fill="none" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="380" y="46" text-anchor="end" font-size="14" font-weight="400" fill="#50627d">1</text>
+<path d="M390 80L416 80" stroke="#145aca" fill="none" stroke-width="2.8"/>
+<circle cx="390" cy="80" r="3.4" fill="#145aca" stroke="none" stroke-width="1.8"/>
+<circle cx="416" cy="80" r="3.3" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<path d="M416 41L489 41" stroke="#145aca" fill="none" stroke-width="2.8"/>
+<circle cx="416" cy="41" r="3.4" fill="#145aca" stroke="none" stroke-width="1.8"/>
+<circle cx="489" cy="41" r="3.3" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<path d="M489 80L539 80" stroke="#145aca" fill="none" stroke-width="2.8"/>
+<circle cx="489" cy="80" r="3.4" fill="#145aca" stroke="none" stroke-width="1.8"/>
+<circle cx="539" cy="80" r="3.3" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<path d="M539 119L606 119" stroke="#145aca" fill="none" stroke-width="2.8"/>
+<circle cx="539" cy="119" r="3.4" fill="#145aca" stroke="none" stroke-width="1.8"/>
+<circle cx="606" cy="119" r="3.3" fill="white" stroke="#145aca" stroke-width="1.8"/>
+<path d="M606 80L630 80" stroke="#145aca" fill="none" stroke-width="2.8"/>
+<circle cx="606" cy="80" r="3.4" fill="#145aca" stroke="none" stroke-width="1.8"/>
+<text x="30" y="173" text-anchor="middle" font-size="17" font-weight="600" fill="#253751">(c)</text>
+<path d="M40 227L306 227" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M52 285L52 163" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="317" y="231" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">n</text>
+<text x="41" y="246" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">0</text>
+<path d="M52 266L293 266" stroke="#50627d" fill="none" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="42" y="271" text-anchor="end" font-size="14" font-weight="400" fill="#50627d">−1</text>
+<path d="M52 188L293 188" stroke="#50627d" fill="none" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="42" y="193" text-anchor="end" font-size="14" font-weight="400" fill="#50627d">1</text>
+<path d="M52 227L52 227" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="52" cy="227" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<path d="M82 227L82 188" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="82" cy="188" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="82" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">1</text>
+<path d="M112 227L112 188" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="112" cy="188" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="112" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">2</text>
+<path d="M142 227L142 227" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="142" cy="227" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="142" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">3</text>
+<path d="M172 227L172 227" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="172" cy="227" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="172" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">4</text>
+<path d="M202 227L202 266" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="202" cy="266" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="202" y="219" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">5</text>
+<path d="M232 227L232 266" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="232" cy="266" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="232" y="219" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">6</text>
+<path d="M262 227L262 227" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="262" cy="227" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="262" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">7</text>
+<path d="M292 227L292 188" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="292" cy="188" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="292" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">8</text>
+<text x="368" y="173" text-anchor="middle" font-size="17" font-weight="600" fill="#253751">(d)</text>
+<path d="M378 227L644 227" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M390 285L390 163" stroke="#253751" fill="none" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="655" y="231" text-anchor="middle" font-size="16" font-weight="400" fill="#253751">n</text>
+<text x="379" y="246" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">0</text>
+<path d="M390 227L390 214.52" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="390" cy="214.52" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<path d="M420 227L420 190.73" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="420" cy="190.73" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="420" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">1</text>
+<path d="M450 227L450 191.51" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="450" cy="191.51" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="450" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">2</text>
+<path d="M480 227L480 209.45" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="480" cy="209.45" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="480" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">3</text>
+<path d="M510 227L510 230.12" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="510" cy="230.12" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="510" y="219" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">4</text>
+<path d="M540 227L540 253.52" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="540" cy="253.52" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="540" y="219" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">5</text>
+<path d="M570 227L570 264.05" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="570" cy="264.05" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="570" y="219" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">6</text>
+<path d="M600 227L600 246.89" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="600" cy="246.89" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="600" y="219" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">7</text>
+<path d="M630 227L630 216.07999999999998" stroke="#167764" fill="none" stroke-width="2.35"/>
+<circle cx="630" cy="216.07999999999998" r="3.6" fill="#167764" stroke="none" stroke-width="1.8"/>
+<text x="630" y="245" text-anchor="middle" font-size="13" font-weight="400" fill="#50627d">8</text>
+</g></svg>
